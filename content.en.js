@@ -795,6 +795,28 @@ window.LANGS.en = {
     adult: { tip: 'Practise with peanut butter on a plate or balloon: “wipe until the paper is clean”. Many children need help until they are about 6. Dab gently or use water if the skin is sore.', help: 'Ask a doctor for the same day’s advice if peeing hurts or burns, if your child suddenly has to go very often, or has a fever without a cold: it may be a bladder infection.', src: ['NHS: Urinary tract infections in children', 'https://www.nhs.uk/conditions/urinary-tract-infections-utis-in-children'] }
   },
   {
+    id: 'toilet-hands', group: 'clean', spot: null, short: 'Washing hands after the toilet',
+    q: 'Why do I have to wash my hands after the toilet?',
+    steps: [
+      ['Quick, back to playing?', 'You are done on the toilet and you want to play again. Stop! There are stowaways on your hands.', 'Paper is thin and your fingers get very close to your bottom. That is how germs from poo get onto your hands. You can’t feel or see them.'],
+      ['Tiny, and so many of them', 'In a tiny bit of poo there are more germs than you could ever count.', 'Poo as heavy as a paper clip can hold a trillion germs. That is a 1 with twelve zeros! Most of them are not dangerous, but some make you ill. The viruses that give you a tummy bug are in poo too.'],
+      ['From the toilet to your sandwich', 'If you don’t wash, they travel with you: to the door handle, your toys and your sandwich. And then to your tummy!', 'Another child then touches the same handle or the same toy. So someone else can get tummy ache or diarrhoea too. Washing your hands stops that trip, for you and for your friends.'],
+      ['Wash first, then play', 'Tap all the germs to rinse them away! Soap, rub for 20 seconds, rinse and dry well.', 'Don’t forget your fingertips, your thumbs and the spots between your fingers. Dry between your fingers too. Do it every time, also after a wee and also at school.']
+    ],
+    why: [
+      ['Do I have to if I only had a wee?', 'Yes. You touched the seat, the flush and the door. They have germs on them from everyone who was there before you.'],
+      ['My hands aren’t dirty. Do I still have to?', 'Yes, because you can’t see germs. Clean hands and dirty hands can look exactly the same.'],
+      ['Is just water enough?', 'No. Germs stick to the oil on your skin. Soap makes them let go and then the water rinses them away.'],
+      ['What if there is no soap at school?', 'Tell your teacher. Rinse and rub well with water anyway, and wash again with soap later.']
+    ],
+    quiz: [
+      ['What do you do after the toilet?', ['Wash your hands with soap', 'Grab a biscuit straight away', 'Wipe your hands on your trousers'], 'Soap and water take the germs off your hands.'],
+      ['How long do you rub with soap?', ['20 seconds', '1 second', 'Until dinner time'], 'That is about two “Happy Birthday” songs.'],
+      ['When do you wash your hands after the toilet?', ['Every time', 'Only after a poo', 'Only if someone is watching'], 'After a wee too, because you touched the flush and the door.']
+    ],
+    adult: { tip: 'Make it one fixed row: wipe, flush, wash, dry. Sing a 20-second song together. Put out a step and a soap pump, so that your child can do it alone. Plain soap is enough; you don’t need disinfectant gel at home.', help: 'Does your child have diarrhoea or a tummy bug? Let everyone at home wash their hands extra well, give your child their own towel, and clean the toilet, flush and door handle every day. Call the doctor if your child is drowsy, hardly drinks or hardly wees, or if there is blood in the poo.', src: ['CDC: Handwashing facts', 'https://www.cdc.gov/clean-hands/data-research/facts-stats/index.html'] }
+  },
+  {
     id: 'nose-picking', group: 'habits', spot: null, short: 'Nose picking',
     q: 'Why may I not pick my nose?',
     steps: [

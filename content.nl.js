@@ -788,6 +788,28 @@ window.LANGS.nl = {
     adult: { tip: 'Oefen met pindakaas op een bord of ballon: “vegen tot het papier schoon is”. Veel kinderen hebben tot een jaar of 6 hulp nodig. Dep zachtjes of gebruik water als de huid pijn doet.', help: 'Bel de huisarts als plassen pijn doet of brandt, als je kind opeens heel vaak moet, of koorts heeft zonder verkoudheid. Het kan een blaasontsteking zijn.', src: ['NHS: blaasontsteking bij kinderen (Engels)', 'https://www.nhs.uk/conditions/urinary-tract-infections-utis-in-children'] }
   },
   {
+    id: 'toilet-hands', group: 'clean', spot: null, short: 'Handen wassen na de wc',
+    q: 'Waarom moet ik mijn handen wassen na de wc?',
+    steps: [
+      ['Snel weer spelen?', 'Je bent klaar op de wc en je wilt meteen verder spelen. Stop! Er zitten verstekelingen op je handen.', 'Papier is dun en je vingers komen heel dicht bij je billen. Zo komen er bacteriën van de poep op je handen. Je voelt en ziet er niets van.'],
+      ['Piepklein en met heel veel', 'In een heel klein beetje poep zitten meer bacteriën dan je ooit kunt tellen.', 'In poep zo zwaar als een paperclip kunnen wel een biljoen bacteriën zitten. Dat is een 1 met twaalf nullen! De meeste zijn niet gevaarlijk, maar van sommige word je ziek. Ook virussen die buikgriep geven zitten in poep.'],
+      ['Van de wc naar je boterham', 'Zonder wassen reizen ze mee: naar de deurklink, je speelgoed en je boterham. En dan naar je buik!', 'Een ander kind pakt daarna dezelfde klink of hetzelfde speelgoed. Zo kan iemand anders ook buikpijn of diarree krijgen. Met handen wassen stop je die reis, voor jou én voor je vrienden.'],
+      ['Eerst wassen, dan spelen', 'Tik op alle beestjes om ze weg te spoelen! Zeep, 20 seconden wrijven, afspoelen en goed afdrogen.', 'Vergeet je vingertoppen, je duimen en de plekjes tussen je vingers niet. Droog ook tussen je vingers. Doe het elke keer, ook na een plas en ook op school.']
+    ],
+    why: [
+      ['Moet het ook als ik alleen heb geplast?', 'Ja. Je hebt de bril, de spoelknop en de deur aangeraakt. Daar zitten bacteriën van iedereen die er eerder was.'],
+      ['Mijn handen zijn niet vies. Moet het dan toch?', 'Ja, want je kunt bacteriën niet zien. Schone handen en vieze handen kunnen er precies hetzelfde uitzien.'],
+      ['Is alleen water genoeg?', 'Nee. Bacteriën plakken aan het vet op je huid. Met zeep laten ze los en spoelt het water ze weg.'],
+      ['Wat als er op school geen zeep is?', 'Zeg het tegen de juf of meester. Spoel en wrijf dan in elk geval goed met water, en was later nog een keer met zeep.']
+    ],
+    quiz: [
+      ['Wat doe je na de wc?', ['Handen wassen met zeep', 'Meteen een koekje pakken', 'Je handen aan je broek afvegen'], 'Zeep en water halen de bacteriën van je handen.'],
+      ['Hoe lang wrijf je met zeep?', ['20 seconden', '1 seconde', 'Tot het avondeten'], 'Dat is ongeveer een kort liedje.'],
+      ['Wanneer was je je handen na de wc?', ['Elke keer', 'Alleen na poepen', 'Alleen als iemand kijkt'], 'Ook na een plas, want je hebt de spoelknop en de deur aangeraakt.']
+    ],
+    adult: { tip: 'Maak er een vast rijtje van: vegen, doorspoelen, wassen, drogen. Zing samen een liedje van 20 seconden. Zet een opstapje en een zeeppompje klaar, zodat je kind het zelf kan. Gewone zeep is genoeg, desinfecterende gel is thuis niet nodig.', help: 'Heeft je kind diarree of buikgriep? Laat iedereen in huis extra goed handen wassen, geef een eigen handdoek en maak de wc, spoelknop en deurklink elke dag schoon. Bel de huisarts als je kind suf is, bijna niet drinkt of nauwelijks plast, of als er bloed bij de poep zit.', src: ['RIVM: handen wassen', 'https://www.rivm.nl/hygiene/handen-wassen'] }
+  },
+  {
     id: 'nose-picking', group: 'habits', spot: null, short: 'Neuspeuteren',
     q: 'Waarom mag ik niet in mijn neus peuteren?',
     steps: [
