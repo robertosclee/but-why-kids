@@ -2531,6 +2531,72 @@ window.LANGS.en = {
       ['Do you have to give a kiss if you don’t want to?', ['No, a wave is fine too', 'Yes, always', 'Only on birthdays'], 'You decide about your own body.']
     ],
     adult: { tip: 'Children copy what you do: let them hear how you talk to and about older people. Think up a list of questions for grandma or grandpa together, such as “What did you play when you were six?”. Respect a “no” to kissing and offer something else.', help: 'Is your child afraid of an older person, or do they suddenly not want to visit someone? Ask about it calmly and take the answer seriously. If a grandparent’s memory or behaviour changes suddenly, have that person’s doctor look at it, and explain it to your child honestly.', src: ['WHO: Ageism', 'https://www.who.int/news-room/q-a-detail/ageing-ageism'] }
+  },
+  {
+    id: 'no-running-sharp', group: 'habits', spot: null, short: 'Don’t run with sharp things',
+    q: 'Why can’t I run with something sharp?',
+    steps: [
+      ['Look what I made!', 'You have scissors in your hand and want to show your drawing, quickly! Stop. First put the scissors down.', 'Scissors, a knife, a pencil, a stick, a skewer or a fork: they are all fine as long as you sit still. Walking and running are a different story.'],
+      ['If you trip, your hands go first', 'Running, you can trip over a toy. Then your hands shoot forward, with the sharp thing in them.', 'When you fall, your body wants to catch you with your hands. That goes by itself, faster than you can think. You have no time left to throw the scissors away.'],
+      ['Your eyes and tummy are soft', 'A sharp point can go into your skin, your eye or your mouth. That hurts a lot.', 'Your bones protect a lot, but not everything. An eye is soft and hard to repair. That goes for things in your mouth too: don’t walk around with a toothbrush, a lolly or a straw in your mouth.'],
+      ['This is how you do it', 'Tap the sharp things to put them safely in the box! Then you can run as much as you like.', 'Do you have to carry scissors? Close them, hold the closed blades in your fist, point them down and walk calmly. Give them to someone with the handles first.']
+    ],
+    why: [
+      ['May I use scissors at all?', 'Yes! Sit at the table and cut away from yourself. Ask a grown-up for help with sharp scissors and knives.'],
+      ['May I play with sticks?', 'Yes, but not while running, and never near anyone’s face. Hold the point down.'],
+      ['What if I see someone running with scissors?', 'Call out calmly: “Stop, walk!” And tell a grown-up. That isn’t telling tales, that is helping.'],
+      ['What if I find a broken glass?', 'Don’t touch it. Stay where you are, and call a grown-up. There can be tiny splinters on the floor.']
+    ],
+    quiz: [
+      ['You want to walk with scissors. How do you hold them?', ['Closed, with the point down', 'Open, above your head', 'In your mouth'], 'Then the point can’t hurt anyone.'],
+      ['What happens to your hands if you trip?', ['They shoot forward', 'They go into your pockets', 'They wave'], 'That is why nothing sharp should be in them.'],
+      ['How do you give scissors to someone?', ['Handles first', 'Points first', 'You throw them'], 'Then the other person takes hold of the safe side.']
+    ],
+    adult: { tip: 'Keep the rule short: “Sharp? Then sit or walk.” Practise carrying and passing scissors together. Keep knives, skewers and razors out of reach, and let your child eat and brush teeth sitting or standing still.', help: 'Call the emergency number if something is stuck in the eye, neck, chest or belly, or if the bleeding doesn’t stop. Don’t pull it out: leave it in place and keep your child calm. Call the doctor at once for any injury to the eye, or if your child fell with something in the mouth.', src: ['KidsHealth: Preventing cuts', 'https://www.nemours.org/kidshealth/parents/articles/safety-cuts.html'] }
+  },
+  {
+    id: 'bath-often', group: 'clean', spot: null, short: 'Bathing regularly',
+    q: 'Why do I have to have a bath so often?',
+    steps: [
+      ['Again?', 'You only just had a bath! And now again. Is that really needed?', 'Your skin gets a little dirtier every day. You don’t notice, because it goes very slowly and your nose gets used to your own smell.'],
+      ['Your skin starts again each time', 'After a bath you are clean. Then sweat, old skin and dirt come back, bit by bit.', 'If you wait very long, there is more and more food for the germs on your skin. Then you smell, and folds such as your armpits, groin and toes can get red and itchy.'],
+      ['How often is regularly?', 'About once or twice a week in the bath or shower is enough for most children. Your face, hands and bottom need a wash every day.', 'After sport, mud, swimming or a hot day you add one. Older children who start to sweat more need to wash more often. Every day is allowed too, if you keep it short.'],
+      ['Not too much either', 'Tap the ducks to see your bath week! Short, lukewarm and with a little soap.', 'Your skin makes its own grease. That is a kind of raincoat. If you soak in hot water for a long time with lots of foam, the raincoat washes off. Then your skin gets dry and itches.']
+    ],
+    why: [
+      ['What if I never had a bath?', 'Then you would smell more and more, and your skin could get itchy and sore. Your friends wouldn’t like to sit next to you!'],
+      ['Why does washing have to be every day for some parts?', 'Your hands touch everything, your face gets food on it, and your bottom has a bit of poo and pee. A flannel is enough.'],
+      ['Can I bathe with my brother or sister?', 'Of course, if you both like it. Then you use less water too.'],
+      ['Why does a grown-up have to stay near?', 'Even in a little water something can go wrong if you slip. That is why a grown-up stays with small children.']
+    ],
+    quiz: [
+      ['How often is enough for most children?', ['Once or twice a week', 'Once a year', 'Ten times a day'], 'And more after sport, mud or swimming.'],
+      ['What do you wash every day?', ['Face, hands and bottom', 'Only your knees', 'Nothing'], 'Those get dirty the fastest.'],
+      ['Why not in a hot bath for hours?', ['Your skin gets dry', 'The duck gets tired', 'You turn blue'], 'Your skin loses its grease, its own raincoat.']
+    ],
+    adult: { tip: 'Choose fixed bath days and put them on the calendar, for example Wednesday and Sunday. Then you don’t need to argue about it. A bath before bed is also a quiet end to the day. Always stay with young children in the bath, even for a moment.', help: 'Does your child have eczema or very dry skin? Ask the doctor how often to bathe and which cream to use. See the doctor for red, broken or weeping skin in folds. Is your child suddenly afraid of water or of being undressed? Talk about it calmly and ask for help if you are worried.', src: ['American Academy of Dermatology: How often do children need a bath?', 'https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing'] }
+  },
+  {
+    id: 'dont-look-sun', group: 'habits', spot: null, short: 'Don’t look at the sun',
+    q: 'Why can’t I look at the sun?',
+    steps: [
+      ['It’s so bright!', 'The sun is shining. You want to see what it looks like. But don’t look straight at it!', 'The sun is very far away and still so bright that it lights up the whole earth. Your eyes squeeze shut by themselves. That is a warning: too much light!'],
+      ['Your eye is like a magnifying glass', 'At the front of your eye is a lens. It gathers all the light into one small spot at the back.', 'At the back of your eye lies a thin layer that catches the light. With normal light that is exactly right. But all that sunlight on one spot is far too much. The spot gets damaged.'],
+      ['You don’t feel it', 'The back of your eye can’t feel pain. So you don’t notice that something is going wrong.', 'Only later, sometimes after hours, you see it: a dark or blurry spot in the middle, just where you want to look. Often it gets better, but that can take months. Sometimes the spot stays for ever.'],
+      ['How do you enjoy the sun safely?', 'Tap everything that is safe to look at! The sun itself is not one of them.', 'Turn your back to the sun, sit in the shade and wear a cap or sunglasses. Sunglasses help against bright light around you, but not enough to look at the sun.']
+    ],
+    why: [
+      ['What if I looked by accident?', 'A tiny glance usually does no harm. You look away by yourself. Just don’t do it on purpose.'],
+      ['Can I look if I have sunglasses on?', 'No. Even with sunglasses too much light gets in.'],
+      ['What about when the moon slides in front of the sun?', 'That is a solar eclipse. You can only watch it with special eclipse glasses that are whole, together with a grown-up.'],
+      ['Can I look through binoculars or a telescope?', 'Never at the sun! They make the light much stronger still, and your eye is damaged at once.']
+    ],
+    quiz: [
+      ['Why can’t you look at the sun?', ['It can damage the back of your eye', 'The sun is shy', 'You get cold from it'], 'The lens gathers all that light on one small spot.'],
+      ['Do you feel it straight away if your eye is damaged?', ['No', 'Yes, it tickles', 'Yes, it beeps'], 'The back of your eye can’t feel pain.'],
+      ['What do you wear outside when the sun is bright?', ['A cap or sunglasses', 'A blindfold', 'A telescope'], 'And you still never look straight at the sun.']
+    ],
+    adult: { tip: 'Give an alternative: let your child draw the sun, look at shadows or make a pinhole picture of the sun on paper. For a solar eclipse, use only undamaged eclipse glasses meant for it and stay with your child the whole time.', help: 'Call the doctor or optician the same day if, after looking at the sun, your child sees a spot, sees blurry or wavy, or has painful eyes. Be careful with laser pointers as well: they can damage the eye within a few seconds.', src: ['Cleveland Clinic: Solar retinopathy', 'https://my.clevelandclinic.org/health/diseases/solar-retinopathy'] }
   }
   ]
 };

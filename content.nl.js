@@ -2524,6 +2524,72 @@ window.LANGS.nl = {
       ['Moet je een kus geven als je niet wilt?', ['Nee, zwaaien mag ook', 'Ja, altijd', 'Alleen op verjaardagen'], 'Jij bent de baas over je eigen lijf.']
     ],
     adult: { tip: 'Kinderen doen na wat jij doet: laat horen hoe jij met en over oude mensen praat. Bedenk samen vragen voor opa of oma, zoals “Wat speelde je toen je zes was?”. Accepteer een “nee” tegen kusjes en bied iets anders aan.', help: 'Is je kind bang voor een ouder iemand, of wil het opeens niet meer op bezoek? Vraag er rustig naar en neem het antwoord serieus. Verandert het geheugen of gedrag van opa of oma plotseling? Laat hun huisarts ernaar kijken en leg het je kind eerlijk uit.', src: ['WHO: vooroordelen over ouderen (Engels)', 'https://www.who.int/news-room/q-a-detail/ageing-ageism'] }
+  },
+  {
+    id: 'no-running-sharp', group: 'habits', spot: null, short: 'Niet rennen met scherpe dingen',
+    q: 'Waarom mag ik niet rennen met iets scherps?',
+    steps: [
+      ['Kijk wat ik gemaakt heb!', 'Je hebt een schaar in je hand en wilt je tekening laten zien, snel! Stop. Leg eerst de schaar neer.', 'Een schaar, een mes, een potlood, een stok, een prikker of een vork: het mag allemaal, zolang je stilzit. Lopen en rennen is een ander verhaal.'],
+      ['Als je struikelt, gaan je handen eerst', 'Als je rent, kun je over speelgoed struikelen. Dan schieten je handen naar voren, met het scherpe ding erin.', 'Als je valt, wil je lijf je met je handen opvangen. Dat gaat vanzelf, sneller dan jij kunt denken. Je hebt geen tijd meer om de schaar weg te gooien.'],
+      ['Je ogen en buik zijn zacht', 'Een scherpe punt kan in je huid, je oog of je mond komen. Dat doet heel veel pijn.', 'Je botten beschermen veel, maar niet alles. Een oog is zacht en moeilijk te repareren. Het geldt ook voor dingen in je mond: loop niet rond met een tandenborstel, een lolly of een rietje in je mond.'],
+      ['Zo doe je het wel', 'Tik op de scherpe dingen om ze veilig in de bak te doen! Daarna kun je rennen zo veel je wilt.', 'Moet je met een schaar lopen? Doe hem dicht, hou de dichte punten in je vuist, wijs naar beneden en loop rustig. Geef hem aan een ander met de oogjes eerst.']
+    ],
+    why: [
+      ['Mag ik wel een schaar gebruiken?', 'Ja hoor! Ga aan tafel zitten en knip van je af. Vraag een groot mens om hulp bij scherpe scharen en messen.'],
+      ['Mag ik met stokken spelen?', 'Ja, maar niet terwijl je rent, en nooit bij iemands gezicht. Hou de punt naar beneden.'],
+      ['Wat als ik iemand zie rennen met een schaar?', 'Roep rustig: “Stop, lopen!” En zeg het tegen een groot mens. Dat is geen klikken, dat is helpen.'],
+      ['Wat als ik een kapot glas vind?', 'Niet aanraken. Blijf staan waar je staat en roep een groot mens. Er kunnen kleine splinters op de grond liggen.']
+    ],
+    quiz: [
+      ['Je moet met een schaar lopen. Hoe hou je hem vast?', ['Dicht, met de punt naar beneden', 'Open, boven je hoofd', 'In je mond'], 'Dan kan de punt niemand pijn doen.'],
+      ['Wat doen je handen als je struikelt?', ['Ze schieten naar voren', 'Ze gaan in je zakken', 'Ze zwaaien'], 'Daarom hoort er niets scherps in te zitten.'],
+      ['Hoe geef je een schaar aan iemand?', ['Met de oogjes eerst', 'Met de punten eerst', 'Je gooit hem'], 'Dan pakt de ander de veilige kant vast.']
+    ],
+    adult: { tip: 'Hou de regel kort: “Scherp? Dan zit je of loop je.” Oefen samen hoe je een schaar draagt en aangeeft. Berg messen, prikkers en scheermesjes hoog op. Laat je kind zitten of stilstaan bij eten en tandenpoetsen.', help: 'Bel 112 als er iets in het oog, de hals, de borst of de buik vastzit, of als het bloeden niet stopt. Trek het er niet uit: laat het zitten en hou je kind rustig. Bel direct de huisarts bij elke verwonding aan het oog, of als je kind is gevallen met iets in de mond.', src: ['KidsHealth: snijwonden voorkomen (Engels)', 'https://www.nemours.org/kidshealth/parents/articles/safety-cuts.html'] }
+  },
+  {
+    id: 'bath-often', group: 'clean', spot: null, short: 'Vaak genoeg in bad',
+    q: 'Waarom moet ik zo vaak in bad?',
+    steps: [
+      ['Alweer?', 'Je bent pas nog in bad geweest! En nu weer. Is dat echt nodig?', 'Je huid wordt elke dag een beetje viezer. Je merkt het niet, want het gaat heel langzaam en je neus went aan je eigen geur.'],
+      ['Je huid begint steeds opnieuw', 'Na het bad ben je schoon. Daarna komen zweet, oude huid en vuil beetje bij beetje terug.', 'Als je heel lang wacht, is er steeds meer eten voor de bacteriën op je huid. Dan ga je stinken, en plekjes zoals je oksels, je liezen en tussen je tenen kunnen rood worden en jeuken.'],
+      ['Hoe vaak is vaak genoeg?', 'Ongeveer één of twee keer per week in bad of onder de douche is genoeg voor de meeste kinderen. Je gezicht, handen en billen was je elke dag.', 'Na sport, modder, zwemmen of een warme dag doe je er een keer bij. Grotere kinderen die meer gaan zweten, moeten zich vaker wassen. Elke dag mag ook, als je het kort houdt.'],
+      ['Ook niet te veel', 'Tik op de eendjes en zie jouw badweek! Kort, lauw en met een beetje zeep.', 'Je huid maakt zelf vet. Dat is een soort regenjas. Als je lang in heet water zit met veel schuim, spoelt die jas weg. Dan wordt je huid droog en gaat hij jeuken.']
+    ],
+    why: [
+      ['Wat als ik nooit in bad zou gaan?', 'Dan ging je steeds meer stinken en kon je huid gaan jeuken en pijn doen. Je vriendjes zouden liever niet naast je zitten!'],
+      ['Waarom moeten sommige plekken elke dag?', 'Je handen raken alles aan, op je gezicht zit eten, en aan je billen zit een beetje poep en plas. Een washandje is genoeg.'],
+      ['Mag ik samen met mijn broer of zus in bad?', 'Natuurlijk, als jullie het allebei leuk vinden. Dan gebruik je ook minder water.'],
+      ['Waarom moet er een groot mens bij blijven?', 'Ook in een klein beetje water kan het misgaan als je uitglijdt. Daarom blijft er bij kleine kinderen altijd een groot mens bij.']
+    ],
+    quiz: [
+      ['Hoe vaak is genoeg voor de meeste kinderen?', ['Eén of twee keer per week', 'Eén keer per jaar', 'Tien keer per dag'], 'En vaker na sport, modder of zwemmen.'],
+      ['Wat was je elke dag?', ['Gezicht, handen en billen', 'Alleen je knieën', 'Niets'], 'Die worden het snelst vies.'],
+      ['Waarom niet urenlang in een heet bad?', ['Je huid wordt droog', 'Het eendje wordt moe', 'Je wordt blauw'], 'Je huid raakt zijn vet kwijt, zijn eigen regenjas.']
+    ],
+    adult: { tip: 'Kies vaste baddagen en zet ze op de kalender, bijvoorbeeld woensdag en zondag. Dan hoef je er niet over te onderhandelen. Een bad voor het slapen is ook een rustig einde van de dag. Blijf altijd bij jonge kinderen in bad, ook al is het maar even.', help: 'Heeft je kind eczeem of een heel droge huid? Vraag de huisarts hoe vaak wassen goed is en welke zalf past. Laat rode, kapotte of natte huid in plooien nakijken. Is je kind opeens bang voor water of voor uitkleden? Praat er rustig over en vraag hulp als je je zorgen maakt.', src: ['Ouders van Nu: hoe vaak moet je kind douchen?', 'https://www.oudersvannu.nl/voor-ouders/hoe-vaak-moet-je-kind-douchen~0a89920'] }
+  },
+  {
+    id: 'dont-look-sun', group: 'habits', spot: null, short: 'Niet in de zon kijken',
+    q: 'Waarom mag ik niet in de zon kijken?',
+    steps: [
+      ['Wat is hij fel!', 'De zon schijnt. Je wilt zien hoe hij eruitziet. Maar kijk er niet recht in!', 'De zon staat heel ver weg en is toch zo fel dat hij de hele aarde verlicht. Je ogen knijpen vanzelf dicht. Dat is een waarschuwing: te veel licht!'],
+      ['Je oog is net een vergrootglas', 'Voor in je oog zit een lens. Die verzamelt al het licht op één klein plekje achterin.', 'Achter in je oog ligt een dun laagje dat het licht opvangt. Bij gewoon licht gaat dat precies goed. Maar al dat zonlicht op één plekje is veel te veel. Het plekje gaat kapot.'],
+      ['Je voelt het niet', 'De achterkant van je oog kan geen pijn voelen. Je merkt dus niet dat er iets misgaat.', 'Pas later, soms na uren, zie je het: een donkere of wazige vlek in het midden, precies waar je wilt kijken. Vaak wordt het beter, maar dat kan maanden duren. Soms blijft de vlek voor altijd.'],
+      ['Hoe geniet je veilig van de zon?', 'Tik op alles waar je wel naar mag kijken! De zon zelf hoort daar niet bij.', 'Ga met je rug naar de zon staan, zoek de schaduw op en draag een pet of zonnebril. Een zonnebril helpt tegen fel licht om je heen, maar niet genoeg om in de zon te kijken.']
+    ],
+    why: [
+      ['Wat als ik per ongeluk keek?', 'Een heel kort blikje kan meestal geen kwaad. Je kijkt vanzelf weer weg. Doe het alleen niet expres.'],
+      ['Mag het met een zonnebril op?', 'Nee. Ook met een zonnebril komt er te veel licht binnen.'],
+      ['En als de maan voor de zon schuift?', 'Dat is een zonsverduistering. Daar mag je alleen naar kijken met een speciale eclipsbril die heel is, samen met een groot mens.'],
+      ['Mag ik door een verrekijker of telescoop kijken?', 'Nooit naar de zon! Die maken het licht nog veel sterker, en dan gaat je oog meteen kapot.']
+    ],
+    quiz: [
+      ['Waarom mag je niet in de zon kijken?', ['De achterkant van je oog kan kapotgaan', 'De zon is verlegen', 'Je krijgt het er koud van'], 'De lens verzamelt al dat licht op één klein plekje.'],
+      ['Voel je het meteen als je oog kapotgaat?', ['Nee', 'Ja, het kietelt', 'Ja, het piept'], 'De achterkant van je oog kan geen pijn voelen.'],
+      ['Wat draag je buiten als de zon fel is?', ['Een pet of zonnebril', 'Een blinddoek', 'Een telescoop'], 'En ook dan kijk je nooit recht in de zon.']
+    ],
+    adult: { tip: 'Geef een alternatief: laat je kind de zon tekenen, schaduwen bekijken of met een gaatje in karton een zonnetje op papier maken. Gebruik bij een zonsverduistering alleen een onbeschadigde eclipsbril die daarvoor bedoeld is, en blijf er steeds bij.', help: 'Bel dezelfde dag de huisarts als je kind na het kijken in de zon een vlek ziet, wazig of golvend ziet of pijnlijke ogen heeft. Pas ook op met laserpennen: die kunnen het oog binnen een paar seconden beschadigen.', src: ['Cleveland Clinic: oogschade door de zon (Engels)', 'https://my.clevelandclinic.org/health/diseases/solar-retinopathy'] }
   }
   ],
   labels: {
