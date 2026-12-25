@@ -460,6 +460,270 @@ window.LANGS.en = {
       ['May you cry?', ['Yes, of course', 'No, never', 'Only babies may'], 'Crying is fine. You can be brave and scared at once.']
     ],
     adult: { tip: 'Be honest: “it will pinch, then it is over.” Don’t promise that it won’t hurt, and don’t use jabs as a threat. Bring a favourite toy, hold your child on your lap and let them blow bubbles.', help: 'Soreness, a mild rash or a mild fever is common and passes. Call the doctor about anything that worries you. Call your emergency number for swelling of the face, trouble breathing or collapse soon after a jab, which is rare.', src: ['CDC: Before, during and after shots', 'https://www.cdc.gov/vaccines-children/before-during-after-shots/index.html'] }
+  },
+  {
+    id: 'chickenpox', group: 'ill', spot: null, short: 'Chickenpox',
+    q: 'Why do I have itchy spots all over?',
+    steps: [
+      ['Spots, spots, spots', 'First you feel a bit ill. Then red spots pop up, on your tummy, your face and even in your hair.', 'This is chickenpox. It comes from a virus, not from chickens. Most children get it once, often when they are small.'],
+      ['The spots turn into little bubbles', 'The spots get a tiny bubble of water on top. They itch a lot!', 'The virus is in your skin, and your guards are fighting it right there. That fight makes the itch. The water in the bubbles is full of virus, so other children can catch it.'],
+      ['Then they dry up', 'The bubbles become scabs. When the scabs fall off, you are done.', 'New spots can appear while old ones are already drying. After a week or so, every spot has a scab. Your guards remember this virus, so you will almost never get chickenpox again.'],
+      ['Cool it, don’t scratch it', 'Tap the itchy spots to dab cool cream on them!', 'Scratching opens the bubbles. Then germs can get in and you can get a little scar. Short nails, a cool bath and loose clothes help against the itch.']
+    ],
+    why: [
+      ['Why is it called chickenpox?', 'Nobody knows for sure. It has nothing to do with chickens, and chickens can’t give it to you.'],
+      ['Why may I not scratch?', 'A scratched spot can get infected and leave a scar. Pat it gently or ask for something cool.'],
+      ['Can I give it to someone else?', 'Yes, very easily, by coughing or through the water in the bubbles. It stops when every spot has a scab.'],
+      ['Will the spots stay forever?', 'No. The scabs fall off and your skin heals. You may see light or dark marks for a while.']
+    ],
+    quiz: [
+      ['What gives you chickenpox?', ['A virus', 'A chicken', 'Too many sweets'], 'It is a virus that jumps easily from child to child.'],
+      ['What helps against the itch?', ['Something cool', 'Scratching hard', 'A woolly jumper'], 'Cool cream or a cool bath calms your skin.'],
+      ['When are you nearly better?', ['When every spot has a scab', 'When the first spot appears', 'When you turn blue'], 'Dry scabs mean the virus has gone from your skin.']
+    ],
+    adult: { tip: 'Keep nails short and put socks on your child’s hands at night. Use cooling gel or cream, and paracetamol for discomfort. Don’t give ibuprofen unless a doctor says so, and never aspirin. The NHS advises staying off school until every spot has scabbed.', help: 'Get medical advice if the skin around a spot becomes red, hot or painful, if your child is drinking too little, breathes with difficulty or gets more and more ill. Call straight away if a newborn, someone who is pregnant or someone with weak immunity has been in contact.', src: ['NHS: Chickenpox', 'https://www.nhs.uk/conditions/chickenpox/'] }
+  },
+  {
+    id: 'earache', group: 'ill', spot: null, short: 'Earache',
+    q: 'Why does my ear hurt?',
+    steps: [
+      ['Ow, my ear!', 'Your ear hurts inside. It is often worse when you lie down. You may hear less well too.', 'Behind your eardrum is a small room full of air. That is where the trouble usually is, and you can’t see it from the outside.'],
+      ['The drain is blocked', 'A tiny tube runs from your ear to your nose. When you have a cold, it gets blocked with snot.', 'The tube lets air in and lets fluid run out. In children it is short, narrow and nearly flat, so it blocks easily. That is why children have earache more often than grown-ups.'],
+      ['It pushes on your drum', 'Snot fills the little room and pushes on your eardrum. That is what hurts!', 'The eardrum is as thin as paper and feels everything. Sometimes a small hole opens and the fluid runs out. That sounds scary, but the pain often drops at once, and the hole usually heals by itself.'],
+      ['Wait, rest and feel better', 'A grown-up can give you something for the pain. After two or three days it is usually gone. Tap the germs away!', 'Your guards clear this up themselves most of the time. Medicine against bacteria is only needed sometimes, and a doctor decides that after looking into your ear with a little light.']
+    ],
+    why: [
+      ['Why does it hurt more in bed?', 'When you lie flat, the fluid can’t run away as easily, so it pushes harder. An extra pillow can help if you are a big child.'],
+      ['What does the doctor see in my ear?', 'With a small light, the doctor sees your eardrum. A healthy one is shiny and grey. A sick one is red and bulges.'],
+      ['Can I go deaf from it?', 'Almost never. You may hear as if there is cotton wool in your ear, but that goes away when the fluid has gone.'],
+      ['What are little ear tubes for?', 'Some children get earache very often. A doctor can put a tiny tube in the eardrum that lets air in.']
+    ],
+    quiz: [
+      ['Where does the pain usually come from?', ['Fluid behind your eardrum', 'A loud song', 'Your hat'], 'Fluid fills the small room and pushes on the drum.'],
+      ['Which other place is linked to your ear?', ['Your nose', 'Your knee', 'Your tummy'], 'A tiny tube runs from your ear to the back of your nose.'],
+      ['What never goes into a sore ear?', ['A cotton bud', 'Sound', 'Air'], 'Things you push in can hurt your eardrum.']
+    ],
+    adult: { tip: 'Pain relief such as paracetamol is the main treatment; follow the leaflet. A warm flannel on the ear can feel nice. Keep water and cotton buds out.', help: 'Get medical advice if earache lasts more than 2 to 3 days, fluid comes out, there is swelling around the ear, hearing is worse, something is stuck inside, a child under 2 has pain in both ears, or your child is generally unwell.', src: ['NHS: Earache', 'https://www.nhs.uk/symptoms/earache/'] }
+  },
+  {
+    id: 'hay-fever', group: 'ill', spot: null, short: 'Hay fever',
+    q: 'Why do flowers and grass make me sneeze?',
+    steps: [
+      ['Outside it starts to tickle', 'The sun is shining, but your nose runs and your eyes itch. You sneeze and sneeze.', 'It looks like a cold, but you don’t have a fever and it can last for weeks. This is called hay fever, even though it has nothing to do with a fever.'],
+      ['There is dust from plants in the air', 'Trees and grass let out very fine powder. It is called pollen. You breathe it in.', 'Plants need pollen to make seeds. The wind carries it to other plants, and a bit of it lands in your nose and eyes. For most people that is no problem at all.'],
+      ['Your guards make a mistake', 'Your guards think the powder is a germ. So they sound the alarm for nothing!', 'That mistake is called an allergy. Your body lets out a substance called histamine, which makes your nose run and your eyes itch. Your guards mean well, they are just too eager.'],
+      ['Rinse it off', 'Wash your face and hands after playing. Tap the pollen away!', 'Sunglasses and a hat keep pollen out of your eyes and hair. If you wash your hair before bed, no pollen gets on your pillow. There are also medicines that calm the alarm.']
+    ],
+    why: [
+      ['Can I give hay fever to someone else?', 'No. It isn’t a germ, so nobody can catch it from you.'],
+      ['Why do I have it and my friend doesn’t?', 'Allergies often run in families. If your parents have one, you have a bigger chance too.'],
+      ['When does it stop?', 'When that plant has finished flowering. For one person that is spring, for another it is summer.'],
+      ['Can you be allergic to other things?', 'Yes, for example to cats, dust mites, peanuts or bee stings. It is always the same mistake by your guards.']
+    ],
+    quiz: [
+      ['What is pollen?', ['Fine powder from plants', 'A kind of germ', 'Sand'], 'Plants use it to make seeds.'],
+      ['What do your guards do wrong?', ['They sound the alarm for nothing', 'They fall asleep', 'They eat grass'], 'They think harmless powder is a germ.'],
+      ['What helps after playing outside?', ['Washing your face', 'Rolling in the grass', 'Rubbing your eyes'], 'Then you rinse the pollen away.']
+    ],
+    adult: { tip: 'Keep windows shut on dry, windy days and don’t dry clothes outside. A little petroleum jelly around the nostrils catches pollen. A pharmacist can advise which antihistamine suits your child’s age.', help: 'See a doctor if it gets in the way of sleep, school or play, if pharmacy medicine does not help, or if your child wheezes. Call your emergency number for swelling of the lips, tongue or throat, or sudden trouble breathing.', src: ['NHS: Hay fever', 'https://www.nhs.uk/conditions/hay-fever/'] }
+  },
+  {
+    id: 'insect-bite', group: 'ouch', spot: null, short: 'Insect bites',
+    q: 'Why does a mosquito bite itch?',
+    steps: [
+      ['Bzzz… ow!', 'A mosquito landed on you. You hardly felt it, but now you have an itchy bump.', 'Only female mosquitoes bite. They need a tiny bit of blood to make eggs. They find you by your warmth, your smell and the air you breathe out.'],
+      ['She drinks with a tiny straw', 'The mosquito puts a very thin straw in your skin. She leaves a little spit behind.', 'Her spit keeps your blood runny, so that she can drink easily. She takes much less than one drop, so you won’t even miss it.'],
+      ['Your guards see the spit', 'Your body doesn’t like that spit. It sends guards, and that makes a bump that itches.', 'Your body lets out histamine, the same stuff as with hay fever. More fluid comes to that spot, so it swells and turns pink. The itch is your own alarm, not the bite.'],
+      ['Cold helps, scratching doesn’t', 'Put something cold on it. Tap the mosquitoes to shoo them away!', 'Scratching makes it itch even more, and a scratched bump can get infected. Long sleeves in the evening and a net over your bed keep mosquitoes away.']
+    ],
+    why: [
+      ['Do bees bite too?', 'Bees and wasps sting, with a point at the back of their body. They do that when they are frightened. So stay calm and don’t wave your arms.'],
+      ['Why do they always pick me?', 'Mosquitoes like some smells better than others. It has nothing to do with sweet blood.'],
+      ['What is a tick?', 'A tiny animal that lives in long grass and holds on to your skin. Ask a grown-up to check you after playing in the woods. It has to come out quickly and carefully.'],
+      ['Are insects bad?', 'No! Bees help to make apples and strawberries, and birds eat mosquitoes. We need them, even if they itch.']
+    ],
+    quiz: [
+      ['What makes the bump itch?', ['The mosquito’s spit', 'Her wings', 'The buzzing'], 'Your guards react to the spit, and that itches.'],
+      ['What helps?', ['Something cold', 'Scratching', 'Shouting'], 'Cold calms your skin.'],
+      ['What do you do when a wasp comes near?', ['Stay calm', 'Hit it', 'Dance around it'], 'Wasps sting when they are frightened.']
+    ],
+    adult: { tip: 'Wash the bite and cool it for up to 20 minutes. Scrape a bee sting out sideways rather than squeezing it. Check for ticks after woods and long grass, and pull a tick straight out, close to the skin.', help: 'Get medical advice for a sting in the mouth or near the eyes, a bite that gets redder, hotter or more painful, or a growing ring or fever after a tick bite. Call your emergency number for swelling of the face or throat, trouble breathing, or a child who is limp, drowsy or faints.', src: ['NHS: Insect bites and stings', 'https://www.nhs.uk/conditions/insect-bites-and-stings/'] }
+  },
+  {
+    id: 'burn', group: 'ouch', spot: null, short: 'A burn',
+    q: 'Why may I not touch hot things?',
+    steps: [
+      ['Hot! Watch out!', 'Tea, a pan, an oven or an iron can be very hot. If you touch them, it really hurts.', 'You can’t always see that something is hot. A pan that has just been on the stove looks the same as a cold one. Always ask first.'],
+      ['Your hand is faster than you', 'You pull your hand back before you even think. Your body does that by itself!', 'The pain-feelers in your skin send a message to your back, and the answer comes straight from there: pull away! Only after that does your brain hear about it. That is called a reflex.'],
+      ['Heat hurts your skin', 'Your skin gets red and sore. Sometimes a blister appears.', 'Heat damages the cells of your skin. A blister is a cushion of water that your body makes to protect the new skin underneath. So never pop it.'],
+      ['Cool it under the tap', 'Call a grown-up and hold it under the tap. Cool, gentle water, for a long time.', 'Heat stays in your skin even when the hot thing has gone. Running water takes that heat out. Keep going for a good while: at least as long as a few songs. No ice, no butter and no toothpaste.']
+    ],
+    why: [
+      ['Why no ice?', 'Ice is too cold and can hurt your skin again. Gentle running water works best.'],
+      ['Why does my skin peel afterwards?', 'The top layer was damaged. Your body has made new skin underneath and lets go of the old bit.'],
+      ['Can hot tea really be dangerous?', 'Yes. Tea stays hot enough to burn you for a long time after it was poured. So never play near a cup of tea.'],
+      ['What do I do if there is a fire?', 'Go outside and shout for a grown-up. Never hide. In many countries you call 112 or 911, or 999 in the UK.']
+    ],
+    quiz: [
+      ['What do you do first with a burn?', ['Hold it under the tap', 'Put butter on it', 'Blow on it and carry on'], 'Running water takes the heat out of your skin.'],
+      ['What do you do with a blister?', ['Leave it alone', 'Pop it', 'Draw on it'], 'It protects the new skin underneath.'],
+      ['Can you see that a pan is hot?', ['Not always', 'Always', 'Only at night'], 'A hot pan can look just like a cold one. Ask first.']
+    ],
+    adult: { tip: 'Cool with cool or lukewarm gently running water for 20 minutes, and keep the rest of your child warm. Take off clothes, nappy and jewellery near the burn unless they are stuck. Then cover loosely with cling film. No creams, butter or ice.', help: 'Get medical advice for any burn in a child under 5, or if you are unsure. Go to emergency care for burns that are large, deep, white or charred, burns on the face, hands, feet, joints or genitals, and burns from chemicals or electricity.', src: ['NHS: Burns and scalds', 'https://www.nhs.uk/conditions/burns-and-scalds/'] }
+  },
+  {
+    id: 'broken-bone', group: 'ouch', spot: null, short: 'A broken bone',
+    q: 'Why does a broken arm need a cast?',
+    steps: [
+      ['Crack!', 'You fell hard on your arm. It hurts a lot, it gets thick, and you don’t want to move it.', 'Bones are strong, but they can break if you fall badly. Children’s bones are bendy. Sometimes they only crack on one side, like a fresh twig.'],
+      ['A photo of your inside', 'In hospital they take a special photo. It shows your bones. You don’t feel it at all.', 'The photo is called an X-ray. The rays go through your skin and muscles but not so easily through bone, so bones look white. The doctor can see exactly where the crack is.'],
+      ['The cast holds everything still', 'A hard cast goes around your arm. Now the bone can lie still and grow back together.', 'If the pieces keep moving, they can’t join up. The cast doesn’t heal your arm. Your body does that, and the cast only keeps it in the right place.'],
+      ['Your bone glues itself', 'Your body makes new bone between the pieces. After some weeks the cast can come off.', 'First there is a clot, then a soft bridge, and that slowly becomes hard bone. Getting really strong takes months. Under the cast your arm gets a bit thinner, because the muscles had nothing to do.']
+    ],
+    why: [
+      ['Does it hurt when they take the cast off?', 'No. The little saw makes a lot of noise, but it only shakes. It cuts the hard cast and not your skin.'],
+      ['Why does it itch under there?', 'Your skin is dry and gets no air. Don’t poke anything inside, because that can make a wound.'],
+      ['Can the bone break again?', 'It can, but once it has healed properly it is strong again. The doctor tells you when you can climb again.'],
+      ['How many bones do I have?', 'Grown-ups have about 206. Babies have more, because some bones grow together later.']
+    ],
+    quiz: [
+      ['Who mends the bone?', ['Your own body', 'The cast', 'The photo'], 'The cast only keeps the bone still.'],
+      ['What do you see on an X-ray?', ['Your bones', 'Your thoughts', 'Your clothes'], 'Bones look white on the photo.'],
+      ['What may go inside the cast?', ['Nothing', 'A pencil', 'Sand'], 'Poking can make a wound that nobody can see.']
+    ],
+    adult: { tip: 'Support the arm with a pillow or sling and don’t let your child eat or drink until a doctor has looked, in case an anaesthetic is needed. Let friends draw on the cast.', help: 'Go to emergency care for a crooked limb, severe pain, swelling, numbness, or a child who won’t use an arm or leg. Call your emergency number and don’t move your child if bone comes through the skin or the head, neck or back may be hurt. With a cast, call the hospital if fingers or toes turn blue, cold or numb, or the pain gets worse.', src: ['KidsHealth: Broken bones', 'https://www.kidshealth.org/RadyChildrens/en/parents/b-bone.html'] }
+  },
+  {
+    id: 'crying', group: 'body', spot: null, short: 'Crying',
+    q: 'Why do tears come out when I am sad?',
+    steps: [
+      ['A big feeling', 'You are sad, angry, frightened or very happy. And then there are tears.', 'Feelings live in your brain. When a feeling gets very big, your brain sends a message to your eyes. Everybody cries, grown-ups too.'],
+      ['There is a tear-maker above your eye', 'Above each eye is a tiny shower. It always makes a little bit of water.', 'Every time you blink, you wipe a thin layer of tears over your eye, like a windscreen wiper. That keeps your eye wet and clean. Tears from an onion or from dust rinse your eye.'],
+      ['The drain is full', 'There is a tiny drain in the corner of your eye. If there are too many tears, they roll down your cheeks.', 'That little drain ends up in your nose. That is why your nose runs when you cry. Tears taste a bit salty, just like sweat.'],
+      ['Crying makes room', 'Crying is fine. Tell someone, or have a cuddle. Then the feeling gets smaller.', 'Your tears show other people that you need help or comfort. After crying your breathing gets calmer. Many people feel lighter then, and sometimes very sleepy.']
+    ],
+    why: [
+      ['Are boys allowed to cry?', 'Of course. Boys, girls, dads and grandmas: everybody has feelings and everybody has tears.'],
+      ['Why do I cry when I am happy?', 'A happy feeling can be so big that it spills over too. Your brain does the same thing then.'],
+      ['Why do babies cry so much?', 'They can’t talk yet. Crying is their way of saying: I am hungry, tired or lonely.'],
+      ['Can my tears run out?', 'No. Your eyes keep making new ones. Drink some water after a long cry.']
+    ],
+    quiz: [
+      ['Where do tears go when you don’t cry?', ['Through a tiny drain to your nose', 'To your ears', 'To your tummy'], 'That is why your nose runs when you cry.'],
+      ['Who is allowed to cry?', ['Everybody', 'Only babies', 'Nobody'], 'Everybody has feelings.'],
+      ['What helps when you are sad?', ['Telling someone', 'Hiding it', 'Being cross with yourself'], 'A feeling gets smaller when you share it.']
+    ],
+    adult: { tip: 'Name the feeling first (“you are sad because it broke”) and stay close. Comfort before solutions. “Stop crying” teaches a child to hide it.', help: 'Talk to your doctor or the school if your child is sad, anxious or angry on most days for more than two weeks, sleeps or eats badly, or no longer enjoys things.', src: ['Cleveland Clinic: Tears', 'https://health.clevelandclinic.org/tears-why-we-weep-and-more-infographic'] }
+  },
+  {
+    id: 'heartbeat', group: 'body', spot: 'heart', short: 'My heartbeat',
+    q: 'Why does my heart go boom-boom?',
+    steps: [
+      ['Boom-boom, boom-boom', 'Put your hand on your chest. Do you feel that? That is your heart!', 'Your heart is a muscle, about as big as your own fist. It sits in the middle of your chest, a little to the left. It works all day and all night, even when you sleep.'],
+      ['Your heart is a pump', 'Your heart squeezes and pushes blood through your whole body. Then it fills up again.', 'Blood goes to your lungs to pick up oxygen, back to your heart, and then all the way to your toes. It brings food and oxygen and takes the waste away.'],
+      ['You hear little doors', 'Boom-boom is the sound of little doors that close in your heart.', 'They are called valves. They make sure that blood can only go one way. First two doors close, then the other two. That is why you hear two beats.'],
+      ['Faster when you run', 'When you run, your heart beats faster. When you rest, it slows down again.', 'Your muscles need more oxygen when they work hard. Your heart also speeds up when you are scared or excited. Playing and running make your heart stronger, just like any muscle.']
+    ],
+    why: [
+      ['Does my heart ever get tired?', 'No. The heart is a special muscle that rests for a tiny moment between two beats.'],
+      ['Is my heart shaped like a drawn heart?', 'Not really. It looks more like a fist or an upside-down pear.'],
+      ['Why do I feel it in my neck?', 'A big blood tube runs there. With every beat a little wave of blood goes through. You can feel it in your wrist too.'],
+      ['Why does it pound when I am scared?', 'Your body gets ready to run away. That is handy if there is a tiger, and less handy when it is only dark.']
+    ],
+    quiz: [
+      ['How big is your heart?', ['As big as your fist', 'As big as a pea', 'As big as a football'], 'Make a fist and look: that is about it.'],
+      ['When does your heart beat faster?', ['When you run', 'When you sleep', 'When you read'], 'Your muscles then need more oxygen.'],
+      ['What makes the boom-boom sound?', ['Little doors that close', 'A drum', 'Your ribs'], 'They keep the blood going the right way.']
+    ],
+    adult: { tip: 'Listen to each other’s chest through a cardboard tube. Count the beats for 15 seconds, do 20 jumps, and count again.', help: 'See a doctor if your child faints during sport, has chest pain when active, tires much faster than other children, or often says their heart is racing at rest. Call your emergency number if a child collapses or turns blue.', src: ['KidsHealth: Your heart', 'https://kidshealth.org/RadyChildrens/en/kids/heart.html'] }
+  },
+  {
+    id: 'tummy-rumble', group: 'body', spot: null, short: 'A rumbling tummy',
+    q: 'Why does my tummy rumble?',
+    steps: [
+      ['Grrrrr, says your tummy', 'Suddenly your tummy makes a growling noise. Is there a bear in there?', 'No bear. Your stomach and gut are long, bendy tubes with muscles around them. They move all day long, even when you are not eating.'],
+      ['Your tummy is kneading', 'Your stomach squeezes to push everything along. There is air and water in it too, and that bubbles.', 'It is like squeezing a bottle that is half full. Air and water move past each other and make noise. That noise even has a funny name: borborygmus.'],
+      ['An empty tummy is louder', 'With food in it, you hardly hear a thing. An empty tummy sounds like an empty room.', 'Food muffles the sound, like a carpet does. When your tummy is empty, it also makes a messenger called ghrelin, which tells your brain: time to eat!'],
+      ['Time for something to eat', 'Does it rumble and are you hungry? Then eat something nice and drink some water.', 'You can rumble after eating too, because then your gut is hard at work. Eat slowly and chew well, and you will swallow less air.']
+    ],
+    why: [
+      ['Is it naughty when my tummy growls?', 'No, everybody’s tummy does that, even the teacher’s. You can just laugh about it.'],
+      ['What is hunger?', 'A message from your tummy to your brain that your body needs new fuel.'],
+      ['Why does food not come back out when I stand on my head?', 'There is a ring of muscle at the top of your stomach that closes like a drawstring bag. And your food pipe pushes food the right way.'],
+      ['Why do I burp?', 'You swallow air when you eat, and there are bubbles in fizzy drinks. That air wants to go up and out.']
+    ],
+    quiz: [
+      ['What makes the noise?', ['Air and water that move', 'A bear', 'Your bones'], 'Your tummy squeezes them along and that bubbles.'],
+      ['When does your tummy sound loudest?', ['When it is empty', 'When it is full', 'When you sing'], 'Food muffles the sound.'],
+      ['What is your tummy often telling you?', ['I am hungry', 'I am cold', 'I want to dance'], 'An empty tummy sends a message to your brain.']
+    ],
+    adult: { tip: 'Let your child put an ear on your tummy, before and after a meal. Regular meals and calm chewing help. Ask “hungry, thirsty or bored?” to teach them to read the signals.', help: 'Rumbling is normal. See a doctor if it comes with tummy pain that keeps returning, long-lasting diarrhoea, blood in the poo or weight loss. Get urgent help for severe pain, or pain low on the right side that gets worse.', src: ['Ask Dr. Universe: Tummy rumbles', 'https://askdruniverse.wsu.edu/2025/10/16/tummy-rumble-im-hungry/'] }
+  },
+  {
+    id: 'wobbly-tooth', group: 'body', spot: null, short: 'A wobbly tooth',
+    q: 'Why does my tooth wobble?',
+    steps: [
+      ['Wiggle, wiggle', 'One of your teeth is loose! You can push it with your tongue.', 'Most children lose their first tooth when they are about six. Sometimes it is earlier or later, and that is fine. The bottom front teeth usually go first.'],
+      ['A big tooth is waiting below', 'Under your baby tooth sits a new, big tooth. It is pushing its way up.', 'The big teeth have been growing in your jaw for years. As the new tooth comes up, your body slowly dissolves the root of the baby tooth. Without a root it has nothing to hold on to.'],
+      ['Plop, there it goes', 'The tooth falls out. There may be a little blood. Bite on a clean cloth and it stops.', 'You can wiggle it gently, but don’t pull hard. If the root has not quite gone, that hurts. The gap closes quickly.'],
+      ['The new one is for keeps', 'A big tooth grows in the gap. Look after it, because you don’t get another one!', 'You have 20 baby teeth and later up to 32 big ones. New teeth look bigger and a bit yellower, and have a wavy edge. That is normal. Tap the germs to protect your new teeth!']
+    ],
+    why: [
+      ['Why don’t my teeth just grow bigger?', 'A tooth is hard and finished once it is there. So you need a bigger set when your mouth grows.'],
+      ['Does it hurt when it falls out?', 'Hardly. By then it is only holding on by a thread of gum.'],
+      ['What if I swallow it?', 'That is all right. It comes out again when you poo.'],
+      ['What if I knock out a big tooth?', 'Call a grown-up right away and go straight to the dentist. A big tooth can sometimes be put back, if you are quick.']
+    ],
+    quiz: [
+      ['Why does a baby tooth get loose?', ['A big tooth pushes from below', 'You brushed too much', 'You laughed'], 'The root dissolves and the new tooth comes up.'],
+      ['How many baby teeth do you have?', ['20', '5', '100'], 'Ten at the top and ten at the bottom.'],
+      ['How often do you get new big teeth?', ['Only once', 'Every year', 'Every birthday'], 'So look after them well.']
+    ],
+    adult: { tip: 'Let your child wiggle the tooth themselves and offer a cool, soft snack. Keep brushing around the loose tooth. New back molars come up behind the last baby teeth without anything falling out, so check there.', help: 'See a dentist if a big tooth comes up behind a baby tooth that stays put, if no tooth is loose by about 8, or for pain or swelling. A knocked-out adult tooth is an emergency: hold it by the crown, keep it in milk or put it back, and see a dentist at once. Never put back a baby tooth.', src: ['The Conversation: Why do we lose our baby teeth?', 'https://theconversation.com/curious-kids-why-do-we-lose-our-baby-teeth-111911'] }
+  },
+  {
+    id: 'wet-bed', group: 'body', spot: null, short: 'A wet bed',
+    q: 'Why do I sometimes wet the bed?',
+    steps: [
+      ['Oh, the bed is wet', 'You wake up and everything is wet. That happens to lots of children. You can’t help it.', 'In almost every class there are children who sometimes wet the bed. They often don’t talk about it. It isn’t naughty and it isn’t babyish.'],
+      ['Your bladder is a balloon', 'Your wee is kept in a sort of balloon. That is your bladder. At night it fills up slowly.', 'Your kidneys clean your blood and make wee from it. When your bladder is full, it sends a message to your brain: I need to go!'],
+      ['Your brain is sound asleep', 'The message arrives, but your brain doesn’t hear it. And so the bladder lets go.', 'Your bladder and your brain still have to learn to work together at night. Some bodies also make a lot of wee at night. It often runs in the family, so ask your parents whether they had it too.'],
+      ['It gets better', 'Drink well in the daytime and go for a wee before bed. Dry sheets, a cuddle, and back to sleep.', 'For nearly everybody it goes away as their body grows. If you are bigger and it bothers you, there are tricks, such as an alarm that wakes you at the first drop.']
+    ],
+    why: [
+      ['Am I still a baby?', 'No. Your body is just practising something difficult. You can’t learn it by trying very hard, because you are asleep.'],
+      ['May I still go for a sleepover?', 'Sure! Tell the grown-up there in secret and take spare pyjamas with you. They have often seen it before.'],
+      ['Should I stop drinking in the evening?', 'No, just drink when you are thirsty. Drinking well in the daytime helps your bladder to get bigger. Leave out cola and tea.'],
+      ['Why is it warm first and then cold?', 'Your wee is as warm as you are. When it lands in the sheets, it cools down.']
+    ],
+    quiz: [
+      ['Whose fault is a wet bed?', ['Nobody’s', 'Yours', 'The mattress’s'], 'You are asleep, so you can’t help it.'],
+      ['What is your bladder?', ['A sort of balloon for wee', 'A bone', 'A muscle in your arm'], 'Your wee is kept there until you go.'],
+      ['What do you do before you go to sleep?', ['Go for a wee', 'Drink cola', 'Jump on the bed'], 'Then your bladder starts the night empty.']
+    ],
+    adult: { tip: 'Never punish or tease. Praise what your child can control, such as going to the toilet before bed or helping with the sheets. Use a mattress cover and a night light, and make sure they drink enough in the daytime.', help: 'See a doctor if it bothers your child and simple steps do not help, if a child who was dry for more than 6 months starts again, or if they are very thirsty, wee often, have pain when weeing, or are also constipated.', src: ['NHS: Bedwetting', 'https://www.nhs.uk/conditions/bedwetting/'] }
+  },
+  {
+    id: 'glasses', group: 'strong', spot: null, short: 'Wearing glasses',
+    q: 'Why do some children wear glasses?',
+    steps: [
+      ['Everything is a bit blurry', 'The board at school is blurry. You screw up your eyes and sit very close.', 'You may not notice it yourself, because you think everybody sees like that. That is why your eyes are tested, even when nothing seems wrong.'],
+      ['Your eye is a little camera', 'Light goes in through the black dot. At the back of your eye it makes a picture.', 'The black dot is called the pupil, and it is a hole that lets the light in. Behind it is a lens that makes the picture sharp. The picture lands upside down, and your brain turns it the right way up!'],
+      ['The picture lands in the wrong place', 'In some eyes the picture lands just in front of the back or behind it. Then it is blurry.', 'Often the eyeball has grown a little too long. Then you see well close up, but not far away. That is called short-sighted. Long-sighted is the other way round.'],
+      ['Glasses put it right', 'The glass bends the light a little. And everything is sharp! Pick a frame you like.', 'Glasses don’t make your eyes lazy. They help your eyes learn to see well. Looking into the distance and playing outside a lot are good for your eyes too.']
+    ],
+    why: [
+      ['Do my eyes get worse from glasses?', 'No. Your eyes grow along with you, so sometimes you need new glasses. The glasses don’t cause that.'],
+      ['Why does a child have a patch on one eye?', 'One eye is a bit lazy. If you cover the strong eye, the other one has to practise and gets better.'],
+      ['Why do I have brown eyes?', 'The colour comes from the same stuff as in your skin: melanin. Lots of it makes brown, a little makes blue or green.'],
+      ['Why do I blink?', 'That wipes your eye clean and wet. You do it many times a minute without noticing.']
+    ],
+    quiz: [
+      ['What is the black dot in your eye?', ['A hole that lets light in', 'A freckle', 'A button'], 'Light goes in through your pupil.'],
+      ['What do glasses do?', ['They make the picture sharp', 'They make you run faster', 'They change your eye colour'], 'The glass bends the light to the right place.'],
+      ['What is good for your eyes?', ['Playing outside a lot', 'A screen right up close', 'Looking at the sun'], 'Your eyes like looking far away and lots of daylight.']
+    ],
+    adult: { tip: 'Let your child choose the frame, and mention grown-ups or heroes with glasses. Take a break after 20 minutes of reading or screen time, and aim for about 2 hours outdoors a day.', help: 'Have eyes tested if your child sits very close to the screen, squints, has headaches, rubs their eyes a lot, loses their place while reading, or if one eye turns. Get urgent help for a sudden change in sight, a painful red eye, or a white glow in the pupil in photos.', src: ['NHS: Eye tests in children', 'https://www.nhs.uk/tests-and-treatments/eye-tests-in-children'] }
   }
   ]
 };
@@ -470,13 +734,15 @@ window.LANGS.en.labels = {
   guard: 'guard', virus: 'virus', snot: 'snot', brain: 'brain', stomach: 'stomach', louse: 'louse', nit: 'egg (nit)', blood: 'blood',
   helpers: 'helpers', scab: 'scab', newskin: 'new skin', leak: 'leak', lungs: 'lungs', muscle: 'breathing muscle', door: 'little door',
   tinymuscle: 'tiny muscle', hair: 'hair', fibre: 'fibre', cream: 'sunscreen', practice: 'practice germ', pore: 'pore', gut: 'small intestine',
-  day1: 'today', day3: 'day 2', day7: 'a week', day12: '2 weeks', eyes: 'eyes', skinl: 'guards', bloodl: 'blood'
+  day1: 'today', day3: 'day 2', day7: 'a week', day12: '2 weeks', eyes: 'eyes', skinl: 'guards', bloodl: 'blood',
+  pollen: 'pollen', tube: 'tiny tube', room: 'little room', straw: 'straw', blister: 'blister', bone: 'bone', newbone: 'new bone', tear: 'tear-maker', drain: 'drain',
+  heart: 'heart', valve: 'little door', full: 'full', empty: 'empty', big: 'big tooth', baby: 'baby tooth', bladder: 'bladder', kidney: 'kidney', lens: 'lens', picture: 'picture', back: 'back', grr: 'Grrr!'
 };
 window.LANGS.en.labels.hic = 'Hic!';
 
 /* Buttons, headings and messages. */
 window.LANGS.en.ui = {
-  parts: { hair: 'hair', eyes: 'eyes', ear: 'ear', mouth: 'mouth', shoulder: 'shoulder', upperarm: 'upper arm', hand: 'hand', shin: 'shin', forehead: 'head', nails: 'nails', nose: 'nose', arm: 'arm', armpit: 'armpit', tummy: 'tummy', knee: 'knee' },
+  parts: { hair: 'hair', eyes: 'eyes', ear: 'ear', mouth: 'mouth', shoulder: 'shoulder', upperarm: 'upper arm', hand: 'hand', shin: 'shin', forehead: 'head', nails: 'nails', nose: 'nose', arm: 'arm', armpit: 'armpit', heart: 'heart', tummy: 'tummy', knee: 'knee' },
   name: 'But why?', lead: 'Tap a spot on the body and find out how it works.', me: 'Who are you?', boy: 'Boy', girl: 'Girl', skin: 'Skin', hair: 'Hair', shirt: 'Shirt',
   level: 'How much explaining?', young: 'Ages 4 to 6', old: 'Ages 7 to 10', search: 'What do you want to know?', hint: 'For example: snot, scab, farts', none: 'I don’t know that one yet. Ask a grown-up or the doctor together.', all: 'All the questions',
   back: 'All questions', next: 'Next', prev: 'Back', read: 'Read aloud', stop: 'Stop', step: 'Picture', of: 'of', whys: 'Yes, but why?', quiz: 'Do you remember?', good: 'Well done!', almost: 'Almost! Try again.', done: 'Clever! You earned a star.', doneAll: 'You earned every star!',

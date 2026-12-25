@@ -203,3 +203,24 @@ svg text{user-select:none;-webkit-user-select:none}
 .raydown{transform:translate(var(--x),50px);animation-name:raydown;animation-timing-function:linear}@keyframes raydown{0%{transform:translate(var(--x),-40px)}85%{opacity:1}100%{transform:translate(var(--x),112px);opacity:0}}
 .glow{animation-name:glow}@keyframes glow{50%{opacity:.35}}
 .jab{animation-name:jab}@keyframes jab{0%,100%{transform:translateX(20px)}40%,60%{transform:translateX(-9px)}}
+.flow{animation-name:flow;animation-timing-function:linear}@keyframes flow{0%{transform:translate(-14px,2px)}25%{transform:translate(100px,-7px)}50%{transform:translate(200px,0)}75%{transform:translate(300px,7px)}100%{transform:translate(414px,0)}}
+.buzz{animation-name:buzz}@keyframes buzz{0%,100%{transform:none}20%{transform:translate(9px,-7px)}45%{transform:translate(-6px,-11px)}70%{transform:translate(-9px,5px)}}
+.drift2{animation-name:drift2}@keyframes drift2{0%,100%{transform:translate(-26px,10px)}50%{transform:translate(26px,-14px) rotate(60deg)}}
+.swell{animation-name:swell;transform-origin:50% 100%}@keyframes swell{0%{transform:scale(.7)}65%,100%{transform:none}}
+.pushl{animation-name:pushl}@keyframes pushl{50%{transform:translateX(-7px)}}
+.reflex{transform:translate(204px,152px);animation-name:reflex;animation-timing-function:linear}@keyframes reflex{0%{transform:translate(262px,164px)}30%{transform:translate(204px,152px)}50%{transform:translate(172px,212px)}70%{transform:translate(204px,152px)}100%{transform:translate(262px,164px)}}
+.scan{animation-name:scan}@keyframes scan{0%,100%{transform:none}50%{transform:translateY(238px)}}
+.tear{animation-name:tear;animation-timing-function:ease-in}@keyframes tear{0%{transform:scale(.2)}30%{transform:none;opacity:1}100%{transform:translateY(66px);opacity:0}}
+.tearin{animation-name:tearin}@keyframes tearin{0%{transform:translateY(-14px) scale(.3)}100%{transform:translateY(34px);opacity:0}}
+.wipe{animation-name:wipe}@keyframes wipe{0%,100%{transform:none}50%{transform:translateY(38px);opacity:.2}}
+.beat{animation-name:beat}@keyframes beat{0%,50%,100%{transform:none}14%{transform:scale(1.110)}26%{transform:scale(1.010)}36%{transform:scale(1.070)}}
+.ping{animation-name:ping}@keyframes ping{0%{transform:scale(.6);opacity:.9}100%{transform:scale(1.600);opacity:0}}
+.loopl{transform:translate(60px,150px);animation-name:loopl;animation-timing-function:linear}@keyframes loopl{0%,100%{transform:translate(200px,150px)}14%{transform:translate(150px,78px)}28%{transform:translate(100px,58px)}40%{transform:translate(68px,96px)}50%{transform:translate(60px,150px)}62%{transform:translate(70px,206px)}75%{transform:translate(104px,240px)}88%{transform:translate(152px,218px)}}
+.loopr{transform:translate(340px,150px);animation-name:loopr;animation-timing-function:linear}@keyframes loopr{0%,100%{transform:translate(200px,150px)}14%{transform:translate(250px,78px)}28%{transform:translate(300px,58px)}40%{transform:translate(332px,96px)}50%{transform:translate(340px,150px)}62%{transform:translate(330px,206px)}75%{transform:translate(296px,240px)}88%{transform:translate(248px,218px)}}
+.flapl{animation-name:flapl}@keyframes flapl{0%,45%,100%{transform:none}65%,85%{transform:rotate(48deg)}}
+.flapr{animation-name:flapr}@keyframes flapr{0%,45%,100%{transform:none}65%,85%{transform:rotate(-48deg)}}
+.wiggle{animation-name:wiggle;transform-origin:50% 100%}@keyframes wiggle{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(10deg)}}
+.pushup{animation-name:pushup}@keyframes pushup{0%,100%{transform:translateY(12px)}55%{transform:translateY(-6px)}}
+.fillup{animation-name:fillup;transform-origin:50% 100%}@keyframes fillup{0%{transform:scaleY(.12)}80%,100%{transform:none}}
+.call{animation-name:call}@keyframes call{0%{transform:none;opacity:0}30%{opacity:1}100%{transform:translate(-52px,-26px);opacity:0}}
+.ray2{transform:translate(140px,119px);animation-name:ray2;animation-timing-function:linear}@keyframes ray2{0%{transform:translate(70px,106px)}55%{transform:translate(216px,134px)}100%{transform:translate(344px,177px)}}

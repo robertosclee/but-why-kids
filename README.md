@@ -1,8 +1,8 @@
 # Maar waarom? / But why?
 
-An animated picture-book app that answers children's questions about their body and health: dirty nails, having a cold, scabs, poo, sleep and more. For ages 4 to 10, in Dutch and English.
+An animated picture-book app that answers children's questions about their body and health: dirty nails, having a cold, chickenpox, scabs, crying, poo, sleep and more. For ages 4 to 10, in Dutch and English.
 
-- 20 topics, each with four moving pictures, 4 or 5 extra "but why?" questions, a three-question quiz and advice for grown-ups with a source
+- 32 topics, each with four moving pictures, 4 or 5 extra "but why?" questions, a three-question quiz and advice for grown-ups with a source
 - A boy or girl as the main character, with a choice of skin, hair and shirt colour
 - Two levels of explanation: ages 4 to 6 and ages 7 to 10
 - Reading aloud, search, tap-the-germs-away pictures, stars, and a button to stop the movement
