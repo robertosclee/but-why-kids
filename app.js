@@ -32,7 +32,14 @@
   const icon = k => `<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${ICON[k]}</svg>`;
   const pick = (name, list, cur) => `<fieldset class="dots"><legend>${U[name]}</legend>${list.map((x, i) => `<button type="button" data-set="${name}" data-v="${i}" aria-pressed="${i === cur}" aria-label="${U[name]}, ${U.colour} ${i + 1}" style="background:${Array.isArray(x) ? x[0] : x}"></button>`).join('')}</fieldset>`;
   const levels = () => `<fieldset class="seg"><legend>${U.level}</legend><button type="button" data-old="0" aria-pressed="${!S.old}">${U.young}</button><button type="button" data-old="1" aria-pressed="${S.old}">${U.old}</button></fieldset>`;
-  const card = t => `<a class="card" href="#${t.id}">${SCENES.thumb(t.id)}<span>${t.q}</span>${S.stars.includes(t.id) ? `<b aria-label="${U.done}">${icon('star')}</b>` : ''}</a>`;
+  const card = t => `<a class="card" href="#${t.id}"><i class="pic" data-pic="${t.id}"></i><span>${t.q}</span>${S.stars.includes(t.id) ? `<b aria-label="${U.done}">${icon('star')}</b>` : ''}</a>`;
+
+  // a card's picture is drawn when it is almost on screen: there are too many to draw at once
+  const near = new IntersectionObserver(all => all.forEach(x => {
+    if (!x.isIntersecting) return;
+    near.unobserve(x.target); x.target.innerHTML = SCENES.thumb(x.target.dataset.pic);
+  }), { rootMargin: '500px' });
+  const pictures = () => { near.disconnect(); $$('.pic').forEach(p => near.observe(p)); };
 
   function frame() {
     $('#top').innerHTML = `<a class="name" href="#start" ${topic ? '' : 'hidden'}>${U.name}</a>
@@ -52,7 +59,8 @@
         <div class="body">${side(0)}${SCENES.hero()}${side(1)}</div></section>
       <section class="list"><h2>${U.all}</h2><label class="find"><span>${U.search}</span><span class="box">${icon('find')}<input id="search" type="search" autocomplete="off" placeholder="${U.hint}"></span></label>
         <div id="hits" aria-live="polite"></div>
-        <div id="groups">${C.groups.map(g => `<h3>${g.name}</h3><div class="cards">${C.topics.filter(t => t.group === g.id).map(card).join('')}</div>`).join('')}</div></section>`;
+        <div id="groups"><nav class="jump" aria-label="${U.jump}">${C.groups.map(g => `<button type="button" data-jump="${g.id}">${g.name}</button>`).join('')}</nav>${C.groups.map(g => `<h3 id="group-${g.id}" tabindex="-1">${g.name}</h3><div class="cards">${C.topics.filter(t => t.group === g.id).map(card).join('')}</div>`).join('')}</div></section>`;
+    pictures();
   }
   const plain = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'");
   function search(q) {
@@ -70,6 +78,8 @@
   }
 
   /* ---------- topic page ---------- */
+  // the eight questions that follow this one in its group
+  const others = t => { const g = C.topics.filter(x => x.group === t.group), i = g.indexOf(t); return [...g.slice(i + 1), ...g.slice(0, i)].slice(0, 8); };
   function page(open) {
     const t = topic;
     document.title = t.q;
@@ -79,8 +89,8 @@
       <section class="ask"><h2 id="whys">${U.whys}</h2><div>${t.why.map(([q, a], i) => `<details ${open === i ? 'open' : ''}><summary>${q}</summary><p>${a}</p></details>`).join('')}</div></section>
       <section class="quiz" id="quizbox"></section>
       <section class="adult"><h2>${U.adult}</h2><div class="two"><div><h3>${U.tip}</h3><p>${t.adult.tip}</p></div><div><h3>${U.help}</h3><p>${t.adult.help}</p></div></div><p>${U.src}: <a href="${t.adult.src[1]}" target="_blank" rel="noopener">${t.adult.src[0]}</a></p></section>
-      <section class="list"><h2>${C.groups.find(g => g.id === t.group).name}</h2><div class="cards">${C.topics.filter(x => x.group === t.group && x !== t).map(card).join('')}</div></section>`;
-    show(); ask();
+      <section class="list"><h2>${C.groups.find(g => g.id === t.group).name}</h2><div class="cards">${others(t).map(card).join('')}</div></section>`;
+    show(); ask(); pictures();
   }
   function show() {
     const [title, s, m] = topic.steps[step], n = topic.steps.length;
@@ -156,6 +166,7 @@
     else if (d.who) { S.who = d.who; redraw(`[data-who="${d.who}"]`); }
     else if (d.set) { S[d.set] = +d.v; redraw(`[data-set="${d.set}"][data-v="${d.v}"]`); }
     else if (d.old) { S.old = d.old === '1'; redraw(`[data-old="${d.old}"]`); }
+    else if (d.jump) { const h = $('#group-' + d.jump); h.scrollIntoView({ behavior: S.calm ? 'auto' : 'smooth' }); h.focus({ preventScroll: true }); }
     else if (b.id === 'motion') { S.calm = !S.calm; apply(); save(); frame(); $('#motion').focus(); }
     else if (d.step) go(+d.step);
     else if (b.id === 'prev') go(step - 1);

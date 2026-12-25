@@ -14,7 +14,10 @@ window.LANGS.en = {
     { id: 'ill', name: 'Feeling ill' },
     { id: 'ouch', name: 'Ouch!' },
     { id: 'body', name: 'Funny things my body does' },
-    { id: 'strong', name: 'Growing strong' }
+    { id: 'strong', name: 'Growing strong' },
+    { id: 'habits', name: 'Smart habits' },
+    { id: 'feel', name: 'What I feel' },
+    { id: 'me', name: 'Everybody is different' }
   ],
   topics: [
   {
@@ -594,7 +597,7 @@ window.LANGS.en = {
     adult: { tip: 'Support the arm with a pillow or sling and don’t let your child eat or drink until a doctor has looked, in case an anaesthetic is needed. Let friends draw on the cast.', help: 'Go to emergency care for a crooked limb, severe pain, swelling, numbness, or a child who won’t use an arm or leg. Call your emergency number and don’t move your child if bone comes through the skin or the head, neck or back may be hurt. With a cast, call the hospital if fingers or toes turn blue, cold or numb, or the pain gets worse.', src: ['KidsHealth: Broken bones', 'https://www.kidshealth.org/RadyChildrens/en/parents/b-bone.html'] }
   },
   {
-    id: 'crying', group: 'body', spot: null, short: 'Crying',
+    id: 'crying', group: 'feel', spot: null, short: 'Crying',
     q: 'Why do tears come out when I am sad?',
     steps: [
       ['A big feeling', 'You are sad, angry, frightened or very happy. And then there are tears.', 'Feelings live in your brain. When a feeling gets very big, your brain sends a message to your eyes. Everybody cries, grown-ups too.'],
@@ -704,7 +707,7 @@ window.LANGS.en = {
     adult: { tip: 'Never punish or tease. Praise what your child can control, such as going to the toilet before bed or helping with the sheets. Use a mattress cover and a night light, and make sure they drink enough in the daytime.', help: 'See a doctor if it bothers your child and simple steps do not help, if a child who was dry for more than 6 months starts again, or if they are very thirsty, wee often, have pain when weeing, or are also constipated.', src: ['NHS: Bedwetting', 'https://www.nhs.uk/conditions/bedwetting/'] }
   },
   {
-    id: 'glasses', group: 'strong', spot: null, short: 'Wearing glasses',
+    id: 'glasses', group: 'me', spot: null, short: 'Wearing glasses',
     q: 'Why do some children wear glasses?',
     steps: [
       ['Everything is a bit blurry', 'The board at school is blurry. You screw up your eyes and sit very close.', 'You may not notice it yourself, because you think everybody sees like that. That is why your eyes are tested, even when nothing seems wrong.'],
@@ -724,6 +727,1678 @@ window.LANGS.en = {
       ['What is good for your eyes?', ['Playing outside a lot', 'A screen right up close', 'Looking at the sun'], 'Your eyes like looking far away and lots of daylight.']
     ],
     adult: { tip: 'Let your child choose the frame, and mention grown-ups or heroes with glasses. Take a break after 20 minutes of reading or screen time, and aim for about 2 hours outdoors a day.', help: 'Have eyes tested if your child sits very close to the screen, squints, has headaches, rubs their eyes a lot, loses their place while reading, or if one eye turns. Get urgent help for a sudden change in sight, a painful red eye, or a white glow in the pupil in photos.', src: ['NHS: Eye tests in children', 'https://www.nhs.uk/tests-and-treatments/eye-tests-in-children'] }
+  },
+  {
+    id: 'smelly-feet', group: 'clean', spot: null, short: 'Smelly feet',
+    q: 'Why do my feet stink?',
+    steps: [
+      ['Pooh, what is that?', 'You take off your shoes and… pooh! Your feet smell like old cheese.', 'Feet have a huge number of tiny sweat holes, more packed together than almost anywhere else on your body. So feet sweat a lot, even when you sit still.'],
+      ['Your shoes are a warm cave', 'Inside a shoe it is dark, warm and damp. The sweat can’t get out.', 'Fresh sweat hardly smells at all. But in a closed shoe it can’t dry, so your socks and shoes soak it up.'],
+      ['Tiny germs have a party', 'Little germs love that cave. They eat the sweat and make smelly gas.', 'The germs live on everybody’s skin. They also nibble on old skin. What is left over smells sour. Some of the same kind of germs are used to make cheese!'],
+      ['Fresh feet!', 'Tap the smelly germs away! Wash, dry between your toes and put on clean socks.', 'Drying between your toes matters, because damp skin gets sore and itchy. Let your shoes dry for a day before you wear them again.']
+    ],
+    why: [
+      ['Why do I need clean socks every day?', 'Yesterday’s sweat and germs are still in the old ones.'],
+      ['Do babies have smelly feet?', 'Not much. They don’t walk around in closed shoes all day.'],
+      ['Why do rubber boots smell so bad?', 'No air can get in and no sweat can get out. Germs love that.'],
+      ['Is it bad to walk barefoot?', 'No, it is great for your feet. Just watch out for sharp things.']
+    ],
+    quiz: [
+      ['What makes the smell?', ['Germs that eat sweat', 'Your toes', 'Cheese in your shoe'], 'Germs eat the sweat and make smelly gas.'],
+      ['What helps best?', ['Washing and drying your feet', 'Thicker boots', 'Keeping your shoes on'], 'Germs don’t like clean, dry feet.'],
+      ['Where should you dry extra well?', ['Between your toes', 'On your knee', 'Behind your ear'], 'Damp skin between your toes gets sore.']
+    ],
+    adult: { tip: 'Let your child smell a clean sock and a worn one and guess why they differ. Cotton socks, daily changes and shoes that can dry out usually solve it.', help: 'Ask the pharmacist or doctor if the skin between the toes is cracked, white, itchy or painful. That can be athlete’s foot, which is easy to treat.', src: ['KidsHealth: What’s sweat?', 'https://kidshealth.org/RadyChildrens/en/kids/sweat.html'] }
+  },
+  {
+    id: 'bad-breath', group: 'clean', spot: null, short: 'Morning breath',
+    q: 'Why does my breath smell in the morning?',
+    steps: [
+      ['Good morning… yuck!', 'You wake up, yawn, and your breath smells funny.', 'Almost everybody has morning breath. It doesn’t mean you did something wrong.'],
+      ['Your spit goes to sleep', 'In the daytime spit washes your mouth. At night there is much less of it.', 'Spit is your own little car wash. While you sleep your mouth gets dry, most of all if you sleep with it open.'],
+      ['Mouth germs get busy', 'Germs in your mouth eat tiny bits of food. They make smelly gas.', 'They hide between your teeth and at the back of your tongue. All night long nobody rinses them away, so the smell builds up.'],
+      ['Brush the smell away', 'Tap the smelly germs! Brushing and a sip of water make your mouth fresh.', 'Brush your teeth twice a day, and brush your tongue gently too. Breakfast gets your spit going again.']
+    ],
+    why: [
+      ['Do animals have morning breath too?', 'Yes, just smell a dog when it yawns!'],
+      ['Why does garlic make my breath smell?', 'Bits of garlic get into your blood and then into your lungs. You breathe the smell out.'],
+      ['Can I smell my own breath?', 'That is hard, because your nose gets used to it. Ask someone you trust.'],
+      ['Do sweets help?', 'Only for a minute. The sugar feeds the germs, so later it gets worse.']
+    ],
+    quiz: [
+      ['What washes your mouth all day?', ['Spit', 'Tears', 'Snot'], 'Spit rinses away food and germs.'],
+      ['When does your mouth get dry?', ['While you sleep', 'While you swim', 'While you eat soup'], 'You make less spit at night.'],
+      ['What can you brush besides your teeth?', ['Your tongue', 'Your nose', 'Your ears'], 'Many germs live on your tongue.']
+    ],
+    adult: { tip: 'Try it together: smell the back of your wrist after licking it and letting it dry. Two minutes of brushing twice a day, with a parent helping, is the best cure.', help: 'See the dentist if the smell stays all day in spite of brushing, or if gums bleed or a tooth hurts. See a doctor if a smell comes with a blocked, one-sided runny nose: there may be something stuck in it.', src: ['Ask Dr. Universe: Morning breath', 'https://askdruniverse.wsu.edu/2019/02/27/get-morning-breath/'] }
+  },
+  {
+    id: 'wipe-bottom', group: 'clean', spot: null, short: 'Wiping and flushing',
+    q: 'Why do I have to wipe my bottom so well?',
+    steps: [
+      ['All done… or not yet?', 'You have done a poo. Now the last job: wiping!', 'A tiny bit of poo always stays on your skin. That is normal, it happens to everyone.'],
+      ['Poo is full of germs', 'Poo has lots and lots of germs in it. In your tummy they help you. On your skin they don’t.', 'If poo stays on your skin, it gets itchy and red. And germs on your hands can travel to your mouth and give you tummy ache.'],
+      ['From front to back', 'Wipe from front to back. Look at the paper. Is it clean? Then you are ready.', 'This way the poo germs stay away from the place where your pee comes out. That matters most for girls, because there the two are close together.'],
+      ['Flush and wash', 'Tap the germs away! Close the lid, flush and wash your hands with soap.', 'When you flush, tiny drops fly up. The lid keeps many of them in. Soap does the rest.']
+    ],
+    why: [
+      ['How much paper do I need?', 'A few sheets at a time, folded. Too much paper can block the toilet.'],
+      ['Why is my bottom itchy?', 'Often because it isn’t clean or dry yet. If it itches a lot at night, tell a grown-up. It can be tiny worms.'],
+      ['Why do I need to wash my hands if they look clean?', 'Germs are far too small to see.'],
+      ['Is it OK to ask for help?', 'Of course! Wiping well is hard. Everybody had to learn it.']
+    ],
+    quiz: [
+      ['Which way do you wipe?', ['From front to back', 'From left to right', 'Round and round'], 'So the poo germs stay away from where you pee.'],
+      ['How do you know you are done?', ['The paper stays clean', 'The roll is empty', 'You counted to three'], 'Look at the paper to check.'],
+      ['What do you do last?', ['Wash your hands', 'Eat a biscuit', 'Rub your eyes'], 'Soap takes the germs off your hands.']
+    ],
+    adult: { tip: 'Practise with peanut butter on a plate or balloon: “wipe until the paper is clean”. Many children need help until they are about 6. Dab gently or use water if the skin is sore.', help: 'Ask a doctor for the same day’s advice if peeing hurts or burns, if your child suddenly has to go very often, or has a fever without a cold: it may be a bladder infection.', src: ['NHS: Urinary tract infections in children', 'https://www.nhs.uk/conditions/urinary-tract-infections-utis-in-children'] }
+  },
+  {
+    id: 'nose-picking', group: 'habits', spot: null, short: 'Nose picking',
+    q: 'Why may I not pick my nose?',
+    steps: [
+      ['There is something in there!', 'You feel something hard in your nose. Your finger wants to get it.', 'That hard thing is a bogey. Almost everybody picks their nose sometimes, grown-ups too.'],
+      ['What is a bogey?', 'A bogey is dried snot. It has caught dust, sand and germs for you.', 'Snot is sticky on purpose. It grabs dirt before it reaches your lungs. Little hairs push it out, and when it dries it becomes a bogey.'],
+      ['Your finger is a taxi for germs', 'Germs from your finger go into your nose. And germs from your nose go onto everything you touch.', 'The skin in your nose is very thin, with tiny blood pipes just under it. A sharp nail can scratch it, and then your nose bleeds.'],
+      ['Use a tissue', 'Tap the bogeys away! Blow gently, one side at a time, and wash your hands.', 'Is it stuck? A warm bath or shower makes a bogey soft. Then it comes out easily.']
+    ],
+    why: [
+      ['What happens if I eat it?', 'Usually nothing. But it is full of dirt and germs, so the bin is a better place.'],
+      ['Why is some snot green?', 'Your guards use a green stuff when they fight germs. Lots of guards make snot green.'],
+      ['Why do I have hairs in my nose?', 'They are a little broom that stops dust and insects.'],
+      ['Is my nose ever empty?', 'No. Your nose makes new snot all day. You swallow most of it without noticing.']
+    ],
+    quiz: [
+      ['What is a bogey?', ['Dried snot with dust', 'A tiny stone', 'A piece of brain'], 'Sticky snot catches dust and then it dries.'],
+      ['What can happen if you pick?', ['Your nose can bleed', 'Your nose falls off', 'Your ears get bigger'], 'The skin in your nose is thin.'],
+      ['What is a good way?', ['Blow in a tissue', 'Use a pencil', 'Sniff it all day'], 'A tissue catches the snot and the germs.']
+    ],
+    adult: { tip: 'Don’t punish it: it is a habit. Keep tissues at hand, trim nails short and keep hands busy. Drops of salt water help if the nose is dry.', help: 'Get help if your child has put something in their nose, if one nostril is smelly or runny, or if a nosebleed doesn’t stop after 10 to 15 minutes of pinching.', src: ['Cleveland Clinic: Eating boogers', 'https://health.clevelandclinic.org/eating-boogers'] }
+  },
+  {
+    id: 'wash-hair', group: 'clean', spot: null, short: 'Washing my hair',
+    q: 'Why do I have to wash my hair?',
+    steps: [
+      ['Not in my eyes!', 'Washing your hair is no fun if water runs into your eyes.', 'Many children don’t like it. But your hair collects a lot in a few days: sand, dust, sweat and maybe even some yoghurt.'],
+      ['Every hair has an oil maker', 'Next to each hair sits a tiny oil maker. The oil keeps your hair soft and shiny.', 'You have about a hundred thousand hairs on your head. Hair itself isn’t alive. Only the root in your skin is, and that is where it grows.'],
+      ['Oil is sticky', 'Dust and sand stick to the oil. After some days your hair feels greasy and flat.', 'Water alone can’t take oil away. Shampoo grabs the oil with one hand and the water with the other. Then everything rinses off together.'],
+      ['Shampoo time', 'Tap the dirt out of the hair! Tip your head back, and your eyes stay dry.', 'Once or twice a week is often enough for children. Curly or very dry hair needs it less often. Rinse well, because left-over shampoo itches.']
+    ],
+    why: [
+      ['Why does cutting my hair not hurt?', 'Hair isn’t alive and has no feeling. Pulling hurts, because the root is in your skin.'],
+      ['How fast does hair grow?', 'About one centimetre a month. That is as wide as your finger.'],
+      ['Why does shampoo sting?', 'Your eyes only like their own tears. Rinse with water and it stops.'],
+      ['What are white flakes?', 'Tiny bits of old skin. Everybody loses them. If there are lots, ask for a special shampoo.']
+    ],
+    quiz: [
+      ['What makes hair greasy?', ['Oil from your skin', 'Butter', 'Rain'], 'Each hair has its own oil maker.'],
+      ['What does shampoo do?', ['It takes the oil away', 'It paints your hair', 'It makes hair longer'], 'Water alone can’t take oil away.'],
+      ['Why doesn’t a haircut hurt?', ['Hair isn’t alive', 'The scissors are soft', 'You are asleep'], 'Only the root in your skin can feel.']
+    ],
+    adult: { tip: 'Give your child control: a dry flannel over the eyes, a visor, or washing a doll’s hair first. Show how greasy fingers stay greasy under water until you add soap.', help: 'Ask the pharmacist or doctor if there are itchy patches, bald spots, thick crusts or lots of flakes, or if you find lice.', src: ['KidsHealth: Your hair', 'https://kidshealth.org/en/kids/hair.html'] }
+  },
+  {
+    id: 'cut-nails', group: 'clean', spot: null, short: 'Cutting my nails',
+    q: 'Why do my nails have to be cut?',
+    steps: [
+      ['Snip, snap', 'Mum or dad comes with the nail clippers. Again?', 'Your nails grow all the time, day and night. Fingernails grow about three millimetres a month. Toenails are slower.'],
+      ['Where a nail comes from', 'A nail starts in a pocket under your skin. New nail pushes the old nail forward.', 'Nails are made of the same stuff as hair, and as horses’ hooves. The part you see isn’t alive. That is why cutting doesn’t hurt.'],
+      ['Long nails cause trouble', 'Long nails scratch, break and hide dirt.', 'Long toenails bump against your shoe with every step. A nail cut too short at the corners can grow into the skin, and that hurts.'],
+      ['Short and smooth', 'Tap the long nails to clip them!', 'Cut fingernails in a gentle curve. Cut toenails straight across. After a bath nails are soft, so then it is easier.']
+    ],
+    why: [
+      ['What are nails for?', 'They protect your fingertips and help you to pick up tiny things, scratch and peel stickers.'],
+      ['What are the white spots on my nails?', 'Usually a small bump from weeks ago. They grow out by themselves.'],
+      ['Why may I not bite my nails?', 'Germs from your nails go into your mouth, and your fingertips can get sore.'],
+      ['Will a lost nail grow back?', 'Almost always. A fingernail takes about half a year.']
+    ],
+    quiz: [
+      ['Why doesn’t cutting hurt?', ['The end of a nail isn’t alive', 'Your nail is asleep', 'The clippers are magic'], 'There is no feeling in that part.'],
+      ['How do you cut toenails?', ['Straight across', 'In a point', 'Very short at the corners'], 'Then they don’t grow into the skin.'],
+      ['When are nails soft?', ['After a bath', 'After running', 'After breakfast'], 'Water makes nails softer.']
+    ],
+    adult: { tip: 'Let your child choose the first finger, or clip while you read aloud. Biting stops better with praise and busy hands than with punishment.', help: 'See a doctor if the skin beside a nail is red, swollen, warm or has pus, or if a nail has become thick, crumbly or yellow.', src: ['CDC: Nail hygiene', 'https://www.cdc.gov/hygiene/about/nail-hygiene.html'] }
+  },
+  {
+    id: 'dentist', group: 'clean', spot: null, short: 'Going to the dentist',
+    q: 'Why do I have to go to the dentist?',
+    steps: [
+      ['Open wide!', 'The dentist looks into your mouth with a little mirror and a lamp.', 'The chair goes up and down. The mirror helps to see behind your teeth, where you can’t look yourself.'],
+      ['Looking for tiny holes', 'A hole starts so small that you can’t feel it. The dentist can see it.', 'Sugar feeds the germs on your teeth. They make acid, and acid makes a weak spot. Find it early and it can often be stopped by brushing well.'],
+      ['If there is a hole', 'The dentist cleans the hole and fills it. Then your tooth is strong again.', 'Your tooth can be put to sleep first, so you feel much less. Agree on a sign, like putting your hand up. Then the dentist stops for a moment.'],
+      ['Strong teeth', 'Tap the sugar bugs away! Then the dentist says: well done.', 'Brush twice a day with fluoride toothpaste. Fluoride makes the outside of your teeth harder. Children up to about ten need a grown-up to brush once more.']
+    ],
+    why: [
+      ['Why does the dentist wear a mask and gloves?', 'So no germs go from the dentist to you, or from you to the next child.'],
+      ['What is that noisy thing?', 'A little brush that polishes, or a small drill. It tickles and buzzes.'],
+      ['Why bother, if baby teeth fall out anyway?', 'They keep the place free for your big teeth, and a hole hurts in a baby tooth too.'],
+      ['May I bring my teddy?', 'Yes! Maybe teddy can go first.']
+    ],
+    quiz: [
+      ['Why does the dentist use a mirror?', ['To see behind your teeth', 'To comb their hair', 'To catch the sun'], 'Some places are hard to see.'],
+      ['What feeds the germs on your teeth?', ['Sugar', 'Water', 'Air'], 'Germs turn sugar into acid.'],
+      ['What can you do if you want a break?', ['Put your hand up', 'Bite', 'Run away'], 'Agree on a sign before you start.']
+    ],
+    adult: { tip: 'Play dentist at home with a spoon and a torch. Say what will happen without words like “needle” or “pain”. Go for check-ups as often as your dentist advises, usually once or twice a year.', help: 'Call the dentist for toothache, a swollen gum or a broken or knocked tooth. A knocked-out grown-up tooth is urgent: keep it in milk and go straight away. Never put a baby tooth back.', src: ['NHS: Children’s teeth', 'https://www.nhs.uk/live-well/healthy-teeth-and-gums/taking-care-of-childrens-teeth/'] }
+  },
+  {
+    id: 'sore-throat', group: 'ill', spot: null, short: 'Sore throat',
+    q: 'Why does my throat hurt?',
+    steps: [
+      ['Ouch, swallowing hurts', 'Your throat feels like it has little prickles in it.', 'It often starts with a cold. First your throat hurts, and a day later your nose starts to run.'],
+      ['Uninvited guests', 'A virus has landed in your throat. It wants to live there.', 'You breathed it in, or it was on your fingers. Most sore throats come from a virus. Sometimes it is a bacterium.'],
+      ['Your guards make it red', 'Your guards come running. That makes your throat red, warm and thick.', 'At the back of your throat sit two little balls: your tonsils. They are a guardhouse. When there is a lot of work, they swell up.'],
+      ['Something cold or soft', 'Tap the germs away! Drink something, or suck an ice lolly.', 'Drinking keeps your throat wet, and that hurts less. Most sore throats are gone in about a week, without medicine from the doctor.']
+    ],
+    why: [
+      ['What are tonsils?', 'Two little balls in your throat, full of guards. They catch germs that come in through your mouth.'],
+      ['Why does my neck feel bumpy?', 'Those are glands: more guardhouses. They swell when the guards work hard.'],
+      ['Why is my voice so strange?', 'Your voice strings are swollen too. Give them a rest by talking softly.'],
+      ['May I go to school?', 'Yes, if you feel well enough and have no fever.']
+    ],
+    quiz: [
+      ['What usually causes a sore throat?', ['A virus', 'Shouting at the moon', 'Cold water'], 'Viruses land in your throat.'],
+      ['What do tonsils do?', ['They catch germs', 'They chew food', 'They make songs'], 'They are a guardhouse in your throat.'],
+      ['What feels good on a sore throat?', ['An ice lolly', 'Dry crackers', 'Sand'], 'Cold and wet feels soothing.']
+    ],
+    adult: { tip: 'Look together in the mirror at the tonsils. Offer small sips, soft food, ice and, if needed, paracetamol by weight. Antibiotics rarely help, because it is usually a virus.', help: 'Get emergency help if your child has trouble breathing, drools or can’t swallow. Call the doctor if they hardly drink, can’t open their mouth, are very ill, or if it lasts more than a week.', src: ['NHS: Sore throat', 'https://www.nhs.uk/symptoms/sore-throat/'] }
+  },
+  {
+    id: 'tummy-ache', group: 'ill', spot: null, short: 'Tummy ache',
+    q: 'Why does my tummy hurt?',
+    steps: [
+      ['Ow, my tummy', 'Your tummy hurts. You feel like curling up.', 'Tummies ache quite often, and most of the time it passes by itself in a few hours.'],
+      ['A long, busy tube', 'In your tummy lies a very long tube. It squeezes your food along, day and night.', 'Uncoiled, your bowels are longer than a car. If there is too much air or hard poo in them, they stretch. Stretching hurts.'],
+      ['Your head talks to your tummy', 'Are you worried or excited? Your tummy can feel it too.', 'Your brain and your bowels are linked by nerves, like telephone wires. If you are tense, your tummy becomes extra sensitive. The pain is real, not made up.'],
+      ['What helps?', 'Tap the air bubbles away! Something warm, a poo or a cuddle can help.', 'Try going to the toilet, lie down with a warm cushion, or walk a little. And say it if something is worrying you.']
+    ],
+    why: [
+      ['Why does it hurt after lots of sweets?', 'Sugar pulls water into your bowels and germs make gas from it. That gives cramps.'],
+      ['Where is my stomach?', 'Higher than you think: just under your ribs, on the left. Around your belly button are your bowels.'],
+      ['Can I have tummy ache from being scared?', 'Yes. Tell somebody. Talking makes the knot in your tummy looser.'],
+      ['What is appendicitis?', 'A tiny tail on your bowel that is inflamed. It hurts more and more, low on the right. Then you need a doctor quickly.']
+    ],
+    quiz: [
+      ['What can stretch your bowels?', ['Air or hard poo', 'A song', 'Your shoes'], 'Stretching gives cramps.'],
+      ['Who talks to your tummy by nerves?', ['Your brain', 'Your hair', 'Your teeth'], 'That is why worries can hurt in your tummy.'],
+      ['What can help?', ['Going to the toilet', 'Eating more sweets', 'Hiding it'], 'A poo often takes the pain away.']
+    ],
+    adult: { tip: 'Take the pain seriously, but don’t keep asking about it. Check: has your child had a poo, eaten, slept, are there worries at school? Regular meals, water and an hour of play each day help.', help: 'Call a doctor right away for severe pain or pain that gets worse, a hard belly, pain low on the right, green or bloody vomit, blood in the poo, or a drowsy child. Make an appointment if it keeps coming back.', src: ['Healthier Together: Tummy ache', 'https://sybhealthiertogether.nhs.uk/parentscarers/worried-your-child-unwell/tummy-ache'] }
+  },
+  {
+    id: 'diarrhoea', group: 'ill', spot: null, short: 'Runny poo',
+    q: 'Why is my poo like water?',
+    steps: [
+      ['Quick, to the toilet!', 'Your tummy bubbles and you have to run. Your poo is thin, like soup.', 'Runny poo is called diarrhoea. Often it is a tummy bug: a virus that upsets your bowels.'],
+      ['Usually your bowel drinks the water', 'Food porridge is very wet. Your bowels suck the water out, and firm poo is left.', 'Each day litres of water flow through your bowels. Nearly all of it goes back into your body, so nothing is wasted.'],
+      ['Now everything rushes by', 'There are bad germs. Your bowels want them out, fast! The water has no time to be soaked up.', 'It is like flushing: annoying, but clever. The virus leaves with the poo. That is why the poo is full of virus, and washing hands is so important.'],
+      ['Little sips', 'Tap the germs away! And drink little sips, very often.', 'You lose a lot of water, so you must drink it back. Eat when you feel like it. After a few days your poo gets firm again.']
+    ],
+    why: [
+      ['Why does my bottom sting?', 'From going so often, and from the watery poo. Dab with water and ask for some cream.'],
+      ['Why must I drink if everything runs out?', 'Your body still keeps a part of each sip. Without drinks you get weak.'],
+      ['What if I can’t hold it?', 'That can happen to anyone with a tummy bug. It isn’t your fault.'],
+      ['When can I go back to school?', 'When you feel well again. In some countries, like Britain, you wait two days after the last runny poo.']
+    ],
+    quiz: [
+      ['Why is the poo so wet?', ['It rushes by too fast', 'You ate soup', 'You swam too much'], 'There is no time to soak up the water.'],
+      ['What is most important?', ['Drinking often', 'Running', 'Eating sweets'], 'You need to drink back the water you lose.'],
+      ['How do you protect others?', ['Wash your hands', 'Share your cup', 'Whisper'], 'The poo is full of germs.']
+    ],
+    adult: { tip: 'Offer sips of water or weak tea every few minutes; oral rehydration solution if it is severe. Juice and fizzy drinks can make it worse. Clean the toilet and handles daily.', help: 'Call the doctor the same day if your child drinks less than half of normal, hasn’t peed for 12 hours, has blood in the poo, severe tummy pain or keeps vomiting. Call right away if they are drowsy, confused or faint.', src: ['NHS: Diarrhoea and vomiting', 'https://www.nhs.uk/symptoms/diarrhoea-and-vomiting/'] }
+  },
+  {
+    id: 'constipation', group: 'ill', spot: null, short: 'Hard poo',
+    q: 'Why can’t my poo come out?',
+    steps: [
+      ['It won’t come', 'You push and push, but nothing happens. And it hurts.', 'This is called constipation. It is one of the most common tummy problems in children.'],
+      ['A traffic jam', 'The poo waits too long in your bowel. Your bowel keeps drinking its water. It gets dry and hard.', 'New poo queues up behind it. The jam grows, and your tummy feels full and sore.'],
+      ['Holding it in makes it harder', 'Did it hurt last time? Then you want to hold it in. But then it gets even harder.', 'That is a circle: pain, holding, harder poo, more pain. You can break it, with some help.'],
+      ['Get it moving', 'Tap the poo jam away! Drink, eat fruit and brown bread, and run around.', 'Sit on the toilet for five minutes after every meal, feet on a little stool. After a meal your bowels wake up, so that is the best moment.']
+    ],
+    why: [
+      ['Why should my feet be on a stool?', 'Then your knees are up and the way out is straighter. Poo slides out more easily.'],
+      ['How often should I poo?', 'That differs. Every day is fine, three times a week too, as long as it is soft.'],
+      ['Why is there runny poo in my pants when I am blocked?', 'Thin poo can leak past the hard lump. You can’t help that.'],
+      ['What does the special powder do?', 'It keeps water in your poo, so the poo becomes soft.']
+    ],
+    quiz: [
+      ['What makes poo hard?', ['Waiting too long', 'Drinking water', 'Jumping'], 'Your bowel keeps drinking the water.'],
+      ['When is a good moment to try?', ['After a meal', 'In the middle of the night', 'During a race'], 'Eating wakes up your bowels.'],
+      ['What helps your poo?', ['Water, fruit and running', 'Only white bread', 'Holding it in'], 'Fibre, water and moving keep it soft.']
+    ],
+    adult: { tip: 'Make toilet time calm: five minutes after breakfast, lunch and dinner, with a footstool and a book. Praise sitting, not the result. Never punish accidents.', help: 'See the doctor if two weeks of these tips don’t help, if there is blood, much pain, or accidents in the pants. Go sooner if your child also vomits, has a fever, has a swollen belly or loses weight.', src: ['NHS: Constipation in children', 'https://www.nhs.uk/baby/health/constipation-in-children/'] }
+  },
+  {
+    id: 'headache', group: 'ill', spot: null, short: 'Headache',
+    q: 'Why does my head hurt?',
+    steps: [
+      ['Boom, boom in my head', 'It feels like a drum in your head, or like a hat that is too tight.', 'Many children have a headache now and then. It usually passes within a few hours.'],
+      ['Your brain itself feels nothing', 'Funny, isn’t it? Your brain can’t feel pain. The skin, muscles and blood pipes around it can.', 'When those are tense or irritated, they send a pain message. Then it seems as if your brain hurts.'],
+      ['Your head is asking for something', 'Maybe you are thirsty, hungry or tired. Or you looked at a screen for a long time.', 'Noise, worry and a cold can give a headache too. Some children have migraine: a strong headache with feeling sick, when light and noise are horrible.'],
+      ['Give it what it needs', 'Tap the pain clouds away! Drink some water, go outside or rest in a quiet, dark room.', 'It helps to find out what your headache asks for. Write it down: when did it start, what had you done, what helped?']
+    ],
+    why: [
+      ['Can my head burst?', 'No. It feels like that, but your skull is as strong as a helmet.'],
+      ['Why does ice cream give me a headache?', 'The roof of your mouth gets cold very quickly. Your brain thinks the pain is in your forehead. It is over in a minute.'],
+      ['Do I need glasses?', 'Sometimes tired eyes give a headache. An eye test will show it.'],
+      ['Why do I need to sleep?', 'Your body tidies up while you sleep. Too little sleep makes a headache more likely.']
+    ],
+    quiz: [
+      ['What can’t feel pain?', ['Your brain itself', 'Your skin', 'Your knee'], 'The parts around your brain do feel it.'],
+      ['What may your headache ask for?', ['Water, food or rest', 'More noise', 'A tighter hat'], 'It is often a message from your body.'],
+      ['What helps?', ['A quiet, dark room', 'A loud drum', 'Watching more TV'], 'Rest lets your head calm down.']
+    ],
+    adult: { tip: 'Go through the list together: drunk, eaten, slept, screens, worries? Regular days prevent many headaches. Give paracetamol only if it is bad and not on many days.', help: 'Call right away for sudden, terrible headache, or headache with fever, stiff neck, drowsiness, spots, vomiting, or after a blow to the head. Make an appointment for children under 6, or if it comes often or wakes your child.', src: ['NHS: Headaches', 'https://www.nhs.uk/symptoms/headaches/'] }
+  },
+  {
+    id: 'car-sick', group: 'ill', spot: null, short: 'Car sick',
+    q: 'Why do I feel sick in the car?',
+    steps: [
+      ['Stop the car!', 'You are in the back seat with a book. Suddenly you feel funny.', 'You turn pale, you sweat, and your mouth fills with spit. Many children have this, on boats and buses too.'],
+      ['Your ear feels bends', 'Deep in your ear is a balance meter with water in it. In every bend the water moves.', 'So your ear reports: we are moving! Turning left! Braking!'],
+      ['Your eyes say something else', 'You look at your book. Your eyes say: we are sitting still.', 'Your brain gets two stories that don’t match. It gets confused, and your tummy gets upset. Doctors think that is how it works.'],
+      ['Look far away', 'Tap the dizzy stars away! Look through the front window, at something far away.', 'Then your eyes and ears tell the same story again. Fresh air, a break and a nap help as well. Leave your book and tablet in the bag.']
+    ],
+    why: [
+      ['Why isn’t the driver sick?', 'The driver looks at the road and knows when a bend is coming.'],
+      ['Will I grow out of it?', 'Often, yes. It is worst in children from about two to twelve.'],
+      ['Should I travel with an empty tummy?', 'No, eat something small. Too full isn’t good either.'],
+      ['What if I have to throw up?', 'Then use a bag or a tub. After that you often feel better.']
+    ],
+    quiz: [
+      ['Where is your balance meter?', ['Deep in your ear', 'In your toes', 'In your nose'], 'It is a tiny set of tubes with water.'],
+      ['Why does your brain get confused?', ['Eyes and ears tell different stories', 'The car is red', 'You are too big'], 'One says moving, the other says still.'],
+      ['Where should you look?', ['Far away, ahead', 'At your tablet', 'At your shoes'], 'Then your eyes can see the movement.']
+    ],
+    adult: { tip: 'Eat something light beforehand, stop regularly, open a window, play listening games. Medicine isn’t well proven in children and makes them drowsy, so ask a pharmacist first.', help: 'Talk to the doctor if your child is also dizzy or sick without travelling, or if trips stay miserable whatever you try.', src: ['NHS: Motion sickness', 'https://www.nhs.uk/conditions/motion-sickness/'] }
+  },
+  {
+    id: 'pink-eye', group: 'ill', spot: null, short: 'Sticky pink eye',
+    q: 'Why are my eyes stuck together?',
+    steps: [
+      ['My eye won’t open!', 'You wake up and your eye is glued shut with yellow goo.', 'Your eye is pink or red too. It feels as if there is sand in it.'],
+      ['Visitors in your eye', 'A germ has landed in the thin skin over your eye. Maybe you rubbed with your hand.', 'It is often the same virus as a cold, or a bacterium. With hay fever eyes get red too, but then they mostly itch and run.'],
+      ['The goo is a cleaner', 'Your eye makes extra tears and slime to wash the germs out. At night it dries into crusts.', 'Your blood pipes open wide to bring guards. That is why the white of your eye looks pink.'],
+      ['Wipe softly', 'Tap the crusts away! Use a wet cotton pad, a new one for each eye.', 'Usually it goes away by itself in a week or so. Wash your hands often and have your own towel, or your family will get it too.']
+    ],
+    why: [
+      ['Can I go blind from this?', 'No. It looks scary but it is almost always harmless.'],
+      ['Why may I not rub?', 'Rubbing takes the germs to your other eye and to everything you touch.'],
+      ['What is the sleep in my eyes on normal days?', 'Dried tears and dust. In the daytime you blink them away.'],
+      ['May I go to school?', 'Usually yes, if you feel well. Wash your hands a lot.']
+    ],
+    quiz: [
+      ['Why is your eye pink?', ['Extra blood brings guards', 'Someone coloured it in', 'You ate beetroot'], 'The tiny blood pipes open wide.'],
+      ['How do you clean your eye?', ['With a wet pad', 'With your sleeve', 'With soap'], 'Use a new one for each eye.'],
+      ['How do you stop it spreading?', ['Wash hands, own towel', 'Share your pillow', 'Rub both eyes'], 'Germs travel on hands and towels.']
+    ],
+    adult: { tip: 'Wipe with cooled boiled water, one pad per eye. Drops from the doctor are often not needed. Schools in the Netherlands and Britain normally let children come.', help: 'Call the doctor for real eye pain, trouble with light, blurred sight, a very red or swollen eye, or a newborn with sticky red eyes. Make an appointment if it lasts more than a week.', src: ['NHS: Conjunctivitis', 'https://www.nhs.uk/conditions/conjunctivitis/'] }
+  },
+  {
+    id: 'asthma', group: 'ill', spot: null, short: 'Asthma and puffers',
+    q: 'Why does my breathing whistle?',
+    steps: [
+      ['Wheeee', 'You breathe out and it whistles. Your chest feels tight.', 'Some children have asthma. Quite a lot, in fact: there is often one or more in every class.'],
+      ['Little pipes in your lungs', 'Your lungs are full of tiny pipes, like an upside-down tree. Air goes in and out through them.', 'At the ends of the branches are millions of little air bags. There the good stuff from the air goes into your blood.'],
+      ['The pipes get narrow', 'With asthma the pipes are easily annoyed. By a cold, smoke, pollen, dust or cold air. Then they squeeze shut a little.', 'The inside gets thick and slimy as well. Air has to squeeze through a narrow gap, and that whistles, like a flute.'],
+      ['The puffer opens the pipes', 'Tap the tight rings away! The puffer makes the pipes wide again.', 'The puff goes straight to your lungs. With a big tube on it, it works better. Some children also take a puff every day to keep the pipes calm.']
+    ],
+    why: [
+      ['Can I catch asthma from someone?', 'No. You can’t give it to anyone.'],
+      ['May I play sports?', 'Yes! Many top athletes have asthma. Sometimes you take a puff first.'],
+      ['Will it go away?', 'In some children it gets less when they grow. In others it stays, but puffers keep it calm.'],
+      ['Why is there a big tube on the puffer?', 'It catches the cloud, so you can breathe it in quietly.']
+    ],
+    quiz: [
+      ['What whistles?', ['Air in narrow pipes', 'A bird in your tummy', 'Your teeth'], 'Narrow pipes sound like a flute.'],
+      ['What does the puffer do?', ['It opens the pipes', 'It makes bubbles', 'It cools your nose'], 'Then the air can flow again.'],
+      ['Can you catch asthma?', ['No, never', 'Yes, by shaking hands', 'Only on Mondays'], 'It isn’t caused by a germ.']
+    ],
+    adult: { tip: 'Let your child breathe through a straw for a moment: that is what tight pipes feel like. Know the action plan, keep the reliever puffer close, and keep the home smoke-free.', help: 'Tight chest: stay calm, give the reliever as agreed and phone the doctor. Call your emergency number if your child can hardly talk, turns blue around the lips or gets drowsy.', src: ['NHS: Asthma', 'https://www.nhs.uk/conditions/asthma/'] }
+  },
+  {
+    id: 'eczema', group: 'ill', spot: null, short: 'Eczema',
+    q: 'Why does my skin itch so much?',
+    steps: [
+      ['Itch, itch, itch', 'You have red, dry patches, often in your elbows and behind your knees.', 'This is eczema. Many children have it. You were born with skin that dries out easily.'],
+      ['Your skin is a wall', 'Skin is a wall of little bricks. In between there is grease that keeps the water in.', 'With eczema there are gaps in the wall. Water leaks out, and things that prickle can get in.'],
+      ['Scratching makes the gaps bigger', 'The guards get angry and it itches. You scratch. Then the wall breaks even more.', 'It goes round and round: itching, scratching, broken skin, more itching. Scratching feels good for a moment, but keeps the itch alive.'],
+      ['Fix the wall', 'Tap to rub cream on the dry patches!', 'Cream fills the gaps, like plaster on a wall. Rub it in every day, also when the skin looks good. A short, lukewarm shower is better than a long hot bath.']
+    ],
+    why: [
+      ['Is eczema catching?', 'No. You may hold hands, play and swim together.'],
+      ['Do I get it from food?', 'Usually not. It is the way your skin is made.'],
+      ['Why does it itch more at night?', 'You are warm in bed, and there is nothing else to think about.'],
+      ['Will it go away?', 'In many children it gets much less when they grow up.']
+    ],
+    quiz: [
+      ['What is your skin like?', ['A wall that keeps water in', 'A net', 'A window'], 'With eczema there are gaps in the wall.'],
+      ['What does cream do?', ['It fills the gaps', 'It colours your skin', 'It makes hair grow'], 'It keeps the water in your skin.'],
+      ['Is it catching?', ['No', 'Yes', 'Only by waving'], 'It is just how your skin is made.']
+    ],
+    adult: { tip: 'Rub in greasy ointment at least once a day. Showers 5 to 10 minutes, lukewarm, little soap, then pat dry. Short nails and cotton clothes help. Use hormone cream just as the doctor explained; that is safe.', help: 'See the doctor if the itch keeps your child awake, if ointment doesn’t help enough, or if there are yellow crusts or wet patches. Call the same day for painful blisters or fever with bad eczema.', src: ['NHS: Atopic eczema', 'https://www.nhs.uk/conditions/atopic-eczema/'] }
+  },
+  {
+    id: 'warts', group: 'ill', spot: null, short: 'Warts',
+    q: 'Why is there a bump on my hand?',
+    steps: [
+      ['A funny little bump', 'There is a hard bump on your finger. It looks like a tiny cauliflower.', 'That is a wart. Lots of schoolchildren have one, on their hands or under their feet.'],
+      ['A virus in the top of your skin', 'A tiny virus got in through a little crack. It tells your skin: grow, grow, grow!', 'So your skin makes far too much of itself in one spot. That makes a hard lump. It can take months before you see anything.'],
+      ['Your guards are looking for it', 'The virus hides well. Sometimes it takes your guards a year or longer to find it.', 'When they find it, the wart gets smaller and disappears. In half of the children that happens within a year.'],
+      ['Bye-bye, wart', 'Tap the warts away! In real life you need a lot more patience.', 'You can leave a wart alone. If it hurts, the doctor can freeze it or give an ointment. That doesn’t always work straight away.']
+    ],
+    why: [
+      ['Do I get warts from toads?', 'No, that is a fairy tale. Toads just have bumpy skin.'],
+      ['Why are there black dots in it?', 'Those are tiny blood pipes in the wart.'],
+      ['May I pick at it?', 'Better not. It can bleed, and the virus can spread.'],
+      ['May I go swimming?', 'Yes. A plaster over it is a good idea.']
+    ],
+    quiz: [
+      ['What gives you a wart?', ['A virus', 'A toad', 'A dirty look'], 'It lives in the top of your skin.'],
+      ['What usually happens to warts?', ['They go away by themselves', 'They turn into frogs', 'They fall in the soup'], 'Your guards find the virus in the end.'],
+      ['What should you not do?', ['Pick at it', 'Leave it alone', 'Swim'], 'Picking can spread the virus.']
+    ],
+    adult: { tip: 'Waiting is a perfectly good treatment. Pharmacy products take weeks and can irritate the skin; never use them on the face. Small bumps with a dimple are something else: molluscum, also harmless.', help: 'See the doctor if you aren’t sure it is a wart, if it bleeds, changes or hurts a lot, if it is on the face or genitals, or if there are more and more of them.', src: ['NHS: Warts and verrucas', 'https://www.nhs.uk/conditions/warts-and-verrucas/'] }
+  },
+  {
+    id: 'worms', group: 'ill', spot: null, short: 'Tiny worms',
+    q: 'Why does my bottom itch at night?',
+    steps: [
+      ['Itchy bottom!', 'You are in bed and your bottom itches. Really itches.', 'Sometimes you see little white threads in your poo, about a centimetre long. They move! These are threadworms.'],
+      ['How do they get in?', 'You swallowed worm eggs. They are so small that you can’t see them.', 'The eggs stick to hands, toys, door handles and sand. Finger in your mouth, and in they go. It happens in very clean families too.'],
+      ['The night shift', 'At night the mummy worm crawls out and lays eggs next to your bottom. That itches.', 'You scratch in your sleep. The eggs get under your nails, and in the morning they go into your mouth. Then it starts all over again.'],
+      ['Out with the worms', 'Tap the worms away! A tablet, short nails and clean hands do the trick.', 'Everyone at home joins in: washing hands, clean pants each day, clean sheets. After two weeks there is often a second tablet for the last eggs.']
+    ],
+    why: [
+      ['Are the worms dangerous?', 'No. They are only a nuisance.'],
+      ['Did I get them from a dog or cat?', 'No, these worms only live in people.'],
+      ['Are they earthworms?', 'No, those live in the garden. These are as thin as a thread.'],
+      ['Is it because I am dirty?', 'No! Very many children have them now and then.']
+    ],
+    quiz: [
+      ['How do the worms get into your tummy?', ['You swallow tiny eggs', 'They jump in', 'Through your ear'], 'The eggs stick to your fingers.'],
+      ['When does it itch most?', ['At night', 'At lunch', 'In the snow'], 'Then the worm lays her eggs.'],
+      ['What helps?', ['Washing hands and short nails', 'Scratching', 'Sweets'], 'Then no eggs go into your mouth.']
+    ],
+    adult: { tip: 'Keep it light: no shame, no blame. Mebendazole is sold at the pharmacy for ages 2 and up, with a repeat after two weeks. Wash hands before eating, shower in the morning, wash bedding hot. School is fine.', help: 'Ask the doctor or pharmacist before treating a child under 2, or if you are pregnant or breastfeeding. See the doctor if the worms stay after two treatments, or if the worm looks different.', src: ['NHS: Threadworms', 'https://www.nhs.uk/conditions/threadworms/'] }
+  },
+  {
+    id: 'hand-foot-mouth', group: 'ill', spot: null, short: 'Hand, foot and mouth',
+    q: 'Why do I have blisters on my hands and feet?',
+    steps: [
+      ['Spots in three places', 'First you have a bit of a fever. Then come little blisters: in your mouth, on your hands and on your feet.', 'The name says it all: hand, foot and mouth disease. Mostly small children get it.'],
+      ['A virus that travels', 'The virus jumps from child to child, by coughs, drool, toys and hands.', 'It is also in the blisters and in poo. So it goes round quickly in a playgroup or at school.'],
+      ['Eating stings', 'The blisters in your mouth sting when you eat, above all with orange juice.', 'Your guards are already busy. In about a week, two at most, it is all over. There is no medicine for it and you don’t need one.'],
+      ['Cold and soft', 'Tap the virus away! Cold water, custard or an ice lolly are nice for your mouth.', 'Drinking is the most important thing. Eating can wait. Wash your hands a lot, so the baby next door doesn’t get it.']
+    ],
+    why: [
+      ['Do I get this from cows?', 'No. Cows have another disease with a similar name. You can’t catch that from each other.'],
+      ['Do the blisters itch?', 'Usually not much. They can feel sore. Leave them closed.'],
+      ['Can my nails fall off?', 'Sometimes a nail comes loose weeks later. It doesn’t hurt, and a new one grows.'],
+      ['Can I get it again?', 'Yes, because there are several viruses that cause it.']
+    ],
+    quiz: [
+      ['Where do the blisters come?', ['Mouth, hands and feet', 'Only on your hair', 'In your shoes'], 'That is where the name comes from.'],
+      ['What feels nice in your mouth?', ['An ice lolly', 'Orange juice', 'Crisps'], 'Cold and soft doesn’t sting.'],
+      ['What matters most?', ['Drinking', 'Running', 'Colouring'], 'Drinking prevents drying out.']
+    ],
+    adult: { tip: 'Offer cold drinks through a straw, yoghurt and ice. Paracetamol helps against the pain. A child who feels well may go to school or playgroup; do tell the staff.', help: 'Call the doctor if your child drinks less than half of normal, pees very little, is drowsy or keeps crying. If you are pregnant and close to your due date, ask your midwife or doctor for advice.', src: ['NHS: Hand, foot and mouth disease', 'https://www.nhs.uk/conditions/hand-foot-mouth-disease/'] }
+  },
+  {
+    id: 'impetigo', group: 'ill', spot: null, short: 'Yellow crusts',
+    q: 'Why do I have yellow crusts by my mouth?',
+    steps: [
+      ['Honey on my face?', 'There are crusts by your nose or mouth. They look like dried honey.', 'This is called impetigo. In Dutch it is called “currant beard”, because the crusts look like currants!'],
+      ['Bacteria under a scratch', 'Bacteria live on your skin. Through a scratch or a sore nose they get in.', 'There they make little blisters. The blisters break, the wet dries, and that makes a yellow crust.'],
+      ['Your fingers carry it along', 'The wet stuff is full of bacteria. If you touch it and then your arm, a new spot can start there.', 'It can jump to other children too, by hands, towels and toys. So: don’t touch.'],
+      ['Clean and off you go', 'Tap the bacteria away! Wash your hands, keep nails short and use the ointment.', 'The ointment kills the bacteria. Without it, it takes one to three weeks. It hardly ever leaves a scar.']
+    ],
+    why: [
+      ['Does it hurt?', 'Usually not. It can itch a bit.'],
+      ['May I pick the crusts off?', 'No, that gives the bacteria a new door.'],
+      ['May I go to school?', 'That depends on where you live. In the Netherlands you can. In Britain you wait until the spots are dry, or two days after starting antibiotics.'],
+      ['Is it real honey?', 'No! Please don’t lick it.']
+    ],
+    quiz: [
+      ['What causes the crusts?', ['Bacteria in your skin', 'Honey', 'Currants'], 'They get in through a scratch.'],
+      ['How does it move to a new spot?', ['On your fingers', 'By plane', 'By singing'], 'The wet is full of bacteria.'],
+      ['What helps?', ['Ointment and clean hands', 'Picking', 'Sharing towels'], 'The ointment kills the bacteria.']
+    ],
+    adult: { tip: 'Give your child their own towel, wash hands often and keep nails short. Don’t use alcohol or iodine. Dab on the ointment and wash your own hands afterwards.', help: 'Make an appointment if you think it is impetigo, or if it isn’t getting better after a few days of treatment. Call the same day if your child is ill or has a fever, or if the skin around it is red, hot and swollen.', src: ['NHS: Impetigo', 'https://www.nhs.uk/conditions/impetigo/'] }
+  },
+  {
+    id: 'food-allergy', group: 'ill', spot: null, short: 'Food allergy',
+    q: 'Why can’t my friend eat peanuts?',
+    steps: [
+      ['No nuts, please', 'At the party your friend always asks: are there peanuts in this?', 'Some children have an allergy. That can be to peanuts, nuts, milk, egg, fish or something else.'],
+      ['The guards make a mistake', 'Peanuts aren’t dangerous. But your friend’s guards think: help, an enemy!', 'They remember the food. The next time they see it, they sound a big alarm straight away.'],
+      ['A big alarm', 'Then you get itching, lumps, a thick lip, tummy ache or trouble breathing.', 'Sometimes the alarm is so big that the whole body joins in. That is dangerous, so then everybody must act fast.'],
+      ['How do you help?', 'Tap the food with nuts away! Always ask first before you share something.', 'Some children carry a special pen with medicine. If your friend can’t breathe well: call a grown-up at once.']
+    ],
+    why: [
+      ['Is a tiny bit all right?', 'No. For some children even a crumb is too much.'],
+      ['Can you grow out of it?', 'Often with milk and egg. Less often with peanuts and nuts.'],
+      ['Is it the same as not liking something?', 'No. Not liking isn’t dangerous. An allergy can be.'],
+      ['Can I catch an allergy?', 'No, you can’t get it from someone else.']
+    ],
+    quiz: [
+      ['Who makes the mistake?', ['The guards in the body', 'The cook', 'The peanut'], 'They think that food is an enemy.'],
+      ['What do you do before sharing food?', ['Ask first', 'Close your eyes', 'Eat it quickly'], 'Then your friend stays safe.'],
+      ['Your friend can’t breathe well. What now?', ['Get a grown-up at once', 'Wait a while', 'Tell a joke'], 'Every minute counts.']
+    ],
+    adult: { tip: 'Practise the sentence “Stop, I need help” and where the pen is. Read labels every time, because recipes change. Tell school, clubs and party hosts.', help: 'Trouble breathing, a hoarse voice, swollen tongue or throat, drowsy or fainting? Use the adrenaline pen right away in the outer thigh and call your emergency number, even if it seems to get better.', src: ['NHS: Food allergy', 'https://www.nhs.uk/conditions/food-allergy/'] }
+  },
+  {
+    id: 'flu', group: 'ill', spot: null, short: 'Flu',
+    q: 'Why does everything hurt when I have flu?',
+    steps: [
+      ['Suddenly really ill', 'In the morning you were playing. In the afternoon you only want to lie down.', 'Flu is different from a cold. It comes quickly and you feel ill from head to toe.'],
+      ['The flu virus', 'The flu virus lands in your nose and throat. There it makes thousands of copies.', 'It wears a coat that changes every year. So your guards don’t recognise it, and you can get flu again.'],
+      ['Your guards make you achy', 'Your guards shout messages through your whole body. Those messages make your arms and legs ache and make you tired.', 'So it isn’t the virus in your legs, it is your own army at work. The messages also turn up the heat: fever.'],
+      ['Rest is your job', 'Tap the virus away! Sleep, drink and snuggle under a blanket.', 'Your body needs all its energy for the fight. Most children feel better after a few days to a week. You can stay tired a bit longer.']
+    ],
+    why: [
+      ['What is the difference with a cold?', 'With a cold you mostly have a runny nose. With flu you are really ill.'],
+      ['Why do people get a flu jab?', 'It shows this year’s coat to the guards, so they are ready.'],
+      ['Why don’t I want to eat?', 'Your body saves its strength. Drinking is more important now.'],
+      ['When may I go back to school?', 'When the fever has gone and you feel like playing again.']
+    ],
+    quiz: [
+      ['Why do your legs ache?', ['From the messages of your guards', 'From new shoes', 'From lying in bed'], 'Your army shouts through your whole body.'],
+      ['What does the flu virus change each year?', ['Its coat', 'Its shoes', 'Its name tag'], 'So the guards don’t recognise it.'],
+      ['What is your job now?', ['Resting and drinking', 'Sports', 'Tidying up'], 'Your body needs its energy.']
+    ],
+    adult: { tip: 'Let your child choose: bed, sofa, story. Offer small sips often. Paracetamol by weight is fine for pain or misery, but fever itself needn’t be treated. Never give children aspirin.', help: 'Call right away if your child breathes fast or with difficulty, is hard to wake, has a stiff neck or spots that don’t fade, drinks less than half, or gets worse again after getting better.', src: ['NHS: Flu', 'https://www.nhs.uk/conditions/flu/'] }
+  },
+  {
+    id: 'croup', group: 'ill', spot: null, short: 'A barking cough',
+    q: 'Why do I bark like a dog at night?',
+    steps: [
+      ['Woof, woof!', 'In the middle of the night you wake up. You cough and it sounds like a dog. Or a seal!', 'This is called croup. It is mostly small children who get it. It sounds scarier than it usually is.'],
+      ['Your voice box is swollen', 'In your throat sits your voice box. A cold virus made it thick.', 'Children have a narrow throat. If the skin inside swells just a little, there is much less room for the air.'],
+      ['Air through a small gap', 'The air has to squeeze past. That makes a rough, noisy sound when you breathe in.', 'If you cry, you breathe harder and it squeezes even more. So staying calm really helps.'],
+      ['Quiet and cosy', 'Tap the scary clouds away! Sit up on a lap, with a story and a sip of water.', 'Usually it is over after a few hours. It can come back the next night. After two or three days it is really gone.']
+    ],
+    why: [
+      ['Why does it come at night?', 'At night you lie flat and your throat swells more easily. Your body also makes less of its own swelling medicine then.'],
+      ['Am I turning into a dog?', 'No! Your voice comes back when the swelling goes down.'],
+      ['What does the doctor do?', 'If needed, the doctor gives a drink that makes the swelling go down.'],
+      ['Will I always get it?', 'No. When you grow, your throat gets wider. After about six years old it is rare.']
+    ],
+    quiz: [
+      ['What is swollen?', ['Your voice box', 'Your tail', 'Your tongue'], 'That is why your cough sounds like barking.'],
+      ['What helps you breathe?', ['Staying calm', 'Crying loudly', 'Running'], 'Then the air squeezes less.'],
+      ['How should you sit?', ['Up straight on a lap', 'Upside down', 'Under the bed'], 'Sitting up gives more room.']
+    ],
+    adult: { tip: 'Your calm is the best medicine: lift your child up, talk softly, watch a film together. Steam has never been proven to work and can burn, so leave the kettle alone.', help: 'Call the doctor or emergency line at once if your child struggles for breath, pulls in the skin between the ribs, makes noise even when calm, drools, can’t swallow, turns blue or pale, or gets drowsy.', src: ['NHS: Croup', 'https://www.nhs.uk/conditions/croup/'] }
+  },
+  {
+    id: 'medicine', group: 'ill', spot: null, short: 'Taking medicine',
+    q: 'Why do I have to take medicine?',
+    steps: [
+      ['Yuck, a spoonful', 'The syrup tastes odd. Do you really have to?', 'Medicine often tastes bitter. That is why there is sometimes strawberry flavour in it.'],
+      ['A helper for your guards', 'Mostly your guards win by themselves. Sometimes they can use a helper.', 'There are all kinds of helpers: against pain, against itching, against bacteria. Each has its own job.'],
+      ['How does it know where to go?', 'You swallow it. From your tummy it goes into your blood. And your blood goes everywhere!', 'The medicine floats past every part of you. Only in the right place does it fit, like a key in a lock.'],
+      ['Swallow, and finished', 'Tap the bacteria away! Medicine helps your guards.', 'Always take medicine from a grown-up, never by yourself. Too much is dangerous. If the doctor says a week, then finish the week.']
+    ],
+    why: [
+      ['Why don’t I get medicine for a cold?', 'A cold comes from a virus. Antibiotics only work on bacteria. Your guards can do it by themselves.'],
+      ['Why may I not take it myself?', 'Your dose fits your weight. Too much can make you very ill.'],
+      ['Is medicine sweets?', 'No, never. Even if it looks or tastes like it.'],
+      ['What if I hate the taste?', 'Drink something cold first, or take a bite of something you like straight after.']
+    ],
+    quiz: [
+      ['How does medicine travel?', ['Through your blood', 'By bike', 'Through your hair'], 'Your blood goes everywhere.'],
+      ['What do antibiotics work against?', ['Bacteria', 'Viruses', 'Bad moods'], 'They do nothing against a virus.'],
+      ['Who gives you medicine?', ['A grown-up', 'You, by yourself', 'Your teddy'], 'Too much is dangerous.']
+    ],
+    adult: { tip: 'Be honest: “it tastes bad, it takes three seconds”. Give a choice: spoon or syringe, now or after the story. Measure by weight with the supplied syringe, and keep everything locked away.', help: 'Has your child taken too much, or something that wasn’t for them? Call the doctor or poison line right away, even if nothing seems wrong. Call your emergency number for drowsiness or breathing trouble.', src: ['HealthyChildren: How do antibiotics work?', 'https://healthychildren.org/English/health-issues/conditions/treatments/Pages/How-Do-Antibiotics-Work.aspx'] }
+  },
+  {
+    id: 'splinter', group: 'ouch', spot: null, short: 'A splinter',
+    q: 'Why does a tiny splinter hurt so much?',
+    steps: [
+      ['Ouch, my finger!', 'You ran your hand over the wood. Now there is something in your finger.', 'A splinter is a tiny sharp piece of wood. It can also be a thorn or a bit of glass.'],
+      ['Fingers feel everything', 'Your fingertips are packed with feelers. That is handy for feeling, but a splinter really stings there.', 'There are thousands of little feelers in each fingertip. On your back there are far fewer. A splinter there would hurt less.'],
+      ['The guards want it out', 'Your guards see something strange. They gather round it and push.', 'That makes it red and thick. If the splinter stays, a little white pus may come. Often your skin pushes the splinter out in the end.'],
+      ['Tweezers to the rescue', 'Tap the splinters out! A grown-up pulls it out with clean tweezers.', 'Pull in the same direction as it went in, nice and slowly. Then wash your finger with water and stick a plaster on.']
+    ],
+    why: [
+      ['Can a splinter travel to my heart?', 'No, that is just a story. It stays where it is until it comes out.'],
+      ['Why not leave it in?', 'There are germs on it. Your skin can get infected.'],
+      ['Does it hurt when it is pulled out?', 'A little sting. After that it feels better straight away.'],
+      ['What if it is too deep?', 'Then the doctor gets it out. They have good tools for that.']
+    ],
+    quiz: [
+      ['Why does a splinter hurt so much in your finger?', ['There are many feelers there', 'Your finger is small', 'Wood is hot'], 'Your fingertips feel very well.'],
+      ['What do your guards do?', ['They push it out', 'They eat wood', 'They sleep'], 'They don’t want strange things in your body.'],
+      ['What do you use to get it out?', ['Clean tweezers', 'Your teeth', 'A fork'], 'Clean tweezers bring no germs in.']
+    ],
+    adult: { tip: 'Clean the tweezers with alcohol, use good light, and let your child count aloud. Wash afterwards. Don’t squeeze: the splinter can break or go deeper.', help: 'See the doctor for a deep or big splinter, glass, one under a nail or near the eye, or if the skin gets red, hot or full of pus. Ask about a tetanus jab if your child hasn’t had all vaccinations.', src: ['Etos: Splinters (in Dutch)', 'https://www.etos.nl/advies/ehbo/splinter-in-vinger-of-voet/'] }
+  },
+  {
+    id: 'blister', group: 'ouch', spot: null, short: 'A blister',
+    q: 'Why is there a bubble on my heel?',
+    steps: [
+      ['New shoes, long walk', 'Your new shoes are lovely. But now your heel burns.', 'You get a blister where something rubs in the same place again and again: a shoe, a rake, the monkey bars.'],
+      ['Two layers come apart', 'Your skin has layers, like a sandwich. By rubbing, the top layer comes loose.', 'The top layer moves with your shoe, and the one below stays with your foot. Until they let go of each other.'],
+      ['A little water cushion', 'Your body fills the gap with water. That is a cushion that protects the new skin.', 'Under the cushion your body builds new skin, nicely clean and wet. After about a week the old skin dries and falls off.'],
+      ['Leave it closed', 'Tap to put plasters on the blisters!', 'The top is the best plaster there is. Don’t pop it. Put a soft plaster on it and wear other shoes for a while.']
+    ],
+    why: [
+      ['What is in the bubble?', 'Clear water from your blood. In a blood blister there is a bit of blood too.'],
+      ['Why may I not pop it?', 'Then there is a hole that germs can get through. And it hurts more.'],
+      ['What if it pops by itself?', 'Wash it with water, leave the loose skin on, and stick a plaster on.'],
+      ['Why do guitar players have hard fingertips?', 'If you rub often, your skin makes itself thicker. That is called a callus.']
+    ],
+    quiz: [
+      ['How do you get a blister?', ['By rubbing', 'By sleeping', 'By laughing'], 'Rubbing makes the layers let go.'],
+      ['What does the water do?', ['It protects the new skin', 'It waters plants', 'It makes you thirsty'], 'It is a little cushion.'],
+      ['What is best?', ['Leaving it closed', 'Popping it', 'Pulling the skin off'], 'The top is a natural plaster.']
+    ],
+    adult: { tip: 'Rub two pieces of cloth over each other to show how layers slide. Prevent it with well-fitting shoes, dry socks and a plaster before a long walk.', help: 'See the doctor if a blister is full of pus, if the skin around it is red and hot, if blisters come without a reason, or after a burn, sunburn or allergic reaction.', src: ['NHS: Blisters', 'https://www.nhs.uk/conditions/blisters/'] }
+  },
+  {
+    id: 'bumped-head', group: 'ouch', spot: null, short: 'A bump on my head',
+    q: 'Why do I get a bump when I hit my head?',
+    steps: [
+      ['Bonk!', 'You run into the table. Bonk! And there is a lump, as big as an egg.', 'It looks like something is growing. But it is only a bag of fluid under your skin.'],
+      ['Nowhere else to go', 'Under the skin of your head is hard bone. Tiny blood pipes break and the blood can only go up.', 'On your thigh there is a soft muscle, so blood spreads out and you get a bruise. On your head it makes a lump.'],
+      ['Your brain wears a helmet', 'Your skull is a hard helmet. Your brain floats inside it in a layer of water.', 'So your brain can take a small knock. With a hard blow it can get shaken. That is called a concussion, and then you need rest.'],
+      ['Cool it', 'Tap the pain stars away! Hold something cold on it, wrapped in a cloth.', 'Cold makes the pipes narrow, so less leaks out. After a few days the bump is gone. Always tell a grown-up that you bumped your head.']
+    ],
+    why: [
+      ['Does a bump mean my brain is hurt?', 'Usually not. The bump is on the outside of your skull.'],
+      ['Why do grown-ups keep asking me questions?', 'They want to see if your brain is working well. Just answer them.'],
+      ['May I go to sleep?', 'Yes. If you are tired you may sleep. A grown-up keeps an eye on you.'],
+      ['Why do I need a bike helmet?', 'The helmet breaks, so your head doesn’t have to.']
+    ],
+    quiz: [
+      ['Why does the bump go outwards?', ['Under it is hard bone', 'It wants to see the sun', 'Your head is empty'], 'The blood can’t go inwards.'],
+      ['What protects your brain?', ['Your skull', 'Your ears', 'Your hat'], 'It is a hard helmet of bone.'],
+      ['What do you hold on it?', ['Something cold in a cloth', 'A hot pan', 'A magnet'], 'Cold stops the leaking.']
+    ],
+    adult: { tip: 'Cool for no more than 10 minutes, with a cloth in between. Watch your child closely for the first hours and don’t leave them alone for 24 hours. Waking them all night isn’t normally needed.', help: 'Call your emergency number if your child is unconscious or has a fit. Call a doctor at once for vomiting, a worsening headache, drowsiness, odd behaviour, double vision, fluid from ear or nose, or a fall from over a metre.', src: ['NHS: Head injury and concussion', 'https://www.nhs.uk/conditions/head-injury-and-concussion/'] }
+  },
+  {
+    id: 'wasp-sting', group: 'ouch', spot: null, short: 'Wasp or bee sting',
+    q: 'Why does a wasp sting hurt so much?',
+    steps: [
+      ['Bzzz… OW!', 'A wasp lands on your lemonade. You wave your arms and… ow!', 'A wasp isn’t angry with you. It stings when it gets a fright or feels trapped.'],
+      ['A needle with poison', 'At the back of a wasp is a hollow needle. Through it goes a drop of poison into your skin.', 'The poison makes your feelers shout “pain!”. A bee has hooks on its sting, so the sting stays in your skin. A wasp can sting again.'],
+      ['Red and swollen', 'Your guards rush to the poison. Your skin gets red, thick and itchy.', 'After a few hours it hurts less. The itch can stay for a few days. Then your guards have cleared up all the poison.'],
+      ['Sting out, then cool', 'Tap the wasps away! Get the sting out fast and put something cold on it.', 'Next time: stay still and walk away slowly. Look in your cup before you drink, and use a straw.']
+    ],
+    why: [
+      ['Do bees die after stinging?', 'Honey bees do. Their sting stays behind. Wasps don’t.'],
+      ['Why do wasps like lemonade?', 'They love sugar, most of all at the end of the summer.'],
+      ['What are wasps good for?', 'They catch lots of flies and mosquitoes, and they help flowers.'],
+      ['Why does my friend carry a pen for it?', 'Some people are allergic. The pen has medicine that helps very fast.']
+    ],
+    quiz: [
+      ['Why does a wasp sting?', ['It is frightened', 'It is hungry', 'It wants to play'], 'It thinks it is in danger.'],
+      ['What goes into your skin?', ['A drop of poison', 'Honey', 'Lemonade'], 'The poison makes the pain.'],
+      ['What do you do if a wasp comes?', ['Stay still and walk away', 'Hit at it', 'Scream'], 'Then it doesn’t get a fright.']
+    ],
+    adult: { tip: 'Remove a sting quickly; how you do it matters less than doing it fast. Cool for about 10 minutes. An anti-itch gel can help. Check cups and cans outdoors.', help: 'Call your emergency number for trouble breathing, a swollen tongue or throat, dizziness or fainting, or a rash all over. Call as well for a sting in the mouth or throat, or if there are many stings.', src: ['NHS: Insect bites and stings', 'https://www.nhs.uk/conditions/insect-bites-and-stings/'] }
+  },
+  {
+    id: 'tick-bite', group: 'ouch', spot: null, short: 'A tick',
+    q: 'Why do we check for ticks after playing outside?',
+    steps: [
+      ['A stowaway', 'You played in the tall grass. Back home, somebody looks behind your knees.', 'We are looking for ticks. They are as small as a poppy seed or a pinhead.'],
+      ['A tick waits in the grass', 'A tick can’t jump or fly. It sits on a blade of grass and holds on when you walk by.', 'It crawls to a warm, soft place: behind your knee, in your armpit or groin, behind your ear or on your head.'],
+      ['It drinks and doesn’t let go', 'The tick bites and drinks blood. You feel nothing, because it numbs your skin.', 'There can be a bacterium in some ticks that makes you ill: Lyme disease. The sooner the tick is out, the smaller the chance.'],
+      ['Out with it!', 'Tap the ticks away! A grown-up pulls it out slowly with tweezers.', 'Grab it close to your skin and pull straight out. Write the date on the calendar. Then you check the spot for the next three months.']
+    ],
+    why: [
+      ['Is a tick an insect?', 'No, it has eight legs. It is related to spiders.'],
+      ['Why does it get so fat?', 'It fills itself with blood, like a balloon. It can get as big as a pea.'],
+      ['May I still play in the woods?', 'Yes, please do! Just check yourself afterwards.'],
+      ['What if the head stays behind?', 'That isn’t bad. It comes out by itself, like a splinter.']
+    ],
+    quiz: [
+      ['Where do ticks wait?', ['In grass and bushes', 'In your bed', 'In the fridge'], 'They hold on when you walk by.'],
+      ['When do you check yourself?', ['After playing outside', 'At Christmas', 'Never'], 'The sooner it is out, the better.'],
+      ['How do you get a tick out?', ['Slowly with tweezers', 'With nail polish', 'With butter'], 'No oil, alcohol or soap on the tick.']
+    ],
+    adult: { tip: 'Make it a game: “tick check” from top to toe in the bath. Use no oil, alcohol or soap. Clean the skin afterwards, note the date and take a photo.', help: 'Call the doctor if the tick was in for over 24 hours or you can’t get it out. Also call for a red ring or patch that grows, fever, joint pain, or a face that droops, up to three months later.', src: ['NHS: Insect bites and stings', 'https://www.nhs.uk/conditions/insect-bites-and-stings/'] }
+  },
+  {
+    id: 'sprained-ankle', group: 'ouch', spot: null, short: 'A twisted ankle',
+    q: 'Why is my ankle so thick?',
+    steps: [
+      ['Oops, twisted!', 'You land badly and your foot folds over. Ow!', 'Twisting your ankle is one of the most common sports injuries.'],
+      ['Elastic bands around your bones', 'Your bones are tied together with strong bands. When you twist, a band stretches too far.', 'Those bands are called ligaments. They keep your ankle firm, but let it move. Sometimes there is a little tear.'],
+      ['A thick ankle is a building site', 'Extra blood and water come to repair it. That makes your ankle thick and warm, and later blue.', 'The swelling hurts, so you walk carefully. That is just what the band needs in order to heal.'],
+      ['Rest first, then move', 'Tap to cool the sore spots!', 'Put your foot up and cool it in a cloth. When it hurts less, start walking gently. Moving makes the band strong again.']
+    ],
+    why: [
+      ['Is it broken?', 'Usually not. If you can’t stand on it at all, a doctor needs to look.'],
+      ['Why does my foot turn blue?', 'Blood from tiny pipes sinks down to your foot. It goes away by itself.'],
+      ['How long does it take?', 'Walking is often fine after one or two weeks. Real sports take longer.'],
+      ['Why do I need exercises?', 'Then your ankle learns to balance again, and you twist it less often.']
+    ],
+    quiz: [
+      ['What gets stretched?', ['A band between your bones', 'Your sock', 'Your shoelace'], 'Ligaments tie bones together.'],
+      ['Why does it get thick?', ['Repair fluid comes in', 'You ate too much', 'Your foot is growing'], 'Your body sends blood and water.'],
+      ['What do you do first?', ['Rest and cool', 'Jump on it', 'Dance'], 'Then the band can calm down.']
+    ],
+    adult: { tip: 'Put the foot up, cool with a cloth in between, and give paracetamol if it hurts. After a few days let your child walk normally again, and practise standing on one leg.', help: 'Call the doctor straight away if your child can’t take four steps, if the foot looks crooked, is numb or cold, or if there is a lot of pain when you press the bone. Call as well if it isn’t better after four days.', src: ['NHS: Sprains and strains', 'https://www.nhs.uk/conditions/sprains-and-strains/'] }
+  },
+  {
+    id: 'nettles', group: 'ouch', spot: null, short: 'Stinging nettles',
+    q: 'Why do nettles sting?',
+    steps: [
+      ['Ow, that plant!', 'You brushed past a green plant. Now your leg prickles and burns.', 'That was a stinging nettle. It often grows next to paths and ditches.'],
+      ['A plant with needles', 'On the leaves are tiny hairs of glass. They break off when you touch them.', 'Each hair is a little needle with juice inside. The nettle does it so that animals don’t eat it.'],
+      ['The juice makes bumps', 'The juice goes into your skin. You get white bumps with red around them, and they itch.', 'There is something in the juice that your guards also use to sound the alarm. So your skin thinks: danger!'],
+      ['Water and wait', 'Tap the nettle hairs away! Rinse with cold water, don’t rub.', 'Rubbing pushes the needles deeper. After a few hours, a day at most, it has gone. Dock leaves feel cool, but nobody has proved that they really work.']
+    ],
+    why: [
+      ['Can you eat nettles?', 'Yes! When they are cooked the needles are soft. Grown-ups make soup from them.'],
+      ['Why do butterflies like nettles?', 'Their caterpillars eat the leaves. They crawl carefully between the hairs.'],
+      ['Why does it still tingle next day?', 'The juice works for a while. It will go by itself.'],
+      ['Do nettles sting through trousers?', 'Hardly through thick ones. Long trousers are smart in the tall grass.']
+    ],
+    quiz: [
+      ['What is on a nettle leaf?', ['Tiny needles', 'Little teeth', 'Hot water'], 'Each hair has juice in it.'],
+      ['Why does a nettle sting?', ['So animals don’t eat it', 'For fun', 'It is cold'], 'It is its protection.'],
+      ['What do you do first?', ['Rinse with cold water', 'Rub hard', 'Pick more nettles'], 'Then the hairs wash off.']
+    ],
+    adult: { tip: 'Rinse, dab dry and cool. Sticky tape can lift the last hairs out. An anti-itch gel is fine. Point out the plant together, so your child will know it next time.', help: 'Call the doctor if the rash spreads all over the body or stays longer than a day or two. Call your emergency number for trouble breathing or a swollen face. That is very rare.', src: ['Woodland Trust: Why do nettles sting?', 'https://www.woodlandtrust.org.uk/blog/2019/05/why-do-nettles-sting/'] }
+  },
+  {
+    id: 'mouth-ulcer', group: 'ouch', spot: null, short: 'A sore in my mouth',
+    q: 'Why is there a sore spot in my mouth?',
+    steps: [
+      ['Ouch, that stings!', 'You bite into an orange and… ow! There is a sore spot in your cheek.', 'It is a small white spot with a red edge. It is called a mouth ulcer. One in five children gets them now and then.'],
+      ['A small hole in the lining', 'Your mouth has very thin, soft skin. In one spot a tiny piece is gone.', 'Maybe you bit your cheek or your toothbrush slipped. But often nobody knows why it came.'],
+      ['Why it stings so much', 'The hole is open. Sour and salty food touches the feelers directly.', 'Skin on your knee gets a scab. In your wet mouth that can’t happen, so the spot stays open for a while.'],
+      ['Soft and patient', 'Tap the prickly food away! Eat something soft and drink with a straw.', 'The skin in your mouth grows fast. It is healed within two weeks, without a scar.']
+    ],
+    why: [
+      ['Can I give it to someone?', 'No, you can’t. It isn’t a cold sore.'],
+      ['Do I still have to brush?', 'Yes, but gently, with a soft brush.'],
+      ['Why do I always bite the same spot?', 'It is swollen, so it sticks out. Chew slowly for a while.'],
+      ['What is a cold sore then?', 'That is a blister on your lip, from a virus. That one is catching.']
+    ],
+    quiz: [
+      ['What is a mouth ulcer?', ['A tiny open spot', 'A tooth', 'A sweet'], 'A bit of thin skin is gone.'],
+      ['What stings a lot?', ['Orange', 'Yoghurt', 'Water'], 'Sour food touches the feelers.'],
+      ['How long does it take?', ['About one to two weeks', 'One hour', 'A year'], 'Mouth skin grows quickly.']
+    ],
+    adult: { tip: 'Avoid sour, spicy and crunchy food. A numbing mouth gel from the pharmacy can help before meals; read the age on the label. Ask about a loose brace or a sharp tooth.', help: 'See the doctor or dentist if it hasn’t healed after two to three weeks, if there are many at once or they keep coming back, or if your child has a fever or hardly drinks.', src: ['NHS: Mouth ulcers', 'https://www.nhs.uk/conditions/mouth-ulcers/'] }
+  },
+  {
+    id: 'growing-pains', group: 'ouch', spot: null, short: 'Growing pains',
+    q: 'Why do my legs hurt at night?',
+    steps: [
+      ['Awake with sore legs', 'You ran around all day. Now you are in bed and your legs ache.', 'It is in both legs, often in your calves, shins or thighs. We call that growing pains.'],
+      ['Is it really from growing?', 'That is a funny thing: probably not! Children who are growing fast don’t have it more often.', 'Nobody knows exactly where it comes from. Doctors think that legs get tired from all that running and jumping.'],
+      ['Gone in the morning', 'In the morning you hop out of bed and it is gone.', 'That is how you can tell it is growing pains: in the evening it hurts, in the daytime you can do everything.'],
+      ['Rub it away', 'Tap the sore spots to rub them!', 'A massage, a warm cushion and a cuddle help the most. It can come and go for a few years, and then it stops by itself.']
+    ],
+    why: [
+      ['Can I hear my bones grow?', 'No, they grow much too slowly and softly for that.'],
+      ['Does it mean I will be very tall?', 'No. How tall you get depends mostly on your parents.'],
+      ['May I still play sports?', 'Yes! Sport doesn’t harm your legs.'],
+      ['Why does rubbing help?', 'Your skin sends a nice message that pushes the pain message aside.']
+    ],
+    quiz: [
+      ['When do growing pains come?', ['In the evening and at night', 'During breakfast', 'Only in the rain'], 'In the morning they are gone.'],
+      ['What helps?', ['Rubbing and warmth', 'Jumping', 'Nothing at all'], 'Warm and gentle calms the pain.'],
+      ['Where do you feel it?', ['In both legs', 'In your hair', 'In one ear'], 'It is always in both legs.']
+    ],
+    adult: { tip: 'Take it seriously, but stay calm: rub, warm cushion, story. Paracetamol now and then is fine. A set routine before bed helps your child to fall asleep again.', help: 'See the doctor if the pain is in one leg only, is there in the daytime or in the morning, if your child limps, or if there is swelling, redness, a rash, fever, tiredness or weight loss.', src: ['NHS: Growing pains', 'https://www.nhs.uk/conditions/growing-pains/'] }
+  },
+  {
+    id: 'side-stitch', group: 'ouch', spot: null, short: 'A stitch in my side',
+    q: 'Why do I get a stitch when I run?',
+    steps: [
+      ['Ow, my side!', 'You are running hard and suddenly there is a stab in your side.', 'Children get a stitch more often than grown-ups. It is annoying, but it isn’t dangerous.'],
+      ['Shaking in your belly', 'When you run, everything in your belly bounces along. Above all if you have just eaten.', 'Your tummy, your liver and your bowels hang inside your belly. A full stomach is heavy and swings harder.'],
+      ['A thin sheet that rubs', 'Around your belly is a thin, slippery sheet. Doctors think that it gets rubbed and then it stings.', 'Nobody knows for certain. It is one of those everyday things that science hasn’t quite solved yet.'],
+      ['Breathe and slow down', 'Tap the stabbing darts away! Walk a little, breathe deeply and press your hand on the spot.', 'After a few minutes it is gone. Next time, wait an hour or two after a big meal, and drink small sips instead of a full glass.']
+    ],
+    why: [
+      ['Is something broken?', 'No, nothing is broken. It goes away without a trace.'],
+      ['Why don’t I get it when I cycle?', 'On a bike your belly doesn’t bounce so much.'],
+      ['Do top runners get it too?', 'Yes! Most runners have it now and then.'],
+      ['Does it help to train?', 'Yes. If you run more often, you usually get it less.']
+    ],
+    quiz: [
+      ['What bounces when you run?', ['Everything in your belly', 'Your ears', 'Your shadow'], 'Most of all when your tummy is full.'],
+      ['What helps?', ['Walking and breathing deeply', 'Running faster', 'Drinking a big glass'], 'Then your belly calms down.'],
+      ['When do you get it sooner?', ['Just after a meal', 'After sleeping', 'In the bath'], 'A full tummy is heavy.']
+    ],
+    adult: { tip: 'Practise together: breathe out slowly while you bend to the sore side. Warm up slowly and plan meals two hours before sport, with only something small in between.', help: 'See the doctor if the pain stays after resting, comes without running, is very strong, or comes with fever, vomiting, chest pain, trouble breathing or fainting.', src: ['The Conversation: Where do side stitches come from?', 'https://theconversation.com/where-do-side-stitches-come-from-234111'] }
+  },
+  {
+    id: 'muscle-ache', group: 'ouch', spot: null, short: 'Sore muscles',
+    q: 'Why are my legs stiff after sports day?',
+    steps: [
+      ['Walking like a robot', 'Yesterday was sports day. Today you go down the stairs like a robot.', 'Sore muscles often start only the next day. The second day is usually the worst.'],
+      ['Muscles are bundles of threads', 'A muscle is a bundle of thousands of threads. They pull your bones, like the strings of a puppet.', 'You have more than six hundred muscles. Even smiling needs a few.'],
+      ['Tiny tears', 'If you do much more than usual, tiny tears come in the threads.', 'That sounds bad, but it is normal. Your body repairs them and makes the threads a bit thicker right away.'],
+      ['Stronger than before', 'Tap to repair the threads!', 'Gentle moving, a warm bath and sleep help. After a few days it is over, and your muscle can do more than before.']
+    ],
+    why: [
+      ['Is it bad to have sore muscles?', 'No. Your body is building. Do go easy for a few days.'],
+      ['Why doesn’t it hurt straight away?', 'The repair crew has to arrive first. They make it stiff and sore.'],
+      ['Does stretching help?', 'It feels nice, but it doesn’t make it go away faster.'],
+      ['What is a cramp?', 'Then a muscle squeezes and won’t let go. Pull your toes up and it relaxes.']
+    ],
+    quiz: [
+      ['When does it hurt most?', ['A day or two later', 'During the race', 'A month later'], 'The repair crew needs time.'],
+      ['What is a muscle made of?', ['Bundles of threads', 'Rubber balls', 'Sand'], 'The threads pull at your bones.'],
+      ['What happens after the repair?', ['The muscle is stronger', 'It is gone', 'It turns blue'], 'That is how training works.']
+    ],
+    adult: { tip: 'Look at a piece of cooked chicken together: you can see the threads. Keep moving gently, warm shower, build up slowly. Medicine is rarely needed.', help: 'Call the doctor for severe pain, a swollen or hard muscle, dark brown pee, a child who won’t walk, or pain with fever. See the doctor if it hasn’t gone after a week.', src: ['The Conversation: Why do our muscles ache?', 'https://theconversation.com/why-do-our-muscles-ache-after-a-workout-236280'] }
+  },
+  {
+    id: 'dry-lips', group: 'ouch', spot: null, short: 'Chapped lips',
+    q: 'Why are my lips cracked?',
+    steps: [
+      ['Smiling hurts', 'It is winter. You smile and… ouch, your lip cracks.', 'There may be a red ring around your mouth too. Lots of children have that when it is cold.'],
+      ['Lips have no oil makers', 'The skin of your lips is very thin. There are no oil makers in it, so it dries out quickly.', 'Elsewhere your skin rubs itself with oil. Your lips can’t do that. Wind, cold and heating suck out the water.'],
+      ['Licking makes it worse', 'Your lips feel dry, so you lick them. That is nice for a moment. Then the spit dries and takes even more water along.', 'Spit is made to digest food. It also irritates the thin skin of your lips.'],
+      ['A little coat for your lips', 'Tap to rub balm on the cracks!', 'A greasy balm without a scent or taste is best. If it tastes of strawberries, you will lick again! Drink enough, and wear a scarf outside.']
+    ],
+    why: [
+      ['Why are lips red?', 'The skin is so thin that you see the blood shine through.'],
+      ['May I pull off the loose skin?', 'No, that makes a bigger crack. Balm makes it soft and then it comes off by itself.'],
+      ['Why does my lip sting with salty crisps?', 'The salt gets into the crack and touches your feelers.'],
+      ['Can the sun burn my lips?', 'Yes. In the sun and the snow, choose a balm with sunscreen.']
+    ],
+    quiz: [
+      ['What don’t your lips have?', ['Oil makers', 'Colour', 'Feeling'], 'So they can’t grease themselves.'],
+      ['What happens if you lick them?', ['They get even drier', 'They turn blue', 'They grow'], 'The spit dries up and takes water along.'],
+      ['What helps?', ['Greasy balm', 'Lemon', 'Wind'], 'A layer of grease keeps the water in.']
+    ],
+    adult: { tip: 'Put a pot of plain petroleum jelly by the bed and in the coat pocket. Rubbing in often works better than saying “don’t lick”. Distract with a sip of water.', help: 'See the doctor or pharmacist if it doesn’t get better in two weeks, if there are yellow crusts or blisters, or if the corners of the mouth stay cracked.', src: ['Cleveland Clinic: Chapped lips', 'https://my.clevelandclinic.org/health/diseases/22005-chapped-lips'] }
+  },
+  {
+    id: 'farts', group: 'body', spot: null, short: 'Farts',
+    q: 'Why do I fart?',
+    steps: [
+      ['Prrrt!', 'There it is: a fart. Everybody laughs. But everybody does it!', 'Kings, teachers and even your granny fart. Most people do it about ten to twenty times a day.'],
+      ['Where the air comes from', 'You swallow air when you eat. And in your bowels tiny helpers make gas.', 'Billions of good bacteria live in your bowels. They eat what you can’t digest, like the skins of beans. Gas is what is left over.'],
+      ['Why it stinks and makes noise', 'Most of the gas has no smell. A tiny bit smells like rotten eggs.', 'The noise comes because the gas has to squeeze past a little ring muscle. It flutters, like the neck of a balloon.'],
+      ['Let it go', 'Tap the gas bubbles! Letting a fart go is healthy.', 'If you hold it in, your tummy can hurt. Do it in the toilet or away from others, that is polite. And if one slips out: just say sorry.']
+    ],
+    why: [
+      ['Do animals fart?', 'Very many do. Cows and dogs do it a lot.'],
+      ['Why do beans make me fart?', 'There is a kind of sugar in beans that only your bacteria can eat. They make lots of gas from it.'],
+      ['Can you see a fart?', 'Only in the bath. Then it turns into bubbles.'],
+      ['Is it naughty?', 'No, it is part of having a body. But it is kind to do it where no one has to smell it.']
+    ],
+    quiz: [
+      ['Who makes the gas in your bowels?', ['Good bacteria', 'Little balloons', 'Frogs'], 'They eat what is left of your food.'],
+      ['Why does a fart make noise?', ['A ring muscle flutters', 'There is a trumpet inside', 'The air is angry'], 'Just like the neck of a balloon.'],
+      ['How many people fart?', ['Everybody', 'Only boys', 'Nobody'], 'Even the teacher and your granny.']
+    ],
+    adult: { tip: 'Laugh about it together and agree on a rule: “in the toilet, or say sorry”. Eating calmly and fewer fizzy drinks mean less gas. Healthy fibre may cause a bit more at first.', help: 'See the doctor if there is a lot of gas with tummy ache that keeps coming back, a swollen belly, blood in the poo, long diarrhoea or poor growth.', src: ['KidsHealth: What’s a fart?', 'https://kidshealth.org/NortonChildrens/en/kids/fart.html'] }
+  },
+  {
+    id: 'burps', group: 'body', spot: null, short: 'Burps',
+    q: 'Why do I have to burp?',
+    steps: [
+      ['Buuurp!', 'You drink some fizzy lemonade and… burp! That was loud.', 'A burp is air that comes back out of your tummy.'],
+      ['You swallow air', 'With every bite and sip you swallow a bit of air. There are bubbles in fizzy drinks too.', 'If you gobble, talk or laugh while eating, you swallow even more. The air collects at the top of your tummy, because air is light.'],
+      ['The trapdoor opens', 'At the top of your tummy is a little door. If there is too much air, it opens for a moment.', 'The air shoots up past your throat. That makes your throat shake, and you hear it: burp!'],
+      ['Fewer burps', 'Tap the air bubbles away! Eat slowly and drink without bubbles.', 'A burp is a relief, because it makes room. In some countries a burp after dinner is a compliment. Here we say: excuse me!']
+    ],
+    why: [
+      ['Why do babies have to burp?', 'They swallow a lot of air when they drink. They can’t sit up by themselves yet, so a grown-up helps.'],
+      ['Why does a burp sometimes taste sour?', 'A little stomach juice came up with it. That juice is sour.'],
+      ['Do astronauts burp?', 'Yes, but in space the air doesn’t float to the top. So it comes up with food, a wet burp. Yuck!'],
+      ['What is the difference with a fart?', 'A burp goes up, a fart goes down. A burp is mostly swallowed air.']
+    ],
+    quiz: [
+      ['What is a burp?', ['Air from your tummy', 'A frog', 'A cough'], 'You swallowed that air before.'],
+      ['What makes you burp more?', ['Fizzy drinks', 'Water from the tap', 'Sleeping'], 'There are lots of bubbles in it.'],
+      ['What do you say after a burp?', ['Excuse me', 'Happy birthday', 'Good night'], 'That is polite.']
+    ],
+    adult: { tip: 'Shake a bottle of sparkling water and open it: that is what happens in your tummy. Eating calmly at the table and skipping straws and chewing gum means less air.', help: 'See the doctor if burping comes with pain, frequent throwing up, trouble swallowing or weight loss.', src: ['KidsHealth: Why do I burp?', 'https://kidshealth.org/en/kids/burp.html'] }
+  },
+  {
+    id: 'pee', group: 'body', spot: null, short: 'Pee',
+    q: 'Why do I have to pee, and why is it yellow?',
+    steps: [
+      ['I need a wee!', 'You hop from one leg to the other. You need the toilet, now!', 'You pee about four to seven times a day. It is water that your body no longer needs.'],
+      ['Two washing machines', 'In your back are two kidneys. They wash your blood, all day long.', 'All your blood goes through them many times a day. What is good goes back. What is waste goes out with water: pee.'],
+      ['A balloon that fills up', 'The pee drips into your bladder. When it is full, it sends a message: go!', 'Your bladder is a stretchy balloon. The message goes to your brain. Your brain decides when the little tap opens.'],
+      ['Why yellow?', 'Old blood makes a yellow dye. Tap the drops and drink up!', 'If you drink a lot, your pee is light yellow, like lemonade. If you drink too little, it is dark, like apple juice. Then it is time for some water.']
+    ],
+    why: [
+      ['Why does pee smell different after asparagus?', 'There is a stuff in asparagus that your body turns into a funny smell.'],
+      ['Why was my pee pink?', 'From beetroot, maybe? If you haven’t had any, tell a grown-up.'],
+      ['Why do I need to go when I hear water?', 'Your brain thinks of peeing when it hears that. Funny, isn’t it?'],
+      ['Is it bad to hold it in?', 'Now and then is fine. Not all day, because then germs can grow.']
+    ],
+    quiz: [
+      ['What washes your blood?', ['Your kidneys', 'Your tummy', 'Your heart'], 'They are in your back.'],
+      ['What does dark yellow pee mean?', ['Drink more', 'Sleep more', 'Run more'], 'There isn’t enough water in it.'],
+      ['Where does your pee wait?', ['In your bladder', 'In your knee', 'In your tummy'], 'It is a stretchy balloon.']
+    ],
+    adult: { tip: 'Let your child check the colour: light yellow is good. Go to the toilet at set times, feet flat, no hurry. Don’t let a child who plays hard hold on for hours.', help: 'Call the doctor if peeing hurts, if the pee is red or brown without beetroot, if there is fever with it, if your child hasn’t peed for 12 hours, or suddenly drinks and pees a great deal.', src: ['Ask Dr. Universe: Why we pee', 'https://askdruniverse.wsu.edu/2024/10/24/makes-pee-bad-get-rid/'] }
+  },
+  {
+    id: 'yawning', group: 'body', spot: null, short: 'Yawning',
+    q: 'Why do I yawn when you yawn?',
+    steps: [
+      ['Aaaah…', 'Your mouth opens wide, you breathe in deeply and your eyes water.', 'A yawn takes about six seconds. You can hardly stop it once it has begun.'],
+      ['Tired or bored', 'You often yawn when you are sleepy, just awake or bored.', 'Scientists aren’t sure why. Maybe a yawn cools your brain, or helps it to wake up and pay attention.'],
+      ['A yawn jumps over', 'If you see someone yawn, you do it too! Even if you read about it.', 'Little children don’t have that yet. It starts when you are about four or five, when you learn to feel what others feel. You catch it soonest from people you love.'],
+      ['Catch the yawns', 'Tap the yawns! Did you have to yawn too?', 'If you yawn a lot in the evening, your body is telling you something: time for bed.']
+    ],
+    why: [
+      ['Do animals yawn?', 'Yes: dogs, cats, fish and even snakes. Dogs can catch a yawn from people!'],
+      ['Do babies yawn in the tummy?', 'Yes, you can see that on an ultrasound picture.'],
+      ['Why do my eyes water?', 'Your cheeks press on the tear-makers.'],
+      ['Why should I put a hand over my mouth?', 'It is polite. And nobody has to look at your tonsils.']
+    ],
+    quiz: [
+      ['When do you often yawn?', ['When you are sleepy', 'When you sneeze', 'When you swim'], 'A yawn often comes with tiredness.'],
+      ['What is special about yawning?', ['It jumps to others', 'It is blue', 'It has a taste'], 'You yawn when you see someone yawn.'],
+      ['Who else yawns?', ['Dogs and cats', 'Chairs', 'Trees'], 'Very many animals yawn.']
+    ],
+    adult: { tip: 'Do an experiment at the table: fake a yawn and count who joins in. Yawning all morning often means too little sleep. Children aged 6 to 12 need 9 to 12 hours, younger ones more.', help: 'Yawning is harmless. See the doctor if your child stays very sleepy in the daytime in spite of enough sleep, or snores loudly with pauses in breathing.', src: ['The Conversation: Why do I yawn when someone else yawns?', 'https://theconversation.com/curious-kids-why-do-i-need-to-yawn-when-someone-else-yawns-235040'] }
+  },
+  {
+    id: 'dizzy', group: 'body', spot: null, short: 'Being dizzy',
+    q: 'Why do I get dizzy when I spin?',
+    steps: [
+      ['Round and round', 'You spin until you fall in the grass. And the world keeps on turning!', 'That is funny, because you are lying perfectly still.'],
+      ['Three little hoops in your ear', 'Deep in your ear are three tiny hoops filled with water. They feel how your head moves.', 'In the water are little hairs. If you turn, the water bends the hairs, and your brain knows: we are turning.'],
+      ['The water doesn’t stop', 'You stop, but the water spins on for a while. Just like in a cup you have stirred.', 'Your brain gets the message “still turning!”. Your eyes say “no, we are lying still”. That muddle is what makes you dizzy.'],
+      ['Wait and look', 'Tap the dizzy stars away! Look at one spot that stays still.', 'After about twenty seconds the water is calm again. Dancers turn their head quickly to one fixed spot each time. That is their trick.']
+    ],
+    why: [
+      ['Why do I sometimes get dizzy when I stand up?', 'Your blood needs a moment to climb up to your head. Get up a bit more slowly and drink enough.'],
+      ['Do ice skaters get dizzy?', 'They do, but they have practised so much that their brain hardly minds.'],
+      ['Can cats get dizzy?', 'Yes. They have the same little hoops.'],
+      ['Why do I feel sick from spinning?', 'The muddle in your brain upsets your tummy too.']
+    ],
+    quiz: [
+      ['Where are the little hoops?', ['In your ear', 'In your tummy', 'In your feet'], 'They are deep inside, filled with water.'],
+      ['What keeps on spinning?', ['The water in the hoops', 'The grass', 'Your nose'], 'Like tea in a cup.'],
+      ['What helps?', ['Looking at one spot', 'Spinning again', 'Jumping'], 'Then your brain calms down.']
+    ],
+    adult: { tip: 'Stir a cup of tea with a few leaves and stop: the water goes on. Spin only on grass, away from tables. Has your child eaten and drunk enough?', help: 'See the doctor for dizziness that keeps coming back without spinning, or that comes with hearing loss or fainting. Call right away with severe headache, trouble walking or speaking, or after a blow to the head.', src: ['The Conversation: Dizzy after spinning', 'https://theconversation.com/curious-kids-when-i-stop-spinning-why-do-i-feel-dizzy-and-the-world-looks-like-its-tilting-154559'] }
+  },
+  {
+    id: 'belly-button', group: 'body', spot: null, short: 'My belly button',
+    q: 'Why do I have a belly button?',
+    steps: [
+      ['A little dent', 'In the middle of your tummy is a funny little dent. What is it for?', 'You don’t use it for anything any more. It is a souvenir from the time you were in mummy’s tummy.'],
+      ['A straw to your mummy', 'In the tummy you couldn’t eat. Food and air came through a cord.', 'That is the umbilical cord. One end was at your belly. The other was at the placenta, a kind of cake full of blood that feeds the baby.'],
+      ['Snip!', 'When you were born you could breathe and drink. The cord wasn’t needed any more, so it was cut.', 'You didn’t feel it, and neither did your mummy. There is no feeling in the cord. The little stump dried up and fell off after a week or two.'],
+      ['Everyone has one', 'Tap the fluff out of the belly button! Mine, yours, the dog’s.', 'Some stick in, others stick out. That is just how your skin healed. Clean it gently in the bath and dry it well.']
+    ],
+    why: [
+      ['Where does the fluff come from?', 'From your clothes. Little hairs push the threads into the dent.'],
+      ['Can my belly button come undone?', 'No, it is firmly closed. Nothing can fall out.'],
+      ['Do animals have one?', 'Yes, if they grew in a tummy: dogs, cats and whales. With fur you can hardly see it.'],
+      ['Do birds have one?', 'Hardly. A chick grows in an egg with its food beside it. It has a small mark for a short time.']
+    ],
+    quiz: [
+      ['What is your belly button?', ['A scar from the cord', 'A button', 'A mosquito bite'], 'There your cord was attached.'],
+      ['What came through the cord?', ['Food and oxygen', 'Toys', 'Music'], 'That is how the baby can grow.'],
+      ['Did cutting it hurt?', ['No', 'Yes, a lot', 'Only at night'], 'There is no feeling in the cord.']
+    ],
+    adult: { tip: 'Look at a baby photo or an ultrasound together. A question about the belly button often leads to “where do babies come from?”. Answer briefly and honestly, and wait for the next question.', help: 'See the doctor if the belly button is red, wet, smelly or painful, or if there is a lump that is hard and hurts.', src: ['KidsHealth: Belly buttons', 'https://kidshealth.org/en/kids/navel.html'] }
+  },
+  {
+    id: 'wrinkly-fingers', group: 'body', spot: null, short: 'Wrinkly fingers',
+    q: 'Why do my fingers wrinkle in the bath?',
+    steps: [
+      ['Granny fingers!', 'You have been in the bath for ages. Look, your fingertips are wrinkled like raisins.', 'It takes about five minutes or a bit longer to start. It only happens on your fingers and toes.'],
+      ['Not from soaking up water', 'People used to think that the skin sucks up water. But your body does it on purpose!', 'How do we know? If the nerve to a finger is broken, that finger doesn’t wrinkle in the water.'],
+      ['The pipes get smaller', 'Your nerves say: squeeze! The blood pipes in your fingertips get narrow and the skin sinks in.', 'That makes folds, like in a balloon that is losing air. So it is something your brain and nerves arrange by themselves.'],
+      ['Grip like a car tyre', 'Tap the wet marbles! With wrinkles you grab wet things better.', 'The folds let the water run away, like the grooves in a tyre or the sole of your shoe. That was probably useful for picking food out of the water.']
+    ],
+    why: [
+      ['Does it go away?', 'Yes, about twenty minutes after your bath they are smooth again.'],
+      ['Why doesn’t my tummy wrinkle?', 'Only the skin on fingers and toes can do this trick.'],
+      ['Does it hurt?', 'No. Your skin is only a bit softer. Rub in some cream if it feels dry.'],
+      ['Do monkeys have it?', 'Yes, some monkeys’ fingers wrinkle in water too.']
+    ],
+    quiz: [
+      ['Who arranges the wrinkles?', ['Your nerves', 'The soap', 'The duck'], 'They make the blood pipes narrow.'],
+      ['What are the wrinkles good for?', ['More grip on wet things', 'Looking old', 'Swimming faster'], 'They work like the grooves in a tyre.'],
+      ['Where do you get them?', ['On fingers and toes', 'On your nose', 'On your tummy'], 'Only that skin can do it.']
+    ],
+    adult: { tip: 'Do the test: pick up marbles from a bowl of water, first with smooth and then with wrinkled fingers. Which goes faster? After a long bath, a bit of cream is nice for the skin.', help: 'It is quite normal. Mention it to the doctor if fingers often turn white, blue or painful in the cold, or if the skin breaks and stays raw.', src: ['Scientific American: Why do our fingers and toes wrinkle?', 'https://www.scientificamerican.com/article/why-do-our-fingers-and-toes-wrinkle-during-a-bath/'] }
+  },
+  {
+    id: 'snoring', group: 'body', spot: null, short: 'Snoring',
+    q: 'Why does daddy snore?',
+    steps: [
+      ['Grrr… zzz…', 'A saw? A bear? No, it is daddy, fast asleep.', 'Very many people snore. Children do it too, above all when they have a cold.'],
+      ['Your throat gets floppy', 'When you sleep, all your muscles rest. The soft bits in your throat hang down too.', 'At the back of the roof of your mouth is a soft flap with a little tail, the uvula. Look for it in the mirror!'],
+      ['They flap in the wind', 'Air goes in and out. The soft bits flutter, like a flag in the wind. That is snoring.', 'The narrower the way, the louder the noise. A blocked nose, thick tonsils or lying on your back make it narrower.'],
+      ['What helps?', 'Tap the snores away! Turn onto your side.', 'On your side your tongue doesn’t fall back so easily. If you have a cold, first blow your nose. Grown-ups snore less without beer or wine.']
+    ],
+    why: [
+      ['Why doesn’t daddy hear himself?', 'His brain switches off sounds that it knows. And he really is asleep.'],
+      ['Do animals snore?', 'Yes, dogs with flat noses are champions.'],
+      ['Can you snore while awake?', 'You can do it as a joke. But by itself it only happens in your sleep.'],
+      ['Is snoring dangerous?', 'Usually not. If somebody stops breathing for a moment each time, a doctor needs to look.']
+    ],
+    quiz: [
+      ['What flutters when you snore?', ['Soft bits in your throat', 'Your ears', 'The curtains'], 'They flap like a flag.'],
+      ['When do children often snore?', ['When they have a cold', 'When they are happy', 'At school'], 'Then the way is narrower.'],
+      ['What can help?', ['Lying on your side', 'Lying on your back', 'Sleeping with a hat'], 'Then your tongue doesn’t fall back.']
+    ],
+    adult: { tip: 'Snoring now and then with a cold is normal. Rinse a blocked nose with salt water, and let your child sleep on their side. Smoke in the house makes it worse.', help: 'See the doctor if your child snores loudly on most nights, stops breathing or gasps, sleeps restlessly, or is tired, grumpy or distracted in the daytime. A film of the sleep is a great help.', src: ['Healthier Together: Snoring and sleep apnoea', 'https://www.what0-18.nhs.uk/parentscarers/common-health-conditions/snoringobstructive-sleep-apnoea'] }
+  },
+  {
+    id: 'shivering', group: 'body', spot: null, short: 'Shivering',
+    q: 'Why do I shiver when I am cold?',
+    steps: [
+      ['Brrrr!', 'You come out of the pool. Your teeth chatter and your whole body shakes.', 'You don’t do that on purpose. You can’t just stop it either.'],
+      ['A thermometer in your head', 'In your brain is a tiny thermostat. It wants your body to stay at 37 degrees.', 'Just like the heating at home. If it gets too cold inside, something has to happen.'],
+      ['Shaking makes heat', 'Your muscles squeeze very fast: on, off, on, off. That makes you warm.', 'Working muscles make heat. That is why you get warm from running too. With shivering you run standing still, so to speak!'],
+      ['Warm up again', 'Tap the ice crystals away! Dry off, get dressed, hat on, move.', 'Wet skin gets cold much faster than dry skin. So dry off first, then clothes and something warm to drink.']
+    ],
+    why: [
+      ['Why do I shiver when I have a fever?', 'Your thermostat has been turned up. Your body thinks it is too cold and starts to shake.'],
+      ['Why do my lips turn blue?', 'Your blood goes to the inside, to keep your heart and tummy warm.'],
+      ['Why do penguins not get cold?', 'They have a thick layer of fat, close feathers, and they cuddle up together.'],
+      ['Why do I shiver when something is scary?', 'Then your muscles tense up, ready to run.']
+    ],
+    quiz: [
+      ['Why do you shiver?', ['To get warm', 'For fun', 'To fall asleep'], 'Working muscles make heat.'],
+      ['How warm does your body want to be?', ['About 37 degrees', 'About 5 degrees', 'About 100 degrees'], 'Your thermostat takes care of that.'],
+      ['What do you do first after swimming?', ['Dry off', 'Eat ice cream', 'Lie in the wind'], 'Wet skin gets cold fast.']
+    ],
+    adult: { tip: 'Hop up and down together for a minute and feel how warm you get. In cold weather several thin layers are better than one thick one, plus a hat and dry socks.', help: 'Call your emergency number if a very cold child stops shivering, gets drowsy, speaks unclearly or stumbles. Take off wet clothes and wrap them up warmly. Call the doctor for shivering fits with fever if your child is very ill.', src: ['The Conversation: Why do we shiver?', 'https://theconversation.com/curious-kids-why-do-we-shiver-when-we-feel-cold-222863'] }
+  },
+  {
+    id: 'blushing', group: 'body', spot: null, short: 'Blushing',
+    q: 'Why do I turn red when everyone looks?',
+    steps: [
+      ['Everybody is looking!', 'The teacher says your name and suddenly your cheeks glow.', 'You turn red when you are shy, proud or caught out. Only people blush. No animal does it.'],
+      ['Your body gets excited', 'Your brain thinks: oh dear, everyone sees me! It sends out a stuff that makes you wide awake.', 'That is adrenaline. Your heart beats faster and you may feel your tummy too.'],
+      ['The blood pipes open', 'The little blood pipes in your cheeks open wide. More warm blood flows in and it shows.', 'In your face there are lots of pipes just under the skin. In dark skin you see it less, but you feel the warmth just the same.'],
+      ['It goes away again', 'Tap the red spots away! Breathe out slowly and carry on.', 'After a few minutes your cheeks are normal again. The less you worry about it, the faster it goes.']
+    ],
+    why: [
+      ['Can I stop it?', 'Not on purpose. Your body does it by itself. A deep breath helps you to calm down.'],
+      ['Do other people mind?', 'No. People often find someone who blushes extra nice and honest.'],
+      ['Why do I turn red from running?', 'That is something else. Your body is letting heat out through your skin.'],
+      ['Do babies blush?', 'No, not from shyness. That starts when you know what others may think, about four or five.']
+    ],
+    quiz: [
+      ['Why do your cheeks turn red?', ['More blood flows through', 'Someone painted them', 'You ate tomatoes'], 'The little pipes open wide.'],
+      ['Who can blush?', ['Only people', 'Only dogs', 'Fish'], 'No animal does it.'],
+      ['What helps?', ['Breathing out slowly', 'Holding your breath', 'Running away'], 'Then your body calms down.']
+    ],
+    adult: { tip: 'Don’t say “look, you’re blushing!”: that makes it worse. Tell about a time you turned red yourself. Practise small brave things, like ordering an ice cream.', help: 'Talk to the doctor or school if your child avoids school, friends or parties out of shyness or fear. Red patches with itching, swelling or trouble breathing are something else: that may be an allergy.', src: ['The Conversation: Why do we blush?', 'https://theconversation.com/explainer-why-do-we-blush-25827'] }
+  },
+  {
+    id: 'pins-needles', group: 'body', spot: null, short: 'A sleeping foot',
+    q: 'Why does my foot fall asleep?',
+    steps: [
+      ['My foot is gone!', 'You sat on your foot for a long time. You get up and it feels like a wooden block.', 'And then it comes: thousands of tiny pricks! People say that your foot “is asleep”. It isn’t really sleeping.'],
+      ['Wires in your leg', 'Through your leg run wires to your brain. Those are nerves. They tell you what your foot feels.', 'There are nerves all over your body. The longest one runs from your back to your toe.'],
+      ['The wire gets pinched', 'You sit on the wire. The messages can’t get through properly.', 'It is like standing on a garden hose. When you get up, the wire starts working again, a bit messily. That gives the pricks.'],
+      ['Wake it up', 'Tap the prickles away! Wiggle your toes and stamp gently.', 'After a minute or two everything works again. The prickles are a useful warning: change how you sit!']
+    ],
+    why: [
+      ['Is it dangerous?', 'No, not if it goes away in a few minutes.'],
+      ['Why do I get it in my arm at night?', 'You were lying on your arm. Shake it and it passes.'],
+      ['Why must I stand up carefully?', 'You can’t feel your foot well, so you could trip.'],
+      ['What is the funny bone?', 'A nerve in your elbow, just under the skin. If you bump it, it tingles all the way to your little finger.']
+    ],
+    quiz: [
+      ['What gets pinched?', ['A nerve', 'A sock', 'A toe'], 'A nerve is a wire for messages.'],
+      ['What helps?', ['Moving', 'Sitting still longer', 'Shouting'], 'Then the messages can get through.'],
+      ['What do the prickles tell you?', ['Sit differently', 'Go to sleep', 'Eat something'], 'It is a handy warning.']
+    ],
+    adult: { tip: 'Fold a garden hose to show what happens. Let your child change position often, and not sit on their feet for long. Wait until the feeling is back before walking or cycling.', help: 'See the doctor if it happens often without a cause, or doesn’t go away. Call your emergency number for sudden numbness or weakness on one side, a drooping face or trouble speaking.', src: ['Ask Dr. Universe: Pins and needles', 'https://askdruniverse.wsu.edu/2020/10/02/why-do-we-get-pins-and-needles-when-we-dont-move-for-a-long-time/'] }
+  },
+  {
+    id: 'tickle', group: 'body', spot: null, short: 'Being tickled',
+    q: 'Why can’t I tickle myself?',
+    steps: [
+      ['Hahaha, stop!', 'Somebody tickles your tummy and you roll about laughing.', 'You laugh, but you also pull away. Tickling is funny and annoying at the same time.'],
+      ['Your skin is on guard', 'There are feelers all over your skin. A light touch could be an insect!', 'You are most ticklish in soft places: under your feet, in your armpits, on your tummy and your neck. Those are places you need to protect.'],
+      ['Your brain knows it already', 'Try it on yourself. Nothing happens! Your brain already knows what your hand is going to do.', 'At the back of your head is a small brain that predicts everything you do. It says: that is only me. So the tickle is switched off.'],
+      ['The tickle game', 'Tap the tickle feathers away! And stop at once if somebody says stop.', 'A tickle needs a surprise. So you always need two people. Your body is yours: you say when it is enough.']
+    ],
+    why: [
+      ['Why do I laugh if I don’t like it?', 'Laughing goes by itself when you are tickled. That is why “stop” always counts, even when you laugh.'],
+      ['Can animals be tickled?', 'Yes, monkeys laugh, and rats squeak so high that we can’t hear it.'],
+      ['Why are some people not ticklish?', 'Everyone’s skin and brain are different. And if you are grumpy, you are less ticklish.'],
+      ['Can I tickle the roof of my mouth?', 'A little, with your tongue! That often works better than your tummy.']
+    ],
+    quiz: [
+      ['Why can’t you tickle yourself?', ['Your brain knows what is coming', 'Your hands are too small', 'You are asleep'], 'There is no surprise.'],
+      ['Where are you often ticklish?', ['Under your feet', 'On your nails', 'In your hair ends'], 'That is soft, sensitive skin.'],
+      ['What do you do if somebody says stop?', ['Stop at once', 'Go on for a bit', 'Laugh harder'], 'Everybody decides about their own body.']
+    ],
+    adult: { tip: 'Agree on a stop word and stick to it, even if your child is laughing. This is an easy way to teach that they are in charge of their own body.', help: 'Being ticklish is healthy. See the doctor if part of the skin feels numb, keeps tingling, or if even a light touch really hurts.', src: ['Ask Dr. Universe: Tickling yourself', 'https://askdruniverse.wsu.edu/2024/10/31/why-cant-we-tickle-ourselves/'] }
+  },
+  {
+    id: 'blinking', group: 'body', spot: null, short: 'Blinking',
+    q: 'Why do my eyes blink?',
+    steps: [
+      ['Blink, blink', 'Look at someone. Every few seconds their eyes close for a tiny moment.', 'You blink about fifteen to twenty times a minute. That is thousands of times a day, and you don’t even notice.'],
+      ['Windscreen wipers', 'Your eyelids are the wipers of your eyes. They spread tears and sweep dust away.', 'Tears aren’t only for crying. A thin layer is always on your eye. It keeps the eye wet, clean and smooth.'],
+      ['If you don’t blink', 'Your eye dries out. It stings and everything gets blurry.', 'Try a staring contest! After half a minute your eyes sting and your body wins: blink.'],
+      ['Give your eyes a break', 'Tap the dust away! Look far away now and then.', 'When you look at a screen you blink much less. So your eyes get tired. Look outside for a moment and blink on purpose.']
+    ],
+    why: [
+      ['Why don’t I see black when I blink?', 'Your brain fills in the gap. It pretends that nothing happened.'],
+      ['What are eyelashes for?', 'They catch dust and sand, and warn you if something comes near.'],
+      ['Do fish blink?', 'Most don’t. Their eyes are wet already. Many sharks have a special eyelid, though.'],
+      ['Why do I blink when a ball comes?', 'That is a reflex. Your body protects your eye faster than you can think.']
+    ],
+    quiz: [
+      ['What do your eyelids do?', ['They spread tears', 'They make light', 'They listen'], 'They are the wipers of your eyes.'],
+      ['When do you blink less?', ['When looking at a screen', 'When swimming', 'When laughing'], 'That is why your eyes get tired.'],
+      ['What happens without blinking?', ['Your eye dries out', 'You grow taller', 'You hear better'], 'Then it stings.']
+    ],
+    adult: { tip: 'Have a staring contest and count blinks. Take screen breaks and spend time outdoors each day: daylight and looking far away are also good against becoming short-sighted.', help: 'See the doctor or optician if your child squeezes their eyes or blinks a lot for weeks, sits very close to things, or has red, painful eyes. Blinking tics are common and usually pass by themselves.', src: ['Ask Dr. Universe: Why do we have to blink?', 'https://askdruniverse.wsu.edu/2021/06/25/why-do-we-have-to-blink/'] }
+  },
+  {
+    id: 'spit', group: 'body', spot: null, short: 'Spit',
+    q: 'Why is there spit in my mouth?',
+    steps: [
+      ['A mouth full of water', 'Think of a lemon. A big, sour lemon. Is your mouth filling up?', 'You make about a litre of spit a day. That is a whole carton of milk!'],
+      ['Little taps in your mouth', 'In your cheeks and under your tongue are spit-makers. If you smell food, the taps open.', 'Your brain already knows that food is on its way. So your mouth gets ready.'],
+      ['Spit makes food slide', 'Without spit a cracker would be like sand. Spit makes it soft and slippery.', 'It also starts to digest. Chew on a piece of bread for a long time and it gets sweet. That is your spit turning starch into sugar.'],
+      ['A bodyguard for your teeth', 'Tap the germs away! Spit rinses your mouth and protects your teeth.', 'There are things in it that kill germs. That is also why a bite in your tongue heals so quickly.']
+    ],
+    why: [
+      ['Why do babies dribble?', 'They make lots of spit, but can’t swallow it well yet.'],
+      ['Why is my mouth dry when I am nervous?', 'Your body turns the taps off for a moment. It has other things on its mind.'],
+      ['Why may I not spit at anyone?', 'It is rude, and there are germs in it that make others ill.'],
+      ['Can I taste without spit?', 'Hardly! Dry your tongue and put some sugar on it. You taste nothing until it gets wet.']
+    ],
+    quiz: [
+      ['When do the taps open?', ['When you smell food', 'When you sleep', 'When you jump'], 'Your mouth gets ready to eat.'],
+      ['What does spit do with food?', ['It makes it soft', 'It makes it cold', 'It colours it'], 'Then it slides down easily.'],
+      ['How much spit do you make in a day?', ['About a litre', 'One drop', 'A bathtub full'], 'That is a whole carton of milk.']
+    ],
+    adult: { tip: 'Do the bread test: chew a piece of plain bread for a minute without swallowing. Drinking water and chewing well keep the mouth healthy.', help: 'Get emergency help if a child suddenly drools and can’t swallow or breathe well. See the doctor or dentist if the mouth is dry all the time, or an older child keeps drooling.', src: ['KidsHealth: What’s spit?', 'https://kidshealth.org/NAPNAP/en/kids/spit.html'] }
+  },
+  {
+    id: 'skin-colour', group: 'me', spot: null, short: 'Skin colours',
+    q: 'Why do people have different skin colours?',
+    steps: [
+      ['So many colours', 'Look around you. Light brown, dark brown, pinkish, golden. Nobody has exactly the same colour.', 'And yet underneath we are all the same: the same blood, the same bones, the same heart.'],
+      ['Little paint makers', 'In your skin are tiny paint makers. They make a brown colour: melanin.', 'Everybody has about as many paint makers. In dark skin they work harder and make more colour. In light skin they make less.'],
+      ['A parasol in your skin', 'The brown colour protects against the sun. It holds a little parasol above your skin.', 'Long ago, people in very sunny places got dark skin. Where the sun shone less, people got lighter skin. That way everyone fitted in well with the place they lived.'],
+      ['From your parents', 'Tap the children to say hello! You get your colour from your father and mother.', 'It is often a mix of the two. Brothers and sisters can be quite different too. No colour is better or worse. Being unkind about it is never all right.']
+    ],
+    why: [
+      ['Does dark skin burn in the sun?', 'Yes, only less quickly. So everybody needs sunscreen.'],
+      ['Why are my palms lighter?', 'There the paint makers do less work. Everybody has that.'],
+      ['Can the colour wash off?', 'No. Your colour is in your skin and is a part of you.'],
+      ['What do I do if someone says something mean about it?', 'Say “stop, that isn’t nice” and tell a grown-up. It isn’t your fault.']
+    ],
+    quiz: [
+      ['What gives your skin its colour?', ['Melanin', 'Chocolate', 'Paint'], 'Your skin makes it by itself.'],
+      ['What does the brown colour do?', ['It protects against the sun', 'It makes you faster', 'It smells nice'], 'It is a parasol in your skin.'],
+      ['Who do you get your colour from?', ['Your parents', 'The hairdresser', 'The moon'], 'It is often a mix of the two.']
+    ],
+    adult: { tip: 'Children notice differences early and may talk about them freely. Name colours in an ordinary way, choose books with all sorts of children, and say clearly that being mean about it is not all right.', help: 'See the doctor about a patch of skin that suddenly becomes lighter or darker, or a mole that changes. If your child is teased or treated unfairly over skin colour, talk to school at once.', src: ['Cleveland Clinic: Melanin', 'https://my.clevelandclinic.org/health/body/22615-melanin'] }
+  },
+  {
+    id: 'freckles', group: 'me', spot: null, short: 'Freckles',
+    q: 'Why do I have freckles?',
+    steps: [
+      ['Dots on your nose', 'One, two, three… a hundred little dots! Who has been drawing on you?', 'Nobody. Those are freckles. Lots of people have them, most often people with red or fair hair.'],
+      ['The paint isn’t spread evenly', 'Your skin makes brown colour. In freckles it sits in little heaps.', 'In other people the colour is spread out nicely. With you it is in dots. It is like sprinkles instead of chocolate spread.'],
+      ['The sun wakes them up', 'In summer you get more, and they get darker. In winter they fade.', 'Sunlight tells the paint makers: work! The dots react more strongly than the skin in between.'],
+      ['Protect them well', 'Tap the freckles to count them! And rub in sunscreen.', 'Skin with freckles often burns quickly. So shade, a hat and sunscreen are extra important for you.']
+    ],
+    why: [
+      ['Can freckles go away?', 'They often get lighter in the winter. They are part of you and quite harmless.'],
+      ['Were babies born with them?', 'No. They only come when you have been in the sun, from about two or three years.'],
+      ['What is a mole?', 'A darker spot that stays the same in winter. Nearly everyone has some.'],
+      ['What do I say if someone teases me?', 'For instance: “I like them!” Lots of people think freckles are beautiful.']
+    ],
+    quiz: [
+      ['What are freckles?', ['Little heaps of brown colour', 'Mud', 'Chocolate'], 'Your own skin makes the colour.'],
+      ['When do you get more freckles?', ['In summer', 'In winter', 'At night'], 'The sun wakes them up.'],
+      ['What do you need in the sun?', ['Sunscreen', 'Glue', 'Paint'], 'Skin with freckles burns quickly.']
+    ],
+    adult: { tip: 'Say something nice about the freckles, because children hear teasing quickly. From UV index 3 on: shade, clothing, hat and factor 30 or higher, and rub it in again every two hours.', help: 'See the doctor about a spot that grows, changes shape or colour, bleeds or itches, or that looks quite different from the rest.', src: ['Cleveland Clinic: Freckles', 'https://my.clevelandclinic.org/health/articles/23091-freckles'] }
+  },
+  {
+    id: 'curly-hair', group: 'me', spot: null, short: 'Curly and straight hair',
+    q: 'Why is my hair curly and yours isn’t?',
+    steps: [
+      ['Curls and sticks', 'One child has hair like springs, another has hair like spaghetti.', 'All hair is made of the same stuff. Only the shape differs.'],
+      ['It is in the pipe', 'Every hair grows out of a tiny pipe in your skin. The shape of the pipe makes the shape of the hair.', 'From a round, straight pipe comes straight hair. From a bent, flat pipe comes curly hair. Just like icing from a piping bag!'],
+      ['You got it from your family', 'The building plan for your hair comes from your father and mother.', 'You get half from each. So you can have curls while your sister doesn’t. Sometimes your hair changes when you grow up.'],
+      ['Taking care of your hair', 'Tap the tangles out! Every kind of hair wants its own care.', 'Curls dry out faster, because the oil doesn’t slide down so easily. Comb them when wet, with lots of conditioner. Straight hair gets greasy sooner.']
+    ],
+    why: [
+      ['Why does my hair have a colour?', 'The same colour as in your skin, melanin. A lot gives black, a little gives blond.'],
+      ['Why does my hair frizz in the rain?', 'Hair sucks up water from the air. Then it swells and curls more.'],
+      ['May others touch my hair?', 'Only if you like it. They have to ask first.'],
+      ['Does cutting make hair grow faster?', 'No. It grows from the root, not from the tip.']
+    ],
+    quiz: [
+      ['What makes hair curly?', ['The shape of the little pipe', 'The wind', 'Eating crusts'], 'Out of a bent pipe comes a curl.'],
+      ['Who do you get your hair from?', ['Your parents', 'The hairdresser', 'Your teacher'], 'They passed on the building plan.'],
+      ['What do curls like?', ['Conditioner', 'Sand', 'Glue'], 'Curls dry out more quickly.']
+    ],
+    adult: { tip: 'Look for the same hair on family photos. Detangle from the ends upwards with a wide comb. Let your child decide who may touch their hair. That gives self-confidence.', help: 'See the doctor for bald patches, lots of hair falling out, or a scalp with crusts and itching.', src: ['The Conversation: Skin colour, eyes and curly hair', 'https://theconversation.com/how-light-helped-shape-our-skin-colour-eyes-and-curly-hair-237240'] }
+  },
+  {
+    id: 'look-like', group: 'me', spot: null, short: 'Looking like mum or dad',
+    q: 'Why do I look like my family?',
+    steps: [
+      ['You have your granny’s nose!', 'Everybody says it. The same nose, the same laugh, the same ears.', 'And yet you are the only one who is exactly you.'],
+      ['A recipe book in your body', 'In every tiny piece of your body is a recipe book. In it is written how to make you.', 'The recipes are called genes. They say: brown eyes, big feet, curly hair. The book is so long that it is rolled up very tightly.'],
+      ['Half from each', 'You got half of the book from your mother and half from your father.', 'Those two are the people you were made from. Which half you get is like shuffling cards. That is why your brother is different from you.'],
+      ['And you make the rest yourself', 'Tap the pairs that look alike! You learn a lot from the people who look after you.', 'How you laugh, talk or cook, you copy from the people you live with. That is true for adopted children, too, and for foster children and stepchildren.']
+    ],
+    why: [
+      ['Why do twins look so alike?', 'Identical twins have the same recipe book. Other twins are just brother or sister of the same age.'],
+      ['What if I don’t look like my parents?', 'That often happens. Maybe you look like a great-grandfather. Or you aren’t related by blood. Family is much more than looks.'],
+      ['Do I have the same fingerprint as mum?', 'No, nobody has yours. Not even your twin.'],
+      ['Can I choose what I look like?', 'Your hair and your clothes, yes. Your nose comes from the recipe book.']
+    ],
+    quiz: [
+      ['Where does it say how to make you?', ['In your genes', 'In a school book', 'On your sock'], 'It is a recipe book in your body.'],
+      ['How much do you get from your mother?', ['Half', 'Everything', 'Nothing'], 'The other half comes from your father.'],
+      ['Who has the same recipe book?', ['Identical twins', 'All neighbours', 'You and your cat'], 'That is why they look so alike.']
+    ],
+    adult: { tip: 'Make a family photo game: who has the same ears? Families come in many shapes, so talk openly about donors, adoption or two mums or dads. Answer what your child asks, briefly and honestly.', help: 'Is there an illness in the family that you worry about? Your doctor can tell you whether a talk with a genetics specialist is useful.', src: ['KidsHealth: What is a gene?', 'https://kidshealth.org/en/kids/what-is-gene.html'] }
+  },
+  {
+    id: 'babies', group: 'me', spot: null, short: 'A baby in the tummy',
+    q: 'How does a baby get into the tummy?',
+    steps: [
+      ['There is a baby in there', 'A big round tummy! Inside, a baby is swimming in warm water.', 'It isn’t in the tummy where the food goes. It is in a room of its own: the womb. Only women’s bodies have that.'],
+      ['It starts tiny', 'A little egg from a woman and a tiny seed from a man come together. Together they are smaller than a dot.', 'The dot splits in two, then in four, then eight. In a few weeks there is a beating heart in it.'],
+      ['Nine months of growing', 'First as small as a pea, then a lemon, and in the end a watermelon.', 'Food and oxygen come through the cord. The baby sucks its thumb, kicks and hears voices. It already knows your voice when it is born!'],
+      ['Hello, world!', 'Tap the hearts! After about nine months the baby wants to come out.', 'The womb squeezes, and usually the baby comes out through an opening between the mother’s legs. Sometimes a doctor helps through a cut in the tummy.']
+    ],
+    why: [
+      ['How does the seed get to the egg?', 'That often happens when two grown-ups make love. Sometimes a doctor helps. It is only for grown-ups.'],
+      ['Does the baby have to poo in there?', 'It does pee a little. It saves the poo until after it is born.'],
+      ['Can the baby hear me?', 'Yes, from about halfway. Sing something for it!'],
+      ['Can a man have a baby in his tummy?', 'A baby needs a womb to grow in, and most men don’t have one. Fathers can help and look after the baby, of course.']
+    ],
+    quiz: [
+      ['Where does a baby grow?', ['In the womb', 'In the stomach', 'In a cabbage'], 'It is a room of its own.'],
+      ['How long does it take?', ['About nine months', 'One week', 'Five years'], 'From a dot to a baby.'],
+      ['How does the baby get food?', ['Through the cord', 'With a spoon', 'From the shop'], 'The cord goes to its belly.']
+    ],
+    adult: { tip: 'Ask first “what do you think?”. Give a short, true answer and use the real names for body parts. For small children “an egg and a seed” is often enough. There is no need for one big talk.', help: 'If you are pregnant, call your midwife straight away for blood loss, bad tummy pain, headache with blurred sight, or if you feel the baby move less.', src: ['KidsHealth: What’s an umbilical cord?', 'https://kidshealth.org/en/kids/word-umbilical-cord.html'] }
+  },
+  {
+    id: 'getting-old', group: 'me', spot: null, short: 'Getting old',
+    q: 'Why does grandma have wrinkles and grey hair?',
+    steps: [
+      ['Lines and silver hair', 'Grandma’s face has soft lines and her hair is like silver.', 'Everyone who lives for a long time gets them. It is a sign that somebody has laughed a lot and lived a lot.'],
+      ['The paint runs out', 'Each hair has a little paint pot. If the pot is empty, the hair comes out white.', 'One hair at a time. Together the white and dark hairs look grey. It starts early in some people and late in others. That runs in the family.'],
+      ['The elastic gets slack', 'In your skin are elastic bands. When you are old they are less springy.', 'Pinch the back of your hand: it springs back straight away. With grandma it goes slowly. Sun and smoking make wrinkles come faster.'],
+      ['What stays young?', 'Tap the hearts! Grandma can still laugh, tell stories and give cuddles.', 'Some things get harder: running, hearing, seeing close by. So speak clearly and be patient. She knows a great many stories that you don’t.']
+    ],
+    why: [
+      ['Can grandma become young again?', 'No, time only goes one way. But she can stay fit by moving and having friends.'],
+      ['Does being old hurt?', 'Wrinkles and grey hair don’t. Some joints do get stiff.'],
+      ['Will I get old too?', 'If all goes well, yes. But that takes a very, very long time.'],
+      ['Does grandma have to die soon?', 'Nobody knows. Most people live for a long time. If you are worried, talk to someone about it.']
+    ],
+    quiz: [
+      ['Why does hair turn grey?', ['The colour runs out', 'It is cold', 'From flour'], 'The little paint pot is empty.'],
+      ['What makes wrinkles come faster?', ['A lot of sun', 'Laughing', 'Reading'], 'The sun wears out the elastic.'],
+      ['What is nice to do with grandma?', ['Listen to her stories', 'Count her wrinkles aloud', 'Run very fast'], 'She knows a lot that you don’t.']
+    ],
+    adult: { tip: 'Look at old photos together, from baby to now. Questions about old age often hide a question about dying. Give a calm, honest answer without “fallen asleep”, because that can make bedtime scary.', help: 'Talk to the doctor if you notice someone older suddenly getting confused, falling often or losing weight. Call your emergency number for a drooping mouth, slurred speech or a weak arm.', src: ['KidsHealth: Why does hair turn grey?', 'https://kidshealth.org/en/kids/gray-hair.html'] }
+  },
+  {
+    id: 'hearing-aid', group: 'me', spot: null, short: 'Hearing aids',
+    q: 'Why does my friend wear something in their ear?',
+    steps: [
+      ['A clever little thing', 'There is a small thing behind your friend’s ear, with a bright colour. It is a hearing aid.', 'Some children hear badly from birth. Others get it later, for example after an illness.'],
+      ['How hearing works', 'Sound is trembling air. It makes your eardrum tremble, and deep inside little hairs start to wave.', 'Those hairs send a message to your brain. And then you hear: a bird! If the hairs don’t work well, the message is too soft.'],
+      ['A tiny loudspeaker', 'The hearing aid catches the sound, makes it louder and sends it into the ear.', 'Some children have a cochlear implant. That passes the sound straight on to the hearing nerve. And some children talk with their hands: sign language.'],
+      ['How can you help?', 'Tap the noise away! Then your friend can hear you better.', 'Look at your friend when you talk. Speak clearly, but don’t shout. One at a time. And if something wasn’t clear: just say it again.']
+    ],
+    why: [
+      ['Does it hurt?', 'No. It sits like a little shell in your ear.'],
+      ['May it get wet?', 'Usually not. That is why it comes out for swimming and showering.'],
+      ['Do you hear everything with it?', 'Not everything. In a noisy class it is still hard work, and tiring too.'],
+      ['May I try it on?', 'No, it was made to fit your friend. But you can ask questions about it!']
+    ],
+    quiz: [
+      ['What does a hearing aid do?', ['It makes sound louder', 'It plays games', 'It warms your ear'], 'Then the message is easier to hear.'],
+      ['How do you talk to your friend?', ['Look at them, talk clearly', 'Shout from behind', 'Whisper'], 'Then they can also see your mouth.'],
+      ['What is sound?', ['Trembling air', 'Light', 'Water'], 'Your eardrum trembles along.']
+    ],
+    adult: { tip: 'Put your hands over your ears and let your child talk: that is a little what it is like. Protect hearing yourself, too: turn the sound down, take breaks, and use ear defenders at noisy events.', help: 'See the doctor if your child often says “what?”, turns the sound up, doesn’t respond, or speaks unclearly. Sudden hearing loss needs a doctor on the same day.', src: ['KidsHealth: Hearing aids', 'https://kidshealth.org/RadyChildrens/en/parents/hearing-aids.html'] }
+  },
+  {
+    id: 'wheelchair', group: 'me', spot: null, short: 'Wheelchairs',
+    q: 'Why is that child in a wheelchair?',
+    steps: [
+      ['Wheels instead of legs', 'In the playground is a child in a cool chair with big wheels.', 'A wheelchair takes you where you want to go, just as shoes or a bike do.'],
+      ['Why don’t the legs work?', 'To walk, your brain sends a message to your legs along a long wire in your back.', 'Sometimes that wire is damaged, or the muscles are weak, or the brain sends messy messages. That can be from birth or from an accident or illness.'],
+      ['Not everything is different', 'They do sums, laugh, get cross and love chips. Just like you.', 'Some children can walk a little, but get tired. Others always use the chair. There is even wheelchair basketball, dancing and racing!'],
+      ['Playing together', 'Tap the obstacles away! Then everyone can join in.', 'Ask first: “Do you want help?” Don’t push without asking, because the chair is like a part of the body. And think up a game in which everybody can take part.']
+    ],
+    why: [
+      ['May I ask why they are in a wheelchair?', 'You may ask kindly. And they may say that they don’t feel like telling.'],
+      ['Is it catching?', 'No, not at all.'],
+      ['How do they go up the stairs?', 'With a lift or a ramp. That is why it is annoying if there isn’t one, or if a bike is blocking it.'],
+      ['Can they get better?', 'Sometimes, sometimes not. But you can have a lovely life with a wheelchair.']
+    ],
+    quiz: [
+      ['What is a wheelchair for?', ['To go where you want', 'To sleep in', 'For lazy people'], 'Like shoes or a bike.'],
+      ['What do you do before you help?', ['Ask first', 'Just push', 'Take the brake off'], 'The chair is part of that person.'],
+      ['What helps in front of a door?', ['A ramp', 'A step', 'A parked bike'], 'Then the wheels can roll in.']
+    ],
+    adult: { tip: 'If your child points and asks loudly, don’t hush it. Say: “That child uses a wheelchair to get around. Shall we say hello?” Talk to the child, not to the parent behind the chair.', help: 'See the doctor if your own child starts walking later or differently, falls a lot, loses strength or suddenly can’t do something any more. Sudden weakness needs a doctor right away.', src: ['Ouders van Nu: Children with a disability (in Dutch)', 'https://www.oudersvannu.nl/voor-ouders/zo-help-je-kinderen-met-een-handicap-zeg-liever-iets-geks-dan-niets~e87ce65'] }
+  },
+  {
+    id: 'angry', group: 'feel', spot: null, short: 'Being angry',
+    q: 'Why do I get so angry?',
+    steps: [
+      ['GRRRR!', 'Your tower has been knocked over. You want to shout, stamp and throw things!', 'Everybody gets angry. Being angry isn’t naughty. It tells you: something isn’t fair, or something matters to me.'],
+      ['A fire alarm in your head', 'In your brain is a small alarm. It goes off before you can think.', 'Your heart thumps, your face gets hot, your fists clench. Your body wants to fight. This was handy long ago, when there were wild animals.'],
+      ['The thinker is offline', 'At the front of your head is the thinker. When the alarm rings loudly, it can’t hear itself.', 'The thinker isn’t finished until you are about twenty-five! So it is quite normal that it is hard for you.'],
+      ['Put out the fire', 'Tap the flames out! Breathe in through your nose, and out slowly as if you are blowing out a candle.', 'Stamp on the floor, squeeze a cushion or go outside. When you are calm, say what was wrong: “I am angry because…”. You may be angry, but you may not hurt anyone.']
+    ],
+    why: [
+      ['Am I a bad child when I am angry?', 'No. A feeling is never bad. What you do with it, you can learn.'],
+      ['Why do I cry when I am angry?', 'The alarm opens the tear taps too. Angry and sad often sit close together.'],
+      ['Why am I angry sooner when I am hungry?', 'Without fuel and sleep your thinker is weaker.'],
+      ['Do grown-ups get angry too?', 'Yes. And they also need to calm down and say sorry sometimes.']
+    ],
+    quiz: [
+      ['What rings when you are angry?', ['An alarm in your brain', 'The doorbell', 'Your nose'], 'It rings before you can think.'],
+      ['What helps to calm down?', ['Breathing out slowly', 'Hitting', 'Shouting louder'], 'Then the alarm goes quiet.'],
+      ['What may you never do?', ['Hurt someone', 'Feel angry', 'Stamp on the floor'], 'Being angry is allowed, hurting isn’t.']
+    ],
+    adult: { tip: 'First calm, then talk: a child in a rage can’t listen. Name it: “You are angry because the tower fell.” Practise blowing out a candle when nobody is angry. Say sorry if you exploded yourself.', help: 'Ask your doctor, school or child health clinic for help if outbursts are daily, your child hurts themselves or others, or if you no longer know what to do. That isn’t failing.', src: ['NHS: Helping your child with anger issues', 'https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/help-your-child-with-anger-issues/'] }
+  },
+  {
+    id: 'scared', group: 'feel', spot: null, short: 'Being scared',
+    q: 'Why am I scared of the dark?',
+    steps: [
+      ['What was that?', 'The light is off. You hear a creak. Is there something under your bed?', 'Nearly all children are scared of something: the dark, dogs, thunder or being alone. Grown-ups are too.'],
+      ['Your brain makes a film', 'In the dark you see little. So your brain fills it in. A coat turns into a monster!', 'Your imagination gets very strong when you are about four. That is wonderful for playing, but at night it can be a nuisance.'],
+      ['Your bodyguard wakes up', 'Fear is your bodyguard. It makes your heart beat faster, so you can run away.', 'It would rather warn you a hundred times for nothing than miss one real danger. So the alarm isn’t always right.'],
+      ['Shine a light on it', 'Tap the monsters! Look: it is only a coat, a cat and a chair.', 'Be brave in little steps: first the door open, then a night light, then a small one. Being brave means doing something even though you are scared.']
+    ],
+    why: [
+      ['Do monsters really exist?', 'No. Only in books, films and your imagination.'],
+      ['Is it childish to be scared?', 'No. Firefighters are scared sometimes too.'],
+      ['Why does it help to hold my teddy?', 'Something soft tells your body: it is safe here.'],
+      ['Why are films so scary?', 'Your brain reacts as if it is real. You can always say: switch it off.']
+    ],
+    quiz: [
+      ['What is fear?', ['Your bodyguard', 'A monster', 'An illness'], 'It wants to protect you.'],
+      ['What does your brain do in the dark?', ['It fills things in', 'It goes home', 'It turns the light on'], 'It makes a film in your head.'],
+      ['What does brave mean?', ['Doing it though you are scared', 'Never being scared', 'Shouting loudly'], 'In small steps you get braver.']
+    ],
+    adult: { tip: 'Take the fear seriously but don’t check for monsters each night: that says they could be there. Look at the shapes together with the light on. Make a ladder of small steps and praise each one.', help: 'Ask your doctor, school or child health clinic for help if fear lasts for weeks and gets in the way of sleeping, school or playing, or if it began after something terrible.', src: ['NHS: Anxiety in children', 'https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/'] }
+  },
+  {
+    id: 'nightmare', group: 'feel', spot: null, short: 'Bad dreams',
+    q: 'Why do I have bad dreams?',
+    steps: [
+      ['Help!', 'You wake up with a fright. Your heart is thumping. You were being chased!', 'It wasn’t real, but it felt real. Almost all children have a nightmare now and then.'],
+      ['Your brain tidies up', 'At night your brain cleans up everything from the day. While it does that, you see a film.', 'It mixes things: your teacher, a dinosaur and the supermarket. That is a dream. You have several each night, but forget most of them.'],
+      ['Sometimes the film gets scary', 'If you were scared, tired or ill, or saw an exciting film, the dream can turn bad.', 'Dreaming happens mostly towards the morning. Your muscles are switched off then, so that you don’t really run away.'],
+      ['Make up a new ending', 'Tap the scary clouds away! In your head you can change the end of the film.', 'Tell your dream, or draw it. Then think up something funny: the monster gets the hiccups, or you can fly. Your brain learns the new ending.']
+    ],
+    why: [
+      ['Do dreams come true?', 'No. A dream is a made-up film.'],
+      ['Why do I forget my dreams?', 'Your brain doesn’t save them. If you tell it straight away, you remember better.'],
+      ['Do animals dream?', 'Dogs and cats probably do. Sometimes you see their paws running.'],
+      ['What if I scream but don’t wake up?', 'That is a night terror. You are sleeping deeply and won’t remember it in the morning.']
+    ],
+    quiz: [
+      ['What does your brain do at night?', ['It tidies up the day', 'It goes shopping', 'Nothing'], 'Then you see dreams.'],
+      ['What can you do about a bad dream?', ['Make up a funny ending', 'Never sleep again', 'Watch a scary film'], 'Your brain learns the new ending.'],
+      ['When do you get nightmares sooner?', ['When you are tired or tense', 'When you eat an apple', 'On your birthday'], 'Rest and a calm evening help.']
+    ],
+    adult: { tip: 'Comfort briefly, stay close, and talk about the new ending in the daytime. A calm routine, no exciting screens before bed and enough sleep help most. Don’t wake a child in a night terror; just keep them safe.', help: 'See the doctor if nightmares come several times a week, if your child is afraid to sleep or tired in the daytime, or if they began after something terrible.', src: ['NHS: Night terrors and nightmares', 'https://www.nhs.uk/conditions/night-terrors/'] }
+  },
+  {
+    id: 'butterflies', group: 'feel', spot: null, short: 'Butterflies in my tummy',
+    q: 'Why do I have butterflies in my tummy?',
+    steps: [
+      ['Flutter, flutter', 'Tomorrow is your swimming test. It is fluttering in your tummy!', 'You get it with nice things too: your birthday, a sleepover, a play at school.'],
+      ['Your body gets ready', 'Your brain thinks: something big is going to happen! It sends adrenaline through your body.', 'Your heart beats faster, your hands get clammy and you have to pee. All to be extra strong and awake.'],
+      ['Less blood for your tummy', 'Your blood goes to your arms and legs. Your tummy gets less for a while and that feels like fluttering.', 'Digesting food can wait. That is why you often don’t feel like eating if you are nervous.'],
+      ['Let them fly', 'Tap the butterflies to let them go! Breathe in for four counts and out for six.', 'Tell yourself: “My body is helping me.” Nervous and excited feel almost the same. As soon as you begin, it mostly drops by itself.']
+    ],
+    why: [
+      ['Are there real butterflies in my tummy?', 'No, luckily not. It only feels that way.'],
+      ['Why do I need to pee so often?', 'Your body wants to be light and ready to run.'],
+      ['Do famous singers have it too?', 'Yes! Many have it before every show.'],
+      ['What if I make a mistake?', 'That happens to everybody. A mistake is how you learn.']
+    ],
+    quiz: [
+      ['What is the fluttering in your tummy?', ['Nerves', 'Real butterflies', 'Hunger'], 'Your body is getting ready.'],
+      ['Where does your blood go?', ['To your arms and legs', 'To your hair', 'Out of the window'], 'Then you are strong and fast.'],
+      ['What helps?', ['Breathing out slowly', 'Not telling anyone', 'Holding your breath'], 'Then your body calms down.']
+    ],
+    adult: { tip: 'Don’t say “no need to be nervous”, but “that is part of it, and you can do it”. Practise what is going to happen, make it small and predictable, and tell about your own butterflies.', help: 'Ask your doctor or school for help if your child often has tummy aches or headaches from nerves, no longer dares to go to school, or worries every day for weeks.', src: ['NHS: Anxiety in children', 'https://www.nhs.uk/mental-health/children-and-young-adults/advice-for-parents/anxiety-in-children/'] }
+  },
+  {
+    id: 'sit-still', group: 'feel', spot: null, short: 'Sitting still',
+    q: 'Why can’t I sit still?',
+    steps: [
+      ['Wiggle, wobble', 'You have to sit still. But your legs want to dance and your bottom slides about.', 'Children are made to move. Sitting still for a long time is really hard work.'],
+      ['There is a brake in your head', 'In your brain is a brake. It says: wait a moment, stay put. That brake is still growing.', 'In a five-year-old the brake is small. The older you get, the better it works. In one child that goes faster than in another.'],
+      ['Some brains are extra busy', 'Some children hear and see everything at once. Then it is a fairground in your head.', 'When it is really a lot and it is always there, it can be ADHD. That isn’t being naughty. Those brains are often full of ideas and energy too.'],
+      ['First move, then sit', 'Tap the busy thoughts to put them in the box!', 'Run around before you have to sit still. Do one thing at a time. A fidget or a wobbly cushion can help. And ask for a little break.']
+    ],
+    why: [
+      ['Am I naughty if I can’t sit still?', 'No. Your body is asking for movement. You can learn when it is possible.'],
+      ['Why can I sit still with a game?', 'Games give a reward all the time. That keeps your brain hooked.'],
+      ['Does everyone with ADHD take pills?', 'No. Some children do, others get help in another way.'],
+      ['Do sweets make me hyper?', 'Scientists have tested that often: no. Parties are what make you hyper!']
+    ],
+    quiz: [
+      ['What is still growing in your head?', ['The brake', 'A tree', 'The accelerator'], 'It helps you to wait.'],
+      ['What helps before sitting still?', ['Moving first', 'Sweets', 'Sitting still longer'], 'Then your body has had its run.'],
+      ['Is ADHD being naughty?', ['No', 'Yes', 'Only on Fridays'], 'Those brains just work differently.']
+    ],
+    adult: { tip: 'Plan movement before calm, give one short instruction at a time, and praise what goes well. Expect about 10 to 20 minutes of attention at primary-school age. Enough sleep makes a big difference.', help: 'Talk to school and your doctor if being busy or distracted has caused trouble at home and at school for more than six months. Also talk to them if your child feels unhappy or stupid because of it.', src: ['Ask Dr. Universe: Why do we get fidgety?', 'https://askdruniverse.wsu.edu/2024/11/27/get-fidgety-bored/'] }
+  },
+  {
+    id: 'drink-water', group: 'strong', spot: null, short: 'Drinking water',
+    q: 'Why do I have to drink enough?',
+    steps: [
+      ['Thirsty!', 'You have been running. Your mouth is dry and you want to drink.', 'Thirst is a message from your brain: refill, please!'],
+      ['You are made of water', 'More than half of you is water. In your blood, your tears, even in your bones.', 'Water is your body’s delivery service. It brings food to every spot and takes the waste away.'],
+      ['You lose water all day', 'By peeing, sweating, crying and even breathing. Breathe on a window: you see it!', 'If you don’t refill, you get tired, you can’t think so well and your head may ache. Your pee turns dark yellow.'],
+      ['Fill up', 'Tap the drops! A glass at every meal, and more when it is hot or you play sport.', 'Water from the tap is best for you. Milk is good too. Lemonade and juice are full of sugar, so keep those for a party.']
+    ],
+    why: [
+      ['How much should I drink?', 'About six glasses a day. More in the heat and after sport.'],
+      ['Can I drink too much?', 'You would have to drink an awful lot very fast. A normal glass now and then is always fine.'],
+      ['Why isn’t sea water good?', 'There is so much salt in it that it makes you even thirstier.'],
+      ['Does soup count?', 'Yes! There is water in soup, fruit and yoghurt too.']
+    ],
+    quiz: [
+      ['What are you mostly made of?', ['Water', 'Sand', 'Sugar'], 'More than half of you is water.'],
+      ['What is the best thirst quencher?', ['Water', 'Cola', 'Sea water'], 'There is no sugar in it.'],
+      ['When do you need more?', ['In hot weather', 'In your sleep', 'When reading'], 'Then you lose more by sweating.']
+    ],
+    adult: { tip: 'Put a nice bottle or jug in sight and drink something yourself. For ages 4 to 9 the Dutch guide is 1.2 to 1.4 litres a day, milk included. Sweet drinks at most once a week.', help: 'Call the doctor for signs of drying out: hardly peeing for 12 hours, dry mouth, no tears, very drowsy. Also see the doctor if your child is suddenly always thirsty and pees a lot: that can be diabetes.', src: ['Ask Dr. Universe: Why do we need to hydrate?', 'https://askdruniverse.wsu.edu/2024/06/06/why-do-we-need-to-hydrate/'] }
+  },
+  {
+    id: 'exercise', group: 'strong', spot: null, short: 'Playing and moving',
+    q: 'Why is running and playing good for me?',
+    steps: [
+      ['Come outside!', 'Climbing, running, playing tag. Your body is made for it.', 'Children who move a lot often feel happier, sleep better and get ill less.'],
+      ['Muscles and bones get stronger', 'If you use a muscle, it grows. And bones get harder when you jump.', 'Your body thinks: aha, she needs these, I’ll make them stronger. If you don’t use something, your body doesn’t bother.'],
+      ['Your heart trains along', 'Your heart is a muscle too. When you run it pumps faster and gets stronger.', 'A strong heart pumps more blood with each beat. Then you can play tag for longer before you are out of breath.'],
+      ['An hour every day', 'Tap the balls! Everything counts: cycling, dancing, playing outside.', 'At least one hour a day is the advice. It doesn’t have to be all at once. Three times a week something that makes you jump or climb.']
+    ],
+    why: [
+      ['Why do I pant?', 'Your muscles need more oxygen. So you breathe faster.'],
+      ['Why does moving make me happy?', 'Your brain makes happy stuff when you move.'],
+      ['What if I don’t like sport?', 'Then dance, climb trees, or walk a dog. Playing is moving too.'],
+      ['Why do I sweat?', 'Your body is cooling itself. That is healthy.']
+    ],
+    quiz: [
+      ['What gets stronger if you jump?', ['Your bones', 'Your hair', 'Your shoes'], 'Your body makes them harder.'],
+      ['What sort of thing is your heart?', ['A muscle', 'A bone', 'A balloon'], 'You can train it.'],
+      ['How long should you move each day?', ['At least an hour', 'One minute', 'Ten hours'], 'It may be in small bits.']
+    ],
+    adult: { tip: 'Join in: children move more if their parents do. Walk or cycle to school, go outside after school before screens come out. Choose fun over winning.', help: 'See the doctor if your child faints, has chest pain or gets unusually out of breath during sport, or if a pain won’t go away or makes them limp.', src: ['Ask Dr. Universe: How does exercise help us?', 'https://askdruniverse.wsu.edu/2020/10/23/exercise-help-us-best-exercise/'] }
+  },
+  {
+    id: 'sweets', group: 'strong', spot: null, short: 'Sweets and sugar',
+    q: 'Why may I not eat sweets all day?',
+    steps: [
+      ['Mmm, sweets!', 'Sweet things taste great. Even babies love them.', 'Long ago that was useful: sweet fruit is ripe and gives energy. But there was no sweet shop in the woods!'],
+      ['Quick fuel', 'Sugar is quick fuel. You get a boost, but it is soon used up.', 'Your body gets fuel from bread, fruit and potatoes too, slowly and for a long time. There are vitamins in those as well. In sweets there aren’t.'],
+      ['A party for the tooth bugs', 'Germs on your teeth eat the sugar and make acid. That makes holes.', 'After each sweet the acid stays for about half an hour. If you eat sweets all day long, your teeth never get a rest. All in one go is better.'],
+      ['Sometimes is fine', 'Tap the hidden sugar cubes! They are in drinks, biscuits and sauces.', 'Sweets aren’t forbidden. A little after dinner or at a party is a treat. For thirst you drink water, and for hunger there is something with fibre in it.']
+    ],
+    why: [
+      ['Is there sugar in fruit?', 'Yes, but with fibre and vitamins. So a piece of fruit is a good snack.'],
+      ['Is honey healthier?', 'No, for your teeth honey is sugar too.'],
+      ['Can sweets make me ill?', 'From too many you get tummy ache. If you eat a lot every day for a long time, it isn’t healthy for your body.'],
+      ['Why do I always want more?', 'Your brain likes sugar and shouts: more! After a while without it, that gets less.']
+    ],
+    quiz: [
+      ['What do tooth bugs make from sugar?', ['Acid', 'Gold', 'Water'], 'The acid makes holes in your teeth.'],
+      ['When is the best time for a sweet?', ['Now and then, all at once', 'All day long', 'In bed'], 'Then your teeth can recover.'],
+      ['Where is sugar hidden?', ['In lemonade', 'In water', 'In an egg'], 'There are quite a few cubes in it.']
+    ],
+    adult: { tip: 'Stack sugar cubes next to a pack of juice: that says more than a lecture. The British limit is about 5 cubes a day at ages 4 to 6, and 6 at ages 7 to 10. Don’t use sweets as a reward or comfort.', help: 'See the dentist if you see brown or white spots on the teeth or if chewing hurts. Talk to the doctor if you are worried about weight, or if your child is suddenly very thirsty, tired and losing weight.', src: ['NHS: Sugar, the facts', 'https://www.nhs.uk/live-well/eat-well/food-types/how-does-sugar-in-our-diet-affect-our-health/'] }
+  },
+  {
+    id: 'screens', group: 'strong', spot: null, short: 'Screen time',
+    q: 'Why do I have to stop the tablet?',
+    steps: [
+      ['Just one more!', 'You are playing a great game. “Stop now!” But it is just getting exciting.', 'It is hard to stop. That isn’t your fault: the makers built it so that you want to keep going.'],
+      ['Your brain gets little presents', 'For every star or level your brain gets a tiny present. It wants more and more.', 'After a film there is the next one straight away. There is no end, so you have to make the end yourself.'],
+      ['Your eyes and body get stiff', 'If you look close by for a long time, your eyes get tired. And your legs sit still.', 'Children who look close by a lot can become short-sighted. Then you see badly in the distance. Daylight and looking far away help against that.'],
+      ['And now something else', 'Tap the screens off! Outside, building, playing, reading.', 'After twenty minutes of looking close by, look into the distance for a bit. Go outside for about two hours a day. No screens in the last hour before bed, then you fall asleep better.']
+    ],
+    why: [
+      ['Are screens bad?', 'No. You can learn, laugh and call grandma with them. It is about how long and what.'],
+      ['Why may dad look at his phone?', 'Good question! Grown-ups also need to practise putting it away. Agree on rules for everyone.'],
+      ['Why do I get grumpy when I have to stop?', 'Your brain is missing the little presents. That is over after a few minutes.'],
+      ['Do my eyes go square?', 'No, luckily! They only get tired and dry.']
+    ],
+    quiz: [
+      ['Why is stopping so hard?', ['Your brain wants more presents', 'The tablet is glued', 'You are lazy'], 'The makers built it that way.'],
+      ['What is good for your eyes?', ['Playing outside', 'Sitting closer', 'A dark room'], 'Daylight and looking far away help.'],
+      ['When is it best to switch off?', ['An hour before bed', 'At midnight', 'Never'], 'Then you fall asleep better.']
+    ],
+    adult: { tip: 'Agree beforehand when it ends (“after this film”) and give a warning five minutes ahead. No screens at the table or in the bedroom. Watch together often, and set a good example.', help: 'Ask an optician or doctor if your child screws up their eyes, sits very close or often has headaches. Look for help if screens push out sleep, school or friends, or stopping always ends in a big fight.', src: ['Ask Dr. Universe: Sitting close to the TV', 'https://askdruniverse.wsu.edu/2026/08/20/can-sitting-close-tv-ruin-eyesight/'] }
+  },
+  {
+    id: 'growing', group: 'strong', spot: null, short: 'Growing',
+    q: 'How do I get taller?',
+    steps: [
+      ['The marks on the door', 'Stand up straight! You are taller than last year.', 'You grow about five to six centimetres a year. That is as long as your finger.'],
+      ['Growing zones in your bones', 'At the ends of your bones is a soft strip. New bone is made there.', 'Millions of tiny builders put new pieces in the strip. When you are grown up the strip gets hard. Then you stop growing.'],
+      ['The boss sits in your head', 'A tiny gland under your brain gives the orders. It is as small as a pea.', 'It sends a messenger through your blood: growth hormone. It makes the most when you are fast asleep. So sleep makes you grow!'],
+      ['What do you need?', 'Tap the building blocks! Eat, drink, sleep and play.', 'Milk, cheese or yoghurt, beans, bread and vegetables are building blocks. How tall you become is mostly written in the recipe book from your parents.']
+    ],
+    why: [
+      ['Why is my friend taller?', 'Everyone has their own clock. One grows early, the other late.'],
+      ['Can I grow faster?', 'No, not even by hanging on a bar. Your body has its own plan.'],
+      ['Why don’t grown-ups grow?', 'The strips in their bones have become hard.'],
+      ['Do my ears keep on growing?', 'They do get slightly bigger when you are old. Just look at grandpa!']
+    ],
+    quiz: [
+      ['Where do your bones grow?', ['At the ends', 'In the shop', 'At the hairdresser’s'], 'There is a soft strip there.'],
+      ['When do you make most growth hormone?', ['While you sleep', 'On the swing', 'At the table'], 'So sleep makes you grow.'],
+      ['What decides most how tall you get?', ['Your parents’ recipe book', 'Your shoes', 'Hanging on a bar'], 'It is mostly in your genes.']
+    ],
+    adult: { tip: 'Measure on a fixed day, for instance the birthday, and write it on the door frame. Praise what your child can do, not how big they are. Don’t give “growth pills”.', help: 'See the doctor or child health clinic if your child hardly grows for a year, needs much smaller or larger sizes than their friends, or if puberty starts very early (before 8 in girls, 9 in boys).', src: ['The Conversation: Why do people grow to certain sizes?', 'https://theconversation.com/curious-kids-why-do-people-grow-to-certain-sizes-105131'] }
+  },
+  {
+    id: 'fruit', group: 'strong', spot: null, short: 'Eating fruit',
+    q: 'Why do I have to eat fruit?',
+    steps: [
+      ['Sweets from a tree', 'Strawberries, apples, bananas. Fruit is sweet and juicy, and it grows by itself!', 'Plants make fruit tasty on purpose. Animals eat it and carry the seeds away. So a new tree can grow somewhere else.'],
+      ['Little helpers inside', 'In fruit are vitamins. Those are tiny helpers for your body.', 'Vitamin C from an orange or strawberry helps your guards and helps to close wounds. Your body can’t make it, so you have to eat it.'],
+      ['A broom for your bowels', 'Fruit has fibre in it. That is like a broom that sweeps your bowels clean.', 'The good bacteria in your bowels eat the fibre. It makes your poo soft, and you feel full for longer.'],
+      ['Eat a rainbow', 'Tap the fruit to collect it! Each colour has other helpers inside.', 'Up to about nine years old, one and a half pieces a day is plenty. From ten it is two. Whole fruit is better than juice, because juice has lots of sugar and hardly any fibre.']
+    ],
+    why: [
+      ['Is juice as good as fruit?', 'No. In one glass is the sugar of several oranges, but the broom is gone.'],
+      ['Do I have to eat the peel?', 'Of an apple or pear you can, after washing it. Not of a banana or an orange!'],
+      ['Why does a banana turn brown?', 'Its sugar gets sweeter and the peel gets old. You can still eat it.'],
+      ['What if I swallow a pip?', 'It comes out with your poo. No tree will grow in your tummy!']
+    ],
+    quiz: [
+      ['What is in fruit?', ['Vitamins', 'Bones', 'Batteries'], 'They help your body.'],
+      ['What does the fibre do?', ['It sweeps your bowels', 'It makes you sleepy', 'It colours your hair'], 'It makes your poo soft.'],
+      ['What is better?', ['A whole orange', 'A glass of orange juice', 'Orange sweets'], 'In a whole orange the fibre is still there.']
+    ],
+    adult: { tip: 'Put cut fruit on the table when your child is hungry, before dinner or after school. Let them choose between two kinds. A new taste sometimes needs ten tries. Cut grapes lengthways for small children.', help: 'Talk to the doctor if your child eats hardly any fruit and vegetables at all and is often tired, constipated or loses weight, or gets itching or swelling in the mouth from fruit.', src: ['NHS: 5 A Day portion sizes', 'https://www.nhs.uk/live-well/eat-well/5-a-day/portion-sizes/'] }
+  },
+  {
+    id: 'eat-sand', group: 'habits', spot: null, short: 'Eating sand',
+    q: 'Why may I not eat sand?',
+    steps: [
+      ['It looks like sugar', 'In the sandpit you make a cake. It looks delicious! May you take a bite?', 'Babies put everything in their mouth to find out what it is. You are big: you can look and feel.'],
+      ['Sand is made of stones', 'Sand is tiny bits of stone. Your tummy can’t do anything with it.', 'It scrapes your teeth like sandpaper. If you eat a lot of it, it sticks together in your bowels and your poo gets stuck.'],
+      ['Who used your sandpit?', 'Cats think a sandpit is a toilet! There can be germs and tiny worm eggs in the sand.', 'Birds, dogs and dirty shoes leave things behind as well. You can’t see it, but you can get tummy ache from it.'],
+      ['Bake, but don’t bite', 'Tap the dirt out of the sand! Pretend to eat your cake, and wash your hands afterwards.', 'Put the lid on the sandpit when you are done. Then the cat has to go and find another toilet. And eat your real biscuit only with clean hands.']
+    ],
+    why: [
+      ['I swallowed a bit. Is that bad?', 'No. A mouthful comes out with your poo. Rinse your mouth and drink some water.'],
+      ['May I play in the sand?', 'Yes, lovely! Playing with sand is good for you. Just don’t eat it.'],
+      ['What if there is sand in my eye?', 'Don’t rub. Blink a lot and rinse with water.'],
+      ['Why do chickens eat little stones?', 'They have no teeth. The stones grind the food in their tummy.']
+    ],
+    quiz: [
+      ['What is sand made of?', ['Tiny stones', 'Sugar', 'Flour'], 'Your tummy can’t digest stone.'],
+      ['Who uses a sandpit as a toilet?', ['The cat', 'The teacher', 'A fish'], 'That is why a lid is handy.'],
+      ['What do you do after playing?', ['Wash your hands', 'Lick your fingers', 'Rub your eyes'], 'Then no germs get into your mouth.']
+    ],
+    adult: { tip: 'Give a clear rule and an alternative: “sand is for baking, your biscuit is for eating”. Cover the sandpit, remove animal droppings with some sand around them, and change the sand now and then.', help: 'See the doctor if your child keeps on eating sand, soil or other things that aren’t food for a month or longer: it can go with a shortage of iron. Call for severe tummy ache, vomiting or no poo after a lot of sand.', src: ['RIVM: Preventing toxoplasmosis (in Dutch)', 'https://www.rivm.nl/toxoplasmose/preventie'] }
+  },
+  {
+    id: 'learn-to-swim', group: 'strong', spot: null, short: 'Learning to swim',
+    q: 'Why do I have to learn to swim?',
+    steps: [
+      ['Water everywhere!', 'In the Netherlands there is water everywhere: ditches, canals, lakes and the sea.', 'A large part of the country even lies lower than the sea. There is almost always a ditch or canal near your house, school or playground.'],
+      ['Water is stronger than you think', 'If you fall into deep water, you can’t stand. And your clothes get heavy.', 'Someone who is drowning often doesn’t shout or splash. It is quiet and quick. So a grown-up always has to be close by, even if you can swim.'],
+      ['You can learn to float', 'There is air in your lungs. That makes you float, like a ball. Lie on your back and stay calm.', 'In swimming lessons you learn to get in, float, turn, swim under water and climb out. With clothes on, too, because you don’t fall in a ditch in your swimsuit!'],
+      ['A, B and C', 'Tap the swimming diplomas! After three diplomas you can look after yourself well in the water.', 'In the Netherlands you have the A, B and C diplomas. With all three you meet the national standard for swimming safely. Then keep on swimming, or you will forget.']
+    ],
+    why: [
+      ['I am scared of the water. What now?', 'That is all right. Begin with your feet, then your tummy, then blowing bubbles. The teacher helps you.'],
+      ['May I go in the water alone if I can swim?', 'No, always with a grown-up. The sea and lakes have currents and cold spots.'],
+      ['Why am I cold at swimming lessons?', 'Water takes away your heat faster than air does. Moving a lot helps, and a warm towel.'],
+      ['What do I do if someone falls in the water?', 'Shout for help and call 112. Throw something that floats. Don’t jump in after them.']
+    ],
+    quiz: [
+      ['Why is swimming so important in the Netherlands?', ['There is water everywhere', 'It rains lemonade', 'Everybody is a fish'], 'There is almost always a ditch nearby.'],
+      ['What do you do if you fall in?', ['Turn on your back and float', 'Shout under water', 'Take a nap'], 'Air in your lungs keeps you up.'],
+      ['Someone falls in the water. What do you do?', ['Get help', 'Jump in after them', 'Walk on'], 'Throw something that floats, too.']
+    ],
+    adult: { tip: 'Many Dutch children start lessons at about 4 or 5. Go swimming regularly after the diplomas as well. Keep a child who can’t swim well within arm’s reach near water, without looking at your phone.', help: 'Has your child been under water? Get them out, call your emergency number and start resuscitation if they aren’t breathing. Also call a doctor if they keep coughing, breathe fast or get drowsy afterwards.', src: ['VeiligheidNL: Swimming safety (in Dutch)', 'https://www.veiligheid.nl/sites/default/files/2025-06/handreiking_zwemveiligheid_nieuwkomers_juni_2025.pdf'] }
+  },
+  {
+    id: 'toe-skin', group: 'habits', spot: null, short: 'Pulling skin off my toe',
+    q: 'Why may I not pull the skin off my big toe?',
+    steps: [
+      ['A loose bit', 'On your big toe there is a loose bit of skin. Your fingers want to pull at it!', 'Lots of people like to pick. Often you do it without noticing: when you are bored, tense or watching TV.'],
+      ['Your skin is a coat', 'Your skin is a coat that keeps germs out. The top is old and dead. Underneath it is alive.', 'The skin on your big toe is extra thick, because you push off with that toe at each step. It protects you.'],
+      ['Rip! Too deep', 'If you pull, the skin often tears on into the living part. Then it hurts and bleeds.', 'Now there is a hole in your coat. Shoes and socks are damp and full of germs. They can get in, and your toe gets red, thick and sore.'],
+      ['Do this instead', 'Tap to put cream and plasters on the sore spots!', 'Is a bit sticking out? Ask a grown-up to cut it off with clean nail scissors. Rub in some cream and put your socks on. Give your fingers something else, like a squeeze ball.']
+    ],
+    why: [
+      ['Why does my skin peel?', 'Old skin comes off and new skin is underneath. If your feet were wet or sweaty, it comes off in bigger pieces.'],
+      ['What if it is already bleeding?', 'Wash it with water, dab it dry and stick a plaster on.'],
+      ['Why do I like doing it?', 'Your brain finds it calming for a moment. You can teach it something else.'],
+      ['Will the skin grow back?', 'Yes, in one or two weeks, if you leave it alone.']
+    ],
+    quiz: [
+      ['What is your skin for?', ['It keeps germs out', 'It makes noise', 'It keeps your toes together'], 'It is a coat around you.'],
+      ['What can happen if you pull?', ['It tears and bleeds', 'Your toe gets longer', 'You get faster'], 'The skin tears on into the living part.'],
+      ['What do you do with a loose bit?', ['Have it cut off', 'Pull at it', 'Bite it'], 'Clean scissors don’t tear.']
+    ],
+    adult: { tip: 'Don’t scold, but notice when it happens: bored, tense, tired? Agree on a secret signal and give the hands something to do. Wash, dry and cream the feet each evening. With bare feet the temptation is bigger.', help: 'See the doctor if the toe is red, warm, thick, or has pus or red streaks, or if walking hurts. Also if the skin between the toes flakes and itches, or if your child can’t stop and often makes wounds.', src: ['KidsHealth: Nail infection', 'https://kidshealth.org/RadyChildrens/en/parents/paronychia.html'] }
+  },
+  {
+    id: 'clean-nose', group: 'habits', spot: null, short: 'Cleaning my nose',
+    q: 'How do I clean my nose?',
+    steps: [
+      ['A full nose', 'Your nose is full. You sniff and sniff, but it keeps on running.', 'A blocked nose is annoying: you can’t smell or taste well and you sleep badly. So out with it!'],
+      ['First practise blowing', 'Close your mouth. Hold a feather under your nose. Can you blow it away with your nose?', 'That is just the trick you need for blowing your nose. Blow through your mouth first, then through your nose. Now you can feel the difference.'],
+      ['One side at a time', 'Take a tissue. Press one side shut and blow gently through the other. Then swap.', 'Don’t blow too hard. If you do, snot can shoot to your ears or into the holes behind your nose. Gently, two or three times, works better.'],
+      ['Tidy up', 'Tap the snot away! Fold the tissue, bin it and wash your hands.', 'Is the snot thick or dried up? A few drops of salt water or a warm shower make it soft. Wipe the outside clean and rub on some cream if it is sore.']
+    ],
+    why: [
+      ['May I sniff it up?', 'Now and then does no harm. But blowing gets rid of more.'],
+      ['Can I use my sleeve?', 'Better not. The germs then ride along on your sleeve all day.'],
+      ['Why is one side always blocked?', 'Your nose takes turns! One side rests and the other works. They swap every few hours.'],
+      ['How do I use salt water?', 'A grown-up squirts it in while you hang over the basin. It feels funny, but it doesn’t hurt.']
+    ],
+    quiz: [
+      ['How do you blow your nose?', ['One side at a time, gently', 'Both sides, very hard', 'With your mouth full'], 'So nothing shoots to your ears.'],
+      ['What do you do with the tissue?', ['Put it in the bin', 'Give it to a friend', 'Keep it under your pillow'], 'It is full of germs.'],
+      ['What makes hard snot soft?', ['Salt water or a warm shower', 'Glue', 'Cold wind'], 'Then it comes out easily.']
+    ],
+    adult: { tip: 'Practise as a game: blow a feather or a cotton ball across the table with the nose. Most children can do it from 3 or 4 years. Salt-water drops or spray are safe and may be used several times a day.', help: 'See the doctor if one nostril keeps giving smelly snot (something may be stuck in it), if the nose stays blocked for weeks, or if there is fever, pain in the face or earache as well.', src: ['Etos: Rinsing the nose (in Dutch)', 'https://www.etos.nl/advies/ziek/neus-spoelen'] }
+  },
+  {
+    id: 'use-straw', group: 'habits', spot: null, short: 'Drinking with a straw',
+    q: 'How do I drink with a straw?',
+    steps: [
+      ['A tube in your cup', 'A straw is a little tube. But how does the lemonade climb up?', 'Lemonade can’t climb by itself. You have to help it!'],
+      ['Lips tight, cheeks in', 'Close your lips around the straw. Suck, and your cheeks go in.', 'Don’t bite the straw, or the road is shut. Put it on the front of your tongue, not deep in your mouth.'],
+      ['The air pushes along', 'You suck the air out of the straw. Then the air outside pushes the drink up. Clever!', 'We live at the bottom of a sea of air. That air presses on the drink in your cup. If there is less air in the straw, up it goes. If there is a hole in the straw, it doesn’t work.'],
+      ['Small sips', 'Tap the bubbles away! Suck, stop, swallow, breathe.', 'Only suck up as much as you can swallow. Sit still with a straw, because if you walk or trip it can poke in your mouth. And blowing bubbles is fun, but only if it is allowed at the table.']
+    ],
+    why: [
+      ['It doesn’t work. What now?', 'Take a short, thick straw. Is there a hole in it, or are your lips open a bit?'],
+      ['When is a straw handy?', 'If you have a sore mouth, a wobbly tooth, or a cup that spills quickly.'],
+      ['Why are straws made of paper or metal now?', 'Plastic straws end up in the sea, where animals swallow them. One you can wash is best.'],
+      ['Why do I burp from a straw?', 'You swallow some extra air with it.']
+    ],
+    quiz: [
+      ['What do you do with your lips?', ['Close them round the straw', 'Leave them open', 'Paint them'], 'Otherwise you only suck in air.'],
+      ['What pushes the drink up?', ['The air outside', 'A pump in the cup', 'The table'], 'It presses on the drink in your cup.'],
+      ['How do you drink safely with a straw?', ['Sitting still', 'Running', 'Lying down'], 'Otherwise the straw can poke you.']
+    ],
+    adult: { tip: 'Hold your finger on the top of a full straw and lift it: the drink stays in. Then let go. Practise with a short straw and a thick drink such as yoghurt. Use metal straws only sitting at the table.', help: 'Talk to the doctor, dentist or a speech therapist if sucking doesn’t work after the age of about 3 to 4, if drink comes out of the nose, or if your child often chokes. Call your emergency number if a child is choking and can’t breathe.', src: ['NHS: How to stop a child from choking', 'https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/'] }
+  },
+  {
+    id: 'eat-over-plate', group: 'habits', spot: null, short: 'Eating above my plate',
+    q: 'Why do I have to eat above my plate?',
+    steps: [
+      ['Splat!', 'You look at the cat, and splat: your spaghetti is on the floor.', 'Eating is harder than you think. Your hands, eyes and mouth have to work together.'],
+      ['The plate is a safety net', 'Bend a little over your plate. If something falls, it lands on your plate and not on your trousers.', 'Food always falls straight down. That is gravity. So the shorter the way from the plate to your mouth, the less you spill.'],
+      ['Nose forward', 'Keep your nose above your plate while you take a bite. If you turn your head, the spoon misses your mouth!', 'There are two pipes in your throat: one for food and one for air. If you look round, talk or laugh with your mouth full, food can take the wrong pipe. Then you choke on it and cough.'],
+      ['You can do it!', 'Tap the crumbs away! Chair close to the table, feet flat, small bites.', 'First chew and swallow, then look or tell your story. With your other hand you hold the plate. Then nothing can slide away.']
+    ],
+    why: [
+      ['Why must my chair be close to the table?', 'Then your mouth is above the plate and the trip is short.'],
+      ['What if I want to tell something?', 'Swallow your bite first. Then you turn your head and everyone understands you.'],
+      ['Do grown-ups spill too?', 'Yes! Then they get a cloth, just like you.'],
+      ['May I eat with my hands?', 'Some things, like bread or a chip. In many countries people eat with their hands very neatly.']
+    ],
+    quiz: [
+      ['Why is your plate under your mouth?', ['It catches what falls', 'It is pretty', 'It keeps you warm'], 'It is a safety net.'],
+      ['When do you turn your head?', ['When your mouth is empty', 'In the middle of a bite', 'All the time'], 'Then nothing takes the wrong pipe.'],
+      ['How do you sit best?', ['Close by, feet flat', 'On one leg', 'Under the table'], 'Then your body is steady.']
+    ],
+    adult: { tip: 'Name what you want to see: “nose above your plate”, not “don’t spill”. A footrest and a table at elbow height make a big difference. Switch the TV off, and let your child wipe up as a normal part of eating.', help: 'Learn what to do when a child chokes. If they can’t cough or breathe: back blows, tummy thrusts from 1 year and your emergency number. See the doctor if your child often chokes on food or drink.', src: ['NHS: How to stop a child from choking', 'https://www.nhs.uk/baby/first-aid-and-safety/first-aid/how-to-stop-a-child-from-choking/'] }
+  },
+  {
+    id: 'shower', group: 'clean', spot: null, short: 'Taking a shower',
+    q: 'Why do I have to shower?',
+    steps: [
+      ['Do I have to?', 'You were playing so nicely. And now you have to take a shower!', 'After a day of playing there is sand, sweat, sunscreen and perhaps some jam on your skin.'],
+      ['Your skin collects things', 'Every day your skin loses tiny bits of old skin. They mix with sweat and dirt.', 'You don’t notice, but thousands of bits come off every minute. Germs feed on them, and then you begin to smell.'],
+      ['Water and a bit of soap', 'Water rinses off the sand. Soap takes the grease away. Rub it in and rinse it off.', 'You mostly need soap for your armpits, bottom and feet. Not all over every day, because your skin needs some of its own grease to stay soft.'],
+      ['From top to toe', 'Tap the dirt away! Start with your face and finish with your feet.', 'Five to ten minutes is long enough, nice and lukewarm. Dry well between your toes, in your armpits and behind your ears. Then clean clothes on!']
+    ],
+    why: [
+      ['Do I have to shower every day?', 'Not always. A few times a week is often enough for children. Do shower if you are dirty or sweaty, or after swimming.'],
+      ['Why after swimming?', 'There is chlorine in the pool. It dries out your skin and makes it itch.'],
+      ['Bath or shower?', 'Both are fine. A short shower uses less water.'],
+      ['Why is hot water not good?', 'It takes the grease from your skin and it can burn you. Always feel with your hand first.']
+    ],
+    quiz: [
+      ['What does soap take away?', ['Grease and dirt', 'Your freckles', 'Your colour'], 'Then the water rinses it all off.'],
+      ['Where do you need soap most?', ['Armpits, bottom and feet', 'Your eyes', 'Your ears inside'], 'That is where you sweat most.'],
+      ['What do you do first?', ['Feel if the water is warm enough', 'Jump under it', 'Eat something'], 'Water that is too hot burns.']
+    ],
+    adult: { tip: 'Make a fixed order on a picture card: face, neck, armpits, tummy, bottom, feet. Set the tap yourself for young children and stay near. Let them choose the song that decides how long it takes.', help: 'Hot water burned the skin? Cool at once with lukewarm running water for 10 to 20 minutes and call the doctor for blisters. See the doctor if the skin stays dry, red or itchy even with short showers.', src: ['American Academy of Dermatology: How often do children need a bath?', 'https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing'] }
   }
   ]
 };
@@ -736,7 +2411,11 @@ window.LANGS.en.labels = {
   tinymuscle: 'tiny muscle', hair: 'hair', fibre: 'fibre', cream: 'sunscreen', practice: 'practice germ', pore: 'pore', gut: 'small intestine',
   day1: 'today', day3: 'day 2', day7: 'a week', day12: '2 weeks', eyes: 'eyes', skinl: 'guards', bloodl: 'blood',
   pollen: 'pollen', tube: 'tiny tube', room: 'little room', straw: 'straw', blister: 'blister', bone: 'bone', newbone: 'new bone', tear: 'tear-maker', drain: 'drain',
-  heart: 'heart', valve: 'little door', full: 'full', empty: 'empty', big: 'big tooth', baby: 'baby tooth', bladder: 'bladder', kidney: 'kidney', lens: 'lens', picture: 'picture', back: 'back', grr: 'Grrr!'
+  heart: 'heart', valve: 'little door', full: 'full', empty: 'empty', big: 'big tooth', baby: 'baby tooth', bladder: 'bladder', kidney: 'kidney', lens: 'lens', picture: 'picture', back: 'back', grr: 'Grrr!',
+  acid: 'acid', adrenaline: 'adrenaline', air: 'air', alarm: 'alarm', balance: 'balance meter', band: 'band', brake: 'brake', cord: 'cord', deadskin: 'old skin',
+  deep: 'deep!', feelers: 'feelers', freckle: 'freckle', gas: 'gas', gland: 'the boss', growzone: 'growing zone', hairpipe: 'little pipe', lips: 'lips', muscles: 'muscle',
+  nerve: 'nerve', paint: 'paint pot', paintmakers: 'paint makers', poison: 'poison', sheet: 'thin sheet', skull: 'skull', tears: 'tear', tearwater: 'tear', thinker: 'thinker',
+  trapdoor: 'little door', voicebox: 'voice box', wind: 'wind', bowel: 'bowels', bricks: 'skin wall', skin: 'skin'
 };
 window.LANGS.en.labels.hic = 'Hic!';
 
@@ -746,6 +2425,6 @@ window.LANGS.en.ui = {
   name: 'But why?', lead: 'Tap a spot on the body and find out how it works.', me: 'Who are you?', boy: 'Boy', girl: 'Girl', skin: 'Skin', hair: 'Hair', shirt: 'Shirt',
   level: 'How much explaining?', young: 'Ages 4 to 6', old: 'Ages 7 to 10', search: 'What do you want to know?', hint: 'For example: snot, scab, farts', none: 'I don’t know that one yet. Ask a grown-up or the doctor together.', all: 'All the questions',
   back: 'All questions', next: 'Next', prev: 'Back', read: 'Read aloud', stop: 'Stop', step: 'Picture', of: 'of', whys: 'Yes, but why?', quiz: 'Do you remember?', good: 'Well done!', almost: 'Almost! Try again.', done: 'Clever! You earned a star.', doneAll: 'You earned every star!',
-  adult: 'For grown-ups', tip: 'How to explain it', help: 'When to get help', src: 'Source', tapleft: 'Tap them away! Left:', tapdone: 'All gone. Great work!', tapname: 'Tap away', again: 'Again', more: 'Next question', stars: 'stars',
+  adult: 'For grown-ups', tip: 'How to explain it', help: 'When to get help', src: 'Source', tapleft: 'Tap them all! Left:', tapdone: 'That’s all of them. Great work!', tapname: 'Tap here', jump: 'Jump to a subject', again: 'Again', more: 'Next question', stars: 'stars',
   note: 'This app explains things, but it is not a doctor. Worried? Call your doctor, or your emergency number if it is life-threatening.', lang: 'Language', move: 'Movement', pause: 'Hold still', play: 'Let it move', q: 'Question', colour: 'colour', remember: 'Your stars and your character are kept on this device only.'
 };
