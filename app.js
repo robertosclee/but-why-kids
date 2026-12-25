@@ -92,7 +92,7 @@
       <section class="list"><h2>${C.groups.find(g => g.id === t.group).name}</h2><div class="cards">${others(t).map(card).join('')}</div></section>`;
     show(); ask(); pictures();
   }
-  function show() {
+  function show(quiet) {
     const [title, s, m] = topic.steps[step], n = topic.steps.length;
     hush();
     $('#stage').innerHTML = SCENES.draw(topic.id, step, title);
@@ -103,6 +103,7 @@
     const taps = $$('#stage .tap');
     taps.forEach(g => g.setAttribute('aria-label', U.tapname));
     if (taps.length) $('#stage').insertAdjacentHTML('beforeend', `<p class="count" role="status">${U.tapleft} ${taps.length}</p>`);
+    if (aloud && !quiet) read();
   }
   function tapped(g) {
     if (g.classList.contains('gone')) return;
@@ -127,15 +128,22 @@
   }
 
   /* ---------- reading aloud ---------- */
-  function hush() { if ('speechSynthesis' in window) speechSynthesis.cancel(); const b = $('#read'); if (b) b.innerHTML = `${icon('sound')}<span>${U.read}</span>`; }
+  // "aloud" stays on from "read aloud" until "stop", so every next picture is read too
+  let aloud = false, now = null, wait = 0;
+  const readButton = on => { const b = $('#read'); if (b) b.innerHTML = `${icon(on ? 'stop' : 'sound')}<span>${on ? U.stop : U.read}</span>`; };
+  function hush() {
+    clearTimeout(wait); now = null; readButton(false);
+    if ('speechSynthesis' in window) speechSynthesis.cancel();
+  }
   function read() {
-    if (speechSynthesis.speaking) { hush(); return; }
-    const [a, b, m] = topic.steps[step], u = new SpeechSynthesisUtterance([a, b, S.old ? m : ''].join('. '));
+    hush();
+    const [a, b, m] = topic.steps[step], u = now = new SpeechSynthesisUtterance([a, b, S.old ? m : ''].join('. '));
     u.lang = S.lang === 'nl' ? 'nl-NL' : 'en-GB'; u.rate = .9;
     const v = speechSynthesis.getVoices().find(v => v.lang.replace('_', '-').startsWith(S.lang)); if (v) u.voice = v;
-    u.onend = u.onerror = () => { const r = $('#read span'); if (r && !speechSynthesis.speaking) hush(); };
-    speechSynthesis.speak(u);
-    $('#read').innerHTML = `${icon('stop')}<span>${U.stop}</span>`;
+    u.onend = u.onerror = () => { if (now === u) { now = null; readButton(false); } };
+    readButton(true);
+    // Android can lose speech that starts in the same moment as cancel()
+    wait = setTimeout(() => speechSynthesis.speak(u), 80);
   }
 
   /* ---------- wiring ---------- */
@@ -171,8 +179,8 @@
     else if (d.step) go(+d.step);
     else if (b.id === 'prev') go(step - 1);
     else if (b.id === 'next') { if (step < topic.steps.length - 1) go(step + 1); else $('#quizbox').scrollIntoView({ behavior: S.calm ? 'auto' : 'smooth' }); }
-    else if (b.id === 'again') show();
-    else if (b.id === 'read') read();
+    else if (b.id === 'again') show(true);
+    else if (b.id === 'read') { aloud = !now; if (aloud) read(); else hush(); }
     else if (d.a) { if (d.a === '0') quiz.right = true; else quiz.wrong.push(+d.a); ask(quiz.right ? '#more' : '.ans button:not(:disabled)'); }
     else if (b.id === 'more') {
       quiz = { i: quiz.i + 1, wrong: [], right: false };
