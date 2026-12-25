@@ -2,7 +2,7 @@
 
 An animated picture-book app that answers children's questions about their body and health: dirty nails, having a cold, chickenpox, scabs, crying, poo, sleep and more. For ages 4 to 10, in Dutch and English.
 
-- 109 topics in eight groups (keeping clean, feeling ill, ouch, funny body things, growing strong, smart habits, feelings, everybody is different), each with four moving pictures, 4 or 5 extra "but why?" questions, a three-question quiz and advice for grown-ups with a source
+- 114 topics in eight groups (keeping clean, feeling ill, ouch, funny body things, growing strong, smart habits, feelings, everybody is different), each with four moving pictures, 4 or 5 extra "but why?" questions, a three-question quiz and advice for grown-ups with a source
 - A boy or girl as the main character, with a choice of skin, hair and shirt colour
 - Two levels of explanation: ages 4 to 6 and ages 7 to 10
 - Reading aloud, search, pictures to tap, stars, and a button to stop the movement

@@ -2421,6 +2421,116 @@ window.LANGS.en = {
       ['What do you do first?', ['Feel if the water is warm enough', 'Jump under it', 'Eat something'], 'Water that is too hot burns.']
     ],
     adult: { tip: 'Make a fixed order on a picture card: face, neck, armpits, tummy, bottom, feet. Set the tap yourself for young children and stay near. Let them choose the song that decides how long it takes.', help: 'Hot water burned the skin? Cool at once with lukewarm running water for 10 to 20 minutes and call the doctor for blisters. See the doctor if the skin stays dry, red or itchy even with short showers.', src: ['American Academy of Dermatology: How often do children need a bath?', 'https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing'] }
+  },
+  {
+    id: 'go-outside', group: 'strong', spot: null, short: 'Going outside',
+    q: 'Why do I have to go outside?',
+    steps: [
+      ['But I’m cosy here!', 'You are nice and warm on the sofa. And then: “Go and play outside!” Why?', 'Your body was made for moving about in fresh air. Inside, the walls stop you. Outside you can run, climb, shout and get dirty.'],
+      ['Your eyes love daylight', 'Outside is much more light than inside, and you can look far away. Your eyes need that.', 'Daylight makes your eye produce a stuff called dopamine. It helps your eye to keep its round shape. If you often look close by and hardly go out, your eye can grow too long. Then things far away get blurry.'],
+      ['The sun makes a vitamin', 'Your skin uses sunlight to make vitamin D. That makes your bones strong.', 'In winter the sun is too low for that, so then you use up what you saved and what you eat. In summer a bit of sun is enough. Put on sunscreen when it is strong.'],
+      ['What can you find outside?', 'Tap everything you find outside! Wind, birds, leaves and friends: there is always something new.', 'Playing outside makes you tired in a nice way, so you sleep better. And looking at green things and running about can make a grumpy head quiet.']
+    ],
+    why: [
+      ['Do I have to go out when it rains?', 'You can! With boots and a coat you stay dry, and puddles are great for jumping. In a thunderstorm you do stay inside.'],
+      ['Do I get a cold from being outside?', 'No. You get a cold from a virus. You catch it more easily inside, where people sit close together.'],
+      ['How long should I be outside?', 'About two hours a day is good for your eyes. Walking to school and break time count too.'],
+      ['Can I look at the sun?', 'No, never. The sun is so bright that it can damage your eyes, even with sunglasses on.']
+    ],
+    quiz: [
+      ['What does your skin make from sunlight?', ['Vitamin D', 'Chocolate', 'Rain'], 'Vitamin D helps your bones to get strong.'],
+      ['Why is outside good for your eyes?', ['There is lots of light and you look far away', 'There is no wind', 'Your eyes get a new colour'], 'Daylight and looking far away help your eyes to grow well.'],
+      ['How do you get a cold?', ['From a virus', 'From playing outside', 'From jumping in puddles'], 'A virus jumps from one person to another.']
+    ],
+    adult: { tip: 'Make going out a fixed part of the day, such as straight after school. Aim for two hours in total: walking, break time and playing add up. Give a small mission: “find three yellow things”.', help: 'Talk to the doctor if your child gets out of breath much faster than other children, never wants to move or is always tired. Have the eyes tested if your child squints or can’t read the board. Protect the skin when the sun is strong, and ask at the child health clinic about vitamin D: children up to 4 need a daily supplement.', src: ['NOS: shortsightedness and playing outside (Dutch)', 'https://nos.nl/l/2540269'] }
+  },
+  {
+    id: 'carrots', group: 'strong', spot: null, short: 'Eating carrots',
+    q: 'Why do I have to eat carrots?',
+    steps: [
+      ['Crunch!', 'A carrot is orange, sweet and very crunchy. It sounds as if a rabbit lives in your mouth.', 'A carrot is a root. It grows under the ground and saves food for the plant. That is why it tastes a little sweet.'],
+      ['The orange stuff', 'The orange in a carrot is called carotene. Your body turns it into vitamin A.', 'Your body makes only as much vitamin A as it needs from it. You keep the rest for later. Sweet potato, pumpkin, spinach and red pepper have this helper too.'],
+      ['Helper for eyes, skin and guards', 'With vitamin A you can see when it gets dark. It also helps your skin and your guards.', 'At the back of your eye are tiny light catchers. They need vitamin A to work when there is little light. But you don’t get super eyes from eating extra carrots.'],
+      ['Dig them up!', 'Tap the carrots to pull them out of the ground! Raw, cooked, grated or in soup: you choose.', 'Cooked carrot is softer and your body gets the orange stuff out more easily. Raw is nice and crunchy. A bit of oil or butter helps too. So switch around, and eat other vegetables as well.']
+    ],
+    why: [
+      ['Will I turn orange from carrots?', 'If you eat a huge pile every day, your skin can get a bit yellow-orange. It isn’t dangerous and it goes away by itself.'],
+      ['Do carrots give me eyes like a cat?', 'No. That is an old fairy tale. In the Second World War the English said their pilots saw so well because of carrots. Really they had radar!'],
+      ['Do I have to peel a carrot?', 'No, washing it well is enough. The peel is fine to eat.'],
+      ['Why don’t I like cooked carrot?', 'It is soft and tastes different from raw. Try both. Often you need to taste something ten times before you like it.']
+    ],
+    quiz: [
+      ['What does your body make from the orange in carrots?', ['Vitamin A', 'Orange juice', 'Blood'], 'You need vitamin A for your eyes, skin and guards.'],
+      ['Where does a carrot grow?', ['Under the ground', 'In a tree', 'In the sea'], 'A carrot is the root of a plant.'],
+      ['Do you see like a cat if you eat lots of carrots?', ['No', 'Yes, straight away', 'Only on Mondays'], 'You need enough vitamin A, but extra doesn’t give you super eyes.']
+    ],
+    adult: { tip: 'Put raw carrot sticks on the table while you cook: hungry children taste more easily. Let your child wash, grate or stir. For children under 5, grate raw carrot or cut it into thin strips, because hard round pieces can cause choking.', help: 'Talk to the doctor if your child eats hardly any vegetables for a long time, is losing weight, or can suddenly see badly in the dark. If a child is choking and can’t breathe or cough, call the emergency number at once. Don’t give extra vitamin A pills without advice: too much of those is harmful.', src: ['NHS: Vitamin A', 'https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/'] }
+  },
+  {
+    id: 'no-touch-poo', group: 'habits', spot: null, short: 'Don’t touch pee and poo',
+    q: 'Why can’t I touch pee and poo?',
+    steps: [
+      ['Hey, what is that?', 'There is something brown in the grass. You want to look at it, or poke it with your finger. Stop!', 'It is fine to be curious. Looking is allowed, touching isn’t. That goes for poo of dogs, cats, birds and people, and for poo in a nappy.'],
+      ['Full of germs', 'Poo is what your body doesn’t need any more. There are lots and lots of germs in it.', 'Some of those germs help inside your bowels, but make you ill if they get into your mouth. Dog and cat poo can also have tiny worm eggs in it. They stay in the ground for a long time, even when you can’t see the poo any more.'],
+      ['And pee?', 'Pee is water with waste in it. It has fewer germs than poo, but it isn’t clean.', 'Pee on the floor or the seat dries up, starts to smell and gets onto hands and clothes. And you can’t see whose it is, or whether that person is ill.'],
+      ['What may you touch?', 'Tap everything that you may touch! Leave the poo and call a grown-up.', 'A grown-up picks it up with a bag or paper and cleans the spot. Did you touch it by accident? That can happen. Don’t put your hands in your mouth, and wash them with soap straight away.']
+    ],
+    why: [
+      ['I touched it by accident. Is that bad?', 'No. Keep your hands away from your mouth and eyes, and wash them with soap for 20 seconds. Then it is all right.'],
+      ['Why is a dog allowed to sniff at poo?', 'A dog’s nose reads poo and pee like a newspaper: who was here? But dogs can get worms from it too.'],
+      ['What if I have an accident?', 'That happens to everybody. Tell a grown-up. They will help you to clean up and get changed. You don’t have to be ashamed.'],
+      ['Why do farmers put poo on the field?', 'Plants grow well on manure. That is why you always wash vegetables before you eat them.']
+    ],
+    quiz: [
+      ['You see dog poo. What do you do?', ['Walk around it and tell a grown-up', 'Poke it with your finger', 'Jump in it'], 'Looking is fine, touching isn’t.'],
+      ['You touched poo by accident. What now?', ['Wash your hands with soap', 'Wipe them on your coat', 'Suck your thumb'], 'Soap makes the germs let go.'],
+      ['What can be in cat poo?', ['Worm eggs', 'Sweets', 'Marbles'], 'That is why you wash your hands after playing in the sandpit.']
+    ],
+    adult: { tip: 'Stay calm and matter-of-fact: “You may look, but not touch. Come, we’ll wash your hands.” Shouting makes it more exciting. Cover the sandpit, scoop up dog poo right away and have pets wormed regularly.', help: 'Smearing poo sometimes happens with toddlers. Talk to the doctor or child health clinic if an older child does it, or keeps having accidents. Call the doctor if your child has diarrhoea with blood, a high temperature or hardly drinks.', src: ['NHS: Toxocariasis', 'https://www.nhs.uk/conditions/toxocariasis/'] }
+  },
+  {
+    id: 'scratches', group: 'ouch', spot: null, short: 'Careful with scratches',
+    q: 'Why do I have to be careful with scratches?',
+    steps: [
+      ['Scratch!', 'You crawl through the bushes and… scratch! A red stripe on your arm.', 'You can get scratches from twigs, thorns, a cat’s claw, a sharp edge or a long nail. Often you only notice it later, because you were playing so nicely.'],
+      ['A little door in your skin', 'Your skin is a wall. A scratch is a small door in it, and germs like to go in.', 'Most scratches only go through the top layer. Your guards and your blood close the door quickly. But dirt can slip in before that, so cleaning is important.'],
+      ['Hands off!', 'A scratch itches while it heals. If you pick at it, the door opens again.', 'There are germs under your nails. If you pick or scratch, they get in and the spot can get red, warm and thick. Then it takes longer and you may keep a mark.'],
+      ['Rinse and cover', 'Tap the scratches to put a plaster on! First rinse them with water from the tap.', 'Rinse for one or two minutes, only with water. Pat it dry and put on a plaster if it still bleeds or rubs. And next time: long trousers in the bushes, and stroke the cat gently.']
+    ],
+    why: [
+      ['How do I avoid scratches?', 'Wear long trousers and closed shoes in the woods. Look where you put your hands. Keep your nails short, for yourself and for others.'],
+      ['Why did the cat scratch me?', 'A cat says “stop” with its claws. Is its tail swishing or are its ears flat? Then leave it alone.'],
+      ['Do I have to stop playing wild?', 'No! A scratch now and then is part of playing. You learn from it what your body can do.'],
+      ['Will the mark stay?', 'Mostly not. Small scratches are often gone after a week or so, if you leave them alone.']
+    ],
+    quiz: [
+      ['What do you do first with a scratch?', ['Rinse it with water', 'Put sand on it', 'Pick at it'], 'Water washes the dirt and germs away.'],
+      ['Why shouldn’t you pick at it?', ['The door opens again', 'It makes a noise', 'It changes colour'], 'Germs can get in and it takes longer.'],
+      ['What helps against scratches in the woods?', ['Long trousers', 'Bare feet', 'A swimsuit'], 'Clothes are an extra layer over your skin.']
+    ],
+    adult: { tip: 'Rinse with lukewarm tap water for 1 to 2 minutes; soap or disinfectant in the wound isn’t needed. Praise your child for telling you. Practise together how you stroke a cat and when you leave it alone.', help: 'Call the doctor the same day for a bite by a person or an animal. Call as well if there is soil, street dirt or manure in the wound, if a scratch gets redder, thicker, warmer or has pus, or with a fever after a cat scratch. Call at once if the bleeding doesn’t stop or the edges of the wound gape.', src: ['NHS: Cuts and grazes', 'https://www.nhs.uk/conditions/cuts-and-grazes/'] }
+  },
+  {
+    id: 'respect-old', group: 'me', spot: null, short: 'Respect for older people',
+    q: 'Why should I be kind to older people?',
+    steps: [
+      ['Grandpa takes his time', 'You want to walk on quickly. But grandpa walks slowly and tells the same story again.', 'When you get older, your muscles are less strong and your joints are stiffer. Your ears and eyes work less well too. So everything takes a bit more time. That isn’t on purpose.'],
+      ['A head full of stories', 'Older people were children too! They have seen, learned and made very many things.', 'They know what it was like without a phone or tablet. They can teach you a game, a song or a recipe. And they once looked after your mum or dad, and maybe after you.'],
+      ['Respect goes both ways', 'Respect means: you matter to me. You listen, you wait your turn and you talk in a friendly way.', 'Older people should be kind to you too. You always decide about your own body: you don’t have to give a kiss or sit on a lap if you don’t want to. Waving or a high five is friendly too.'],
+      ['What can you do?', 'Tap the hearts! Hold the door, give up your seat, ask a question or make a drawing.', 'Many older people live alone and sometimes miss company. If you visit or call, you make their day nicer. And yours too, because helping someone feels good.']
+    ],
+    why: [
+      ['Why do I have to talk louder to granny?', 'Her ears catch less sound. Look at her and speak calmly and clearly. Shouting doesn’t help.'],
+      ['Why does grandpa forget things?', 'Everybody forgets things. When you are old it happens more often. Some people get an illness of the brain. Then they need extra patience and kindness.'],
+      ['Do I have to do everything an older person says?', 'No. If something feels wrong or strange, you may say no. And tell somebody you trust.'],
+      ['When is somebody old?', 'It depends on who you ask! For a child of four, ten is old. Some people of eighty still swim and cycle.']
+    ],
+    quiz: [
+      ['Grandma walks slowly. What do you do?', ['Walk along at her speed', 'Run away', 'Push her'], 'Then you are together, and that is the nicest.'],
+      ['What is respect?', ['Showing that someone matters', 'Always being quiet', 'Giving presents'], 'You show it by listening, waiting and being friendly.'],
+      ['Do you have to give a kiss if you don’t want to?', ['No, a wave is fine too', 'Yes, always', 'Only on birthdays'], 'You decide about your own body.']
+    ],
+    adult: { tip: 'Children copy what you do: let them hear how you talk to and about older people. Think up a list of questions for grandma or grandpa together, such as “What did you play when you were six?”. Respect a “no” to kissing and offer something else.', help: 'Is your child afraid of an older person, or do they suddenly not want to visit someone? Ask about it calmly and take the answer seriously. If a grandparent’s memory or behaviour changes suddenly, have that person’s doctor look at it, and explain it to your child honestly.', src: ['WHO: Ageism', 'https://www.who.int/news-room/q-a-detail/ageing-ageism'] }
   }
   ]
 };
@@ -2437,7 +2547,7 @@ window.LANGS.en.labels = {
   acid: 'acid', adrenaline: 'adrenaline', air: 'air', alarm: 'alarm', balance: 'balance meter', band: 'band', brake: 'brake', cord: 'cord', deadskin: 'old skin',
   deep: 'deep!', feelers: 'feelers', freckle: 'freckle', gas: 'gas', gland: 'the boss', growzone: 'growing zone', hairpipe: 'little pipe', lips: 'lips', muscles: 'muscle',
   nerve: 'nerve', paint: 'paint pot', paintmakers: 'paint makers', poison: 'poison', sheet: 'thin sheet', skull: 'skull', tears: 'tear', tearwater: 'tear', thinker: 'thinker',
-  trapdoor: 'little door', voicebox: 'voice box', wind: 'wind', bowel: 'bowels', bricks: 'skin wall', skin: 'skin'
+  trapdoor: 'little door', voicebox: 'voice box', wind: 'wind', bowel: 'bowels', carotene: 'carotene', bricks: 'skin wall', skin: 'skin'
 };
 window.LANGS.en.labels.hic = 'Hic!';
 

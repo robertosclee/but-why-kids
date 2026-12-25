@@ -2414,6 +2414,116 @@ window.LANGS.nl = {
       ['Wat doe je eerst?', ['Voelen of het water goed is', 'Eronder springen', 'Iets eten'], 'Aan te heet water kun je je branden.']
     ],
     adult: { tip: 'Maak een vaste volgorde met plaatjes: gezicht, hals, oksels, buik, billen, voeten. Zet voor jonge kinderen zelf de kraan aan en blijf in de buurt. Laat hen het liedje kiezen dat bepaalt hoelang het duurt.', help: 'Is de huid verbrand door heet water? Koel meteen 10 tot 20 minuten met lauw stromend water en bel de huisarts bij blaren. Ga ook als de huid droog, rood of jeukend blijft, ook als je kort doucht.', src: ['American Academy of Dermatology: hoe vaak in bad (Engels)', 'https://www.aad.org/public/everyday-care/skin-care-basics/care/child-bathing'] }
+  },
+  {
+    id: 'go-outside', group: 'strong', spot: null, short: 'Naar buiten gaan',
+    q: 'Waarom moet ik naar buiten?',
+    steps: [
+      ['Maar ik zit hier zo lekker!', 'Je zit warm op de bank. En dan: “Ga eens buiten spelen!” Waarom eigenlijk?', 'Je lijf is gemaakt om te bewegen in de frisse lucht. Binnen houden de muren je tegen. Buiten kun je rennen, klimmen, roepen en vies worden.'],
+      ['Je ogen houden van daglicht', 'Buiten is veel meer licht dan binnen, en je kunt ver kijken. Dat hebben je ogen nodig.', 'Door daglicht maakt je oog een stofje dat dopamine heet. Dat helpt je oog om mooi rond te blijven. Kijk je vaak dichtbij en kom je bijna niet buiten? Dan kan je oog te lang groeien. Alles in de verte wordt dan wazig.'],
+      ['De zon maakt een vitamine', 'Je huid maakt vitamine D van zonlicht. Daar worden je botten sterk van.', 'In de winter staat de zon te laag. Dan gebruik je wat je hebt gespaard en wat je eet. In de zomer is een beetje zon genoeg. Smeer je in als de zon fel is.'],
+      ['Wat vind je buiten?', 'Tik op alles wat je buiten vindt! Wind, vogels, blaadjes en vriendjes: er is altijd iets nieuws.', 'Van buiten spelen word je lekker moe, dus je slaapt beter. En van groen om je heen en lekker rennen kan een boos hoofd weer rustig worden.']
+    ],
+    why: [
+      ['Moet ik ook naar buiten als het regent?', 'Dat kan prima! Met laarzen en een jas blijf je droog, en in plassen kun je heerlijk springen. Bij onweer blijf je wel binnen.'],
+      ['Word ik verkouden van buiten zijn?', 'Nee. Verkouden word je van een virus. Dat krijg je juist sneller binnen, waar mensen dicht bij elkaar zitten.'],
+      ['Hoe lang moet ik buiten zijn?', 'Ongeveer twee uur per dag is goed voor je ogen. Naar school lopen en de pauze tellen ook mee.'],
+      ['Mag ik in de zon kijken?', 'Nee, nooit. De zon is zo fel dat je ogen ervan kapot kunnen gaan. Ook met een zonnebril op.']
+    ],
+    quiz: [
+      ['Wat maakt je huid van zonlicht?', ['Vitamine D', 'Chocola', 'Regen'], 'Vitamine D helpt je botten om sterk te worden.'],
+      ['Waarom is buiten goed voor je ogen?', ['Er is veel licht en je kijkt ver', 'Er is geen wind', 'Je ogen krijgen een nieuwe kleur'], 'Van daglicht en ver kijken groeien je ogen goed.'],
+      ['Waar word je verkouden van?', ['Van een virus', 'Van buiten spelen', 'Van in plassen springen'], 'Een virus springt van de ene mens op de andere.']
+    ],
+    adult: { tip: 'Maak van naar buiten gaan een vast moment, bijvoorbeeld meteen na school. Mik op twee uur in totaal: lopen, pauze en spelen tellen samen op. Geef een kleine opdracht mee: “zoek drie gele dingen”.', help: 'Overleg met de huisarts als je kind veel sneller buiten adem is dan andere kinderen, nooit wil bewegen of altijd moe is. Laat de ogen meten als je kind de ogen samenknijpt of het bord niet kan lezen. Bescherm de huid bij felle zon. Kinderen tot 4 jaar hebben elke dag extra vitamine D nodig; het consultatiebureau weet er alles van.', src: ['NOS: bijziendheid en buiten zijn', 'https://nos.nl/l/2540269'] }
+  },
+  {
+    id: 'carrots', group: 'strong', spot: null, short: 'Wortels eten',
+    q: 'Waarom moet ik wortels eten?',
+    steps: [
+      ['Krak!', 'Een wortel is oranje, zoet en lekker knapperig. Het klinkt alsof er een konijn in je mond woont.', 'Een wortel is echt de wortel van een plant. Hij groeit onder de grond en bewaart eten voor de plant. Daarom smaakt hij een beetje zoet.'],
+      ['Het oranje stofje', 'Het oranje in een wortel heet caroteen. Je lijf maakt er vitamine A van.', 'Je lijf maakt er precies zo veel vitamine A van als het nodig heeft. De rest bewaar je voor later. Ook in zoete aardappel, pompoen, spinazie en rode paprika zit deze helper.'],
+      ['Helper voor ogen, huid en bewakers', 'Met vitamine A kun je zien als het donker wordt. Het helpt ook je huid en je bewakers.', 'Achter in je oog zitten piepkleine lichtvangers. Die hebben vitamine A nodig om te werken als er weinig licht is. Maar van extra veel wortels krijg je geen superogen.'],
+      ['Trek ze eruit!', 'Tik op de wortels om ze uit de grond te trekken! Rauw, gekookt, geraspt of in de soep: jij kiest.', 'Gekookte wortel is zachter en je lijf haalt het oranje stofje er makkelijker uit. Rauw is lekker knapperig. Een beetje olie of boter helpt ook. Wissel dus af, en eet ook andere groenten.']
+    ],
+    why: [
+      ['Word ik oranje van wortels?', 'Eet je elke dag een enorme berg, dan kan je huid een beetje geel-oranje worden. Dat is niet gevaarlijk en het gaat vanzelf weer weg.'],
+      ['Krijg ik van wortels ogen als een kat?', 'Nee. Dat is een oud sprookje. In de Tweede Wereldoorlog zeiden de Engelsen dat hun piloten zo goed zagen door wortels. In het echt hadden ze radar!'],
+      ['Moet ik een wortel schillen?', 'Nee, goed wassen is genoeg. De schil kun je gewoon opeten.'],
+      ['Waarom vind ik gekookte wortel niet lekker?', 'Die is zacht en smaakt anders dan rauw. Probeer ze allebei. Vaak moet je iets wel tien keer proeven voordat je het lekker vindt.']
+    ],
+    quiz: [
+      ['Wat maakt je lijf van het oranje in wortels?', ['Vitamine A', 'Sinaasappelsap', 'Bloed'], 'Vitamine A heb je nodig voor je ogen, huid en bewakers.'],
+      ['Waar groeit een wortel?', ['Onder de grond', 'In een boom', 'In de zee'], 'Een wortel is de wortel van een plant.'],
+      ['Zie je als een kat als je veel wortels eet?', ['Nee', 'Ja, meteen', 'Alleen op maandag'], 'Je hebt genoeg vitamine A nodig, maar van extra krijg je geen superogen.']
+    ],
+    adult: { tip: 'Zet rauwe worteltjes op tafel terwijl je kookt: een kind met trek proeft makkelijker. Laat je kind wassen, raspen of roeren. Rasp rauwe wortel voor kinderen onder de 5, of snijd er dunne reepjes van. In harde ronde stukjes kan een kind stikken.', help: 'Overleg met de huisarts als je kind lange tijd bijna geen groente eet, afvalt of opeens slecht ziet in het donker. Bel meteen 112 als een kind stikt en niet meer kan ademen of hoesten. Geef geen extra pillen met vitamine A zonder advies: te veel daarvan is schadelijk.', src: ['NHS: vitamine A (Engels)', 'https://www.nhs.uk/conditions/vitamins-and-minerals/vitamin-a/'] }
+  },
+  {
+    id: 'no-touch-poo', group: 'habits', spot: null, short: 'Plas en poep niet aanraken',
+    q: 'Waarom mag ik plas en poep niet aanraken?',
+    steps: [
+      ['Hé, wat is dat?', 'Er ligt iets bruins in het gras. Je wilt kijken, of er met je vinger in prikken. Stop!', 'Nieuwsgierig zijn mag. Kijken mag, aanraken niet. Dat geldt voor poep van honden, katten, vogels en mensen, en ook voor poep in een luier.'],
+      ['Vol bacteriën', 'Poep is wat je lijf niet meer nodig heeft. Er zitten heel veel bacteriën in.', 'Sommige van die bacteriën helpen je in je darmen, maar maken je ziek als ze in je mond komen. In poep van honden en katten kunnen ook piepkleine wormeitjes zitten. Die blijven lang in de grond, ook als je de poep niet meer ziet.'],
+      ['En plas dan?', 'Plas is water met afval erin. Er zitten minder bacteriën in dan in poep, maar schoon is het niet.', 'Plas op de vloer of de bril droogt op, gaat stinken en komt op handen en kleren. En je ziet niet van wie het is, en of die persoon ziek is.'],
+      ['Wat mag je wel aanraken?', 'Tik op alles wat je wel mag aanraken! Laat de poep liggen en roep een groot mens.', 'Een groot mens pakt het op met een zakje of papier en maakt de plek schoon. Heb je er per ongeluk aan gezeten? Dat kan gebeuren. Stop je handen niet in je mond en was ze meteen met zeep.']
+    ],
+    why: [
+      ['Ik heb het per ongeluk aangeraakt. Is dat erg?', 'Nee. Hou je handen weg van je mond en je ogen, en was ze 20 seconden met zeep. Dan is het weer goed.'],
+      ['Waarom mag een hond wel aan poep ruiken?', 'Een hondenneus leest poep en plas als een krant: wie was hier? Maar honden kunnen er ook wormen van krijgen.'],
+      ['Wat als ik een ongelukje heb?', 'Dat overkomt iedereen. Zeg het tegen een groot mens. Die helpt je met schoonmaken en schone kleren. Je hoeft je niet te schamen.'],
+      ['Waarom strooien boeren mest op het land?', 'Planten groeien goed van mest. Daarom was je groente altijd voordat je die eet.']
+    ],
+    quiz: [
+      ['Je ziet hondenpoep. Wat doe je?', ['Eromheen lopen en het zeggen', 'Erin prikken met je vinger', 'Erin springen'], 'Kijken mag, aanraken niet.'],
+      ['Je hebt per ongeluk poep aangeraakt. Wat nu?', ['Handen wassen met zeep', 'Afvegen aan je jas', 'Op je duim zuigen'], 'Door zeep laten de bacteriën los.'],
+      ['Wat kan er in kattenpoep zitten?', ['Wormeitjes', 'Snoepjes', 'Knikkers'], 'Daarom was je je handen na het spelen in de zandbak.']
+    ],
+    adult: { tip: 'Blijf rustig en nuchter: “Kijken mag, aanraken niet. Kom, we wassen je handen.” Van schreeuwen wordt het juist spannend. Dek de zandbak af, ruim hondenpoep meteen op en ontworm huisdieren regelmatig.', help: 'Met poep smeren komt bij peuters soms voor. Overleg met de huisarts of het consultatiebureau als een ouder kind het doet of steeds ongelukjes heeft. Bel de huisarts bij diarree met bloed, hoge koorts of als je kind bijna niet drinkt.', src: ['NHS: wormeitjes van honden en katten (Engels)', 'https://www.nhs.uk/conditions/toxocariasis/'] }
+  },
+  {
+    id: 'scratches', group: 'ouch', spot: null, short: 'Pas op voor krassen',
+    q: 'Waarom moet ik oppassen met krassen?',
+    steps: [
+      ['Kras!', 'Je kruipt door de struiken en… kras! Een rode streep op je arm.', 'Een kras krijg je van takjes, doorns, de nagel van een kat, een scherp randje of een lange nagel. Vaak merk je het pas later, omdat je zo lekker aan het spelen was.'],
+      ['Een deurtje in je huid', 'Je huid is een muur. Een kras is een klein deurtje, en bacteriën gaan graag naar binnen.', 'De meeste krassen gaan alleen door het bovenste laagje. Je bewakers en je bloed doen het deurtje snel dicht. Maar vuil kan er eerder in glippen. Daarom is schoonmaken belangrijk.'],
+      ['Afblijven!', 'Een kras jeukt als hij geneest. Als je eraan pulkt, gaat het deurtje weer open.', 'Onder je nagels zitten bacteriën. Als je pulkt of krabt, gaan die naar binnen. Dan kan de plek rood, warm en dik worden. Het duurt langer en soms hou je een streepje.'],
+      ['Spoelen en afdekken', 'Tik op de krassen om er een pleister op te plakken! Spoel ze eerst af met water uit de kraan.', 'Spoel een of twee minuten, met alleen water. Dep het droog en plak er een pleister op als het nog bloedt of ergens langs schuurt. En de volgende keer: een lange broek in de struiken, en de kat zachtjes aaien.']
+    ],
+    why: [
+      ['Hoe voorkom ik krassen?', 'Draag een lange broek en dichte schoenen in het bos. Kijk waar je je handen neerzet. Hou je nagels kort, voor jezelf en voor een ander.'],
+      ['Waarom krabde de kat mij?', 'Een kat zegt met zijn nagels “stop”. Zwiept zijn staart of liggen zijn oren plat? Laat hem dan met rust.'],
+      ['Mag ik niet meer wild spelen?', 'Jawel! Af en toe een kras hoort bij spelen. Je leert ervan wat je lijf kan.'],
+      ['Blijft de streep zitten?', 'Meestal niet. Kleine krassen zijn vaak na ongeveer een week weg, als je ervan afblijft.']
+    ],
+    quiz: [
+      ['Wat doe je als eerste met een kras?', ['Afspoelen met water', 'Er zand op doen', 'Eraan pulken'], 'Water spoelt het vuil en de bacteriën weg.'],
+      ['Waarom moet je er niet aan pulken?', ['Het deurtje gaat weer open', 'Het maakt geluid', 'Het krijgt een andere kleur'], 'Er kunnen bacteriën in en het duurt langer.'],
+      ['Wat helpt tegen krassen in het bos?', ['Een lange broek', 'Blote voeten', 'Een zwembroek'], 'Kleren zijn een extra laagje over je huid.']
+    ],
+    adult: { tip: 'Spoel 1 tot 2 minuten met lauw kraanwater. Zeep of iets om te ontsmetten is in de wond niet nodig. Geef je kind een compliment als het de kras komt laten zien. Oefen samen hoe je een kat aait en wanneer je hem met rust laat.', help: 'Bel dezelfde dag de huisarts bij een beet van een mens of dier. Bel ook als er aarde, straatvuil of mest in de wond zit, als een kras roder, dikker of warmer wordt of er pus uit komt, of bij koorts na een kattenkrab. Bel direct als het bloeden niet stopt of de randen van de wond openstaan.', src: ['Thuisarts: ik heb een wond', 'https://www.thuisarts.nl/wonden/ik-heb-wond'] }
+  },
+  {
+    id: 'respect-old', group: 'me', spot: null, short: 'Respect voor ouderen',
+    q: 'Waarom moet ik lief zijn voor oude mensen?',
+    steps: [
+      ['Opa doet rustig aan', 'Jij wilt snel door. Maar opa loopt langzaam en vertelt hetzelfde verhaal nog een keer.', 'Als je ouder wordt, zijn je spieren minder sterk en je gewrichten stijver. Je oren en ogen werken ook minder goed. Daarom duurt alles wat langer. Dat is niet expres.'],
+      ['Een hoofd vol verhalen', 'Oude mensen waren ook ooit kind! Ze hebben heel veel gezien, geleerd en gemaakt.', 'Ze weten hoe het was zonder telefoon of tablet. Ze kunnen je een spelletje, een liedje of een recept leren. En ze hebben ooit voor je vader of moeder gezorgd, en misschien ook voor jou.'],
+      ['Respect gaat twee kanten op', 'Respect betekent: jij bent belangrijk. Je luistert, je wacht op je beurt en je praat vriendelijk.', 'Oude mensen horen ook aardig te zijn tegen jou. Jij bent altijd de baas over je eigen lijf: je hoeft geen kus te geven of op schoot te zitten als je dat niet wilt. Zwaaien of een high five is ook vriendelijk.'],
+      ['Wat kun jij doen?', 'Tik op de hartjes! Hou de deur open, sta op voor een ander, stel een vraag of maak een tekening.', 'Veel oude mensen wonen alleen en missen soms gezelschap. Als je langskomt of belt, maak je hun dag leuker. En die van jou ook, want iemand helpen voelt fijn.']
+    ],
+    why: [
+      ['Waarom moet ik harder praten tegen oma?', 'Haar oren vangen minder geluid. Kijk haar aan en praat rustig en duidelijk. Schreeuwen helpt niet.'],
+      ['Waarom vergeet opa dingen?', 'Iedereen vergeet dingen. Als je oud bent, gebeurt het vaker. Sommige mensen krijgen een ziekte in hun hersenen. Dan hebben ze extra geduld en liefde nodig.'],
+      ['Moet ik alles doen wat een oud mens zegt?', 'Nee. Als iets niet goed of raar voelt, mag je nee zeggen. En vertel het aan iemand die je vertrouwt.'],
+      ['Wanneer ben je oud?', 'Dat ligt eraan wie je het vraagt! Voor een kind van vier is tien al oud. Sommige mensen van tachtig zwemmen en fietsen nog.']
+    ],
+    quiz: [
+      ['Oma loopt langzaam. Wat doe je?', ['Met haar meelopen', 'Wegrennen', 'Haar duwen'], 'Dan zijn jullie samen, en dat is het leukst.'],
+      ['Wat is respect?', ['Laten merken dat iemand belangrijk is', 'Altijd stil zijn', 'Cadeautjes geven'], 'Dat doe je door te luisteren, te wachten en vriendelijk te zijn.'],
+      ['Moet je een kus geven als je niet wilt?', ['Nee, zwaaien mag ook', 'Ja, altijd', 'Alleen op verjaardagen'], 'Jij bent de baas over je eigen lijf.']
+    ],
+    adult: { tip: 'Kinderen doen na wat jij doet: laat horen hoe jij met en over oude mensen praat. Bedenk samen vragen voor opa of oma, zoals “Wat speelde je toen je zes was?”. Accepteer een “nee” tegen kusjes en bied iets anders aan.', help: 'Is je kind bang voor een ouder iemand, of wil het opeens niet meer op bezoek? Vraag er rustig naar en neem het antwoord serieus. Verandert het geheugen of gedrag van opa of oma plotseling? Laat hun huisarts ernaar kijken en leg het je kind eerlijk uit.', src: ['WHO: vooroordelen over ouderen (Engels)', 'https://www.who.int/news-room/q-a-detail/ageing-ageism'] }
   }
   ],
   labels: {
@@ -2426,7 +2536,7 @@ window.LANGS.nl = {
     acid: 'zuur', adrenaline: 'adrenaline', air: 'lucht', alarm: 'alarm', balance: 'evenwichtsmeter', band: 'band', brake: 'rem', cord: 'navelstreng', deadskin: 'oude huid',
     deep: 'diep!', feelers: 'voelers', freckle: 'sproet', gas: 'gas', gland: 'de baas', growzone: 'groeischijf', hairpipe: 'buisje', lips: 'lippen', muscles: 'spier',
     nerve: 'zenuw', paint: 'verfpotje', paintmakers: 'verfmakers', poison: 'gif', sheet: 'dun vlies', skull: 'schedel', tears: 'scheurtje', tearwater: 'traan', thinker: 'denker',
-    trapdoor: 'deurtje', voicebox: 'strottenhoofd', wind: 'wind', bowel: 'darmen', bricks: 'huidmuur', skin: 'huid'
+    trapdoor: 'deurtje', voicebox: 'strottenhoofd', wind: 'wind', bowel: 'darmen', carotene: 'caroteen', bricks: 'huidmuur', skin: 'huid'
   },
   ui: {
     parts: { hair: 'haar', eyes: 'ogen', ear: 'oor', mouth: 'mond', shoulder: 'schouder', upperarm: 'bovenarm', hand: 'hand', shin: 'scheen', forehead: 'hoofd', nails: 'nagels', nose: 'neus', arm: 'arm', armpit: 'oksel', heart: 'hart', tummy: 'buik', knee: 'knie' },
