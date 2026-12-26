@@ -2597,6 +2597,94 @@ window.LANGS.en = {
       ['What do you wear outside when the sun is bright?', ['A cap or sunglasses', 'A blindfold', 'A telescope'], 'And you still never look straight at the sun.']
     ],
     adult: { tip: 'Give an alternative: let your child draw the sun, look at shadows or make a pinhole picture of the sun on paper. For a solar eclipse, use only undamaged eclipse glasses meant for it and stay with your child the whole time.', help: 'Call the doctor or optician the same day if, after looking at the sun, your child sees a spot, sees blurry or wavy, or has painful eyes. Be careful with laser pointers as well: they can damage the eye within a few seconds.', src: ['Cleveland Clinic: Solar retinopathy', 'https://my.clevelandclinic.org/health/diseases/solar-retinopathy'] }
+  },
+  {
+    id: 'mold', group: 'clean', spot: null, short: 'Why mold is bad',
+    q: 'Why is mold bad?',
+    steps: [
+      ['What are those black spots?', 'There are black or green spots on the wall in the bathroom. That is mold.', 'Mold is a living thing, just like a mushroom, only much smaller. It isn’t a plant and it isn’t an animal. It loves wet places, such as a bathroom, a cold wall or a damp corner behind a cupboard.'],
+      ['Mold sends out tiny specks', 'The spots let go of tiny specks. They float through the air and you can’t see them.', 'We call those specks spores. When a spore lands in a wet spot, new mold grows there. That is how one small spot becomes a big one.'],
+      ['Your nose and lungs don’t like it', 'If you breathe in a lot of it, you may sneeze and cough. Your eyes can get red and itchy.', 'Children who have asthma, eczema or an allergy often notice it most. They can get short of breath from it. Not everyone gets ill from mold, but nobody needs it in their bedroom.'],
+      ['No water, no mold', 'Tap the drops to dry them! Mold can’t grow where it is dry.', 'After a shower you wipe the wall dry and let the damp air out. Do you see a spot? Don’t touch it, but show it to a grown-up. They can clean it away.']
+    ],
+    why: [
+      ['Is all mold bad?', 'No! Some cheeses are made with a special mold, and a well-known medicine was first found in mold. The mold on your wall is no use to you.'],
+      ['Can I eat bread with a mold spot on it?', 'No. Throw the bread away. You see the spot, but thin threads of mold can run through the rest.'],
+      ['Why does mold come in the bathroom?', 'Because it is warm and wet there. After a shower there is water on the walls and in the air.'],
+      ['Can I scrub the mold away myself?', 'No, that is a job for a grown-up. You breathe in the specks when you scrub, and the cleaning stuff isn’t for children.']
+    ],
+    quiz: [
+      ['What does mold need to grow?', ['Water', 'Toys', 'Music'], 'That is why it grows in wet places.'],
+      ['What do you do if you see mold?', ['Tell a grown-up', 'Stroke it', 'Draw on it'], 'They can clean it away and find out where the water comes from.'],
+      ['What can you get from a lot of mold in your room?', ['A cough and a runny nose', 'Longer hair', 'Blue feet'], 'The specks irritate your nose and your lungs.']
+    ],
+    adult: { tip: 'Remove small spots straight away, even a few specks: on hard surfaces use washing soda in warm water or an approved mold remover, with the window open. Someone with weak lungs should not do it. Then find the cause: shower for 5 minutes at most, wipe the wall dry, air the room and keep it heated a little. Never mix cleaning products.', help: 'See the doctor if your child keeps coughing, wheezes or gets short of breath, or if it gets better as soon as you are away from home. Does the mold keep coming back? Tell the landlord or have a leak looked for. In the Netherlands you can ask the GGD for advice.', src: ['NHS: Can damp and mould affect my health?', 'https://www.nhs.uk/CHQ/Pages/Can-damp-and-mould-affect-my-health.aspx'] }
+  },
+  {
+    id: 'ventilation', group: 'habits', spot: null, short: 'Why fresh air inside is needed',
+    q: 'Why does the window have to be open?',
+    steps: [
+      ['Brr, why is the window open?', 'It’s cold outside, and still the window is open a little. Why?', 'Air in a house gets used up a bit, just like bath water. You can’t see it, but the air in a closed room gets staler and staler. Letting in fresh air is called ventilating.'],
+      ['Everything goes into the air', 'Breathing, showering, cooking and playing: it all makes the air damp and dirty.', 'From cooking come steam and tiny bits of smoke. From a shower comes damp. And when someone coughs, germs float through the room. If everything stays shut, it all piles up.'],
+      ['Old air out, fresh air in', 'Through the gap the old air goes out and the fresh air comes in. The house breathes!', 'Just like you: breathe in, breathe out. With fresh air there is less damp, so less mold. The smells go away, and there are fewer germs in the air.'],
+      ['Let the house breathe', 'Tap the windows to open them! A little gap is already enough.', 'A small gap or a vent can stay open all day and all night. After a shower, after cooking or after a party you open the windows wide for 10 to 15 minutes.']
+    ],
+    why: [
+      ['Won’t it get cold then?', 'A small gap only makes it a little cooler. If you open it wide, do it for a short time. The walls and the furniture stay warm, so the room soon warms up again.'],
+      ['Does a fan do the same?', 'No. A fan only stirs the same air round and round. You need air from outside.'],
+      ['Do we have to do it in winter too?', 'Yes, especially then! In winter we are inside a lot, with everything shut.'],
+      ['Can I open the window myself?', 'Ask a grown-up. Never climb on a window sill or a chair by the window, because you could fall out.']
+    ],
+    quiz: [
+      ['What does ventilating mean?', ['Letting in fresh air', 'Turning on the light', 'Closing the curtains'], 'Old air goes out, fresh air comes in.'],
+      ['When do you open the windows wide?', ['After a shower or cooking', 'Never', 'Only on your birthday'], 'Then there is a lot of damp in the air.'],
+      ['What do you get if everything always stays shut?', ['Damp, stale air', 'Snow in the room', 'More toys'], 'And mold loves damp.']
+    ],
+    adult: { tip: 'Keep vents or a small window open day and night, and leave a mechanical system switched on. Air rooms for 10 to 15 minutes after showering, cooking or a visit. Clean the vents now and then. Put a lock or limiter on windows that a child can reach, and keep chairs and beds away from them.', help: 'See the doctor if your child often has a tight chest or a cough at home. Is the house always damp, even though you ventilate? Then there may be a leak or a broken fan: have it checked or tell the landlord.', src: ['RIVM: Ventilation (in Dutch)', 'https://www.rivm.nl/hygiene/ventilatie'] }
+  },
+  {
+    id: 'co2', group: 'body', spot: null, short: 'Too much CO2 inside',
+    q: 'Why is too much CO2 inside not good?',
+    steps: [
+      ['You breathe out CO2', 'In goes fresh air. Out comes air with CO2 in it. You do that all day long!', 'CO2 is a gas. You can’t see it and you can’t smell it. Your body makes it when it uses food to move, grow and think. Breathing it out is quite normal. The bubbles in fizzy drinks are CO2 too!'],
+      ['A full room fills up', 'Lots of children in a closed classroom? Then there is more and more CO2 in the air.', 'Outside there is only a tiny bit of CO2. In a closed room it can become several times as much. It also means that you are breathing air that others have just breathed out.'],
+      ['Yawn… stale air', 'In a stuffy room you may get sleepy or get a headache. Thinking gets harder too.', 'That isn’t only because of the CO2. Along with it come damp, smells and germs. CO2 is like a messenger: lots of CO2 means that it is time for fresh air.'],
+      ['Let it out!', 'Tap the CO2 bubbles to send them out of the window! Then there is room for fresh air.', 'Some classrooms have a CO2 meter with a light. Green is good. Orange means: open the window a bit more. Red means: fresh air, now! A plant is lovely, but it can’t do this job.']
+    ],
+    why: [
+      ['Is CO2 poisonous?', 'Not in the amounts you normally have at home or at school. Only a very, very large amount is dangerous. The air is mostly just stale.'],
+      ['Why do plants like CO2?', 'Plants use CO2, water and sunlight to make their own food. They give back oxygen. But a few plants are far too small to refresh a whole room.'],
+      ['Do I have to hold my breath then?', 'No, never! Breathing out is healthy. We just open a window.'],
+      ['What does CO2 have to do with the weather?', 'There is CO2 from cars and factories outside too. It is like a blanket around the earth and makes it warmer. That is a different story from the air in your room.']
+    ],
+    quiz: [
+      ['Where does the CO2 in a classroom come from?', ['From children breathing out', 'From the pencils', 'From the board'], 'Everyone breathes out CO2, all day long.'],
+      ['What do you do if the CO2 meter is red?', ['Get fresh air in', 'Turn on the TV', 'Close the door'], 'Then the used air can go out.'],
+      ['How can you feel that the air is stale?', ['You get sleepy or get a headache', 'You get taller', 'Your shoes come undone'], 'Then it’s time for a window or a walk outside.']
+    ],
+    adult: { tip: 'Below about 1200 ppm on a CO2 meter means there is enough ventilation; outside it is about 400 to 450. Hang the meter on a wall, away from windows and people’s breath. Leave a vent open in the bedroom at night. See the meter as a reminder to ventilate and not as an alarm for danger.', help: 'Don’t confuse CO2 with CO (carbon monoxide). CO comes from a faulty boiler, stove or barbecue indoors and is deadly, and a CO2 meter does not warn you about it. Hang up a CO alarm. Do several people at home get a headache, feel sick or drowsy? Go outside straight away and call the emergency number (112).', src: ['Health Canada: Carbon dioxide indoors', 'https://www.canada.ca/en/health-canada/services/publications/healthy-living/residential-indoor-air-quality-guidelines-carbon-dioxide.html'] }
+  },
+  {
+    id: 'toilet-lid', group: 'clean', spot: null, short: 'Lid down when you flush',
+    q: 'Why do I have to close the lid when I flush?',
+    steps: [
+      ['Wait, don’t flush yet!', 'You are done on the toilet. First the lid down, then flush.', 'The water shoots into the toilet with a lot of force. That is needed to take the poo along. But that water also splashes, and higher than you think.'],
+      ['A fountain you can’t see', 'When you flush, tiny drops fly up. There can be germs from poo in them.', 'Most drops are so small that you can’t see them. The big ones fall down close by, on the seat and the floor. The small ones float around for a while.'],
+      ['The lid is a roof', 'With the lid down, a lot of splashes and bacteria stay inside. Your toothbrush likes that too!', 'The lid doesn’t close completely. There is a gap under it, and very tiny viruses can still slip out. So the lid helps, but it isn’t enough on its own. That’s why washing your hands is still the most important thing.'],
+      ['Lid down, flush, wash', 'Tap the toilets to close the lids! Then flush, and wash your hands with soap.', 'Always in the same order: wipe, lid down, flush, wash hands. That way you never forget a step. Is there still something in the toilet? Wait a moment and flush again.']
+    ],
+    why: [
+      ['What if there is no lid, like at school?', 'Then just flush and step back. Wash your hands well with soap. That helps the most.'],
+      ['Do I have to if I only had a wee?', 'Yes, make it a habit. There are still germs in the toilet bowl from last time.'],
+      ['Can I get ill from the drops?', 'The chance is small. It matters more if someone at home has a tummy bug, because then there are lots of viruses in the toilet.'],
+      ['Why else is a closed lid handy?', 'Nothing can fall in: no toys, no phone and no toothbrush. And it looks tidier!']
+    ],
+    quiz: [
+      ['What do you do first?', ['Close the lid', 'Flush', 'Run away'], 'Then many of the splashes stay inside.'],
+      ['What flies up when you flush?', ['Tiny drops', 'Butterflies', 'Soap bubbles'], 'You can’t see most of them.'],
+      ['What is still the most important after the toilet?', ['Washing your hands with soap', 'Singing', 'Closing your eyes'], 'The lid helps, but it doesn’t stop everything.']
+    ],
+    adult: { tip: 'Put a drawing of the four steps next to the toilet: wipe, lid, flush, wash. Lower the lid gently and watch out for little fingers. Research shows that a closed lid holds back mainly larger drops and bacteria and hardly any viruses, so regular cleaning with a brush counts for more. Keep toothbrushes away from the toilet.', help: 'Does someone have a tummy bug? Clean the seat, lid, flush and door handle every day and give that person their own towel. Call the doctor if your child is drowsy, hardly drinks or wees, or has blood in the poo.', src: ['University of Arizona: Why closing the lid is not enough', 'https://cales.arizona.edu/news/preventing-viral-spread-restroom-and-why-closing-lid-not-enough'] }
   }
   ]
 };

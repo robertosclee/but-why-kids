@@ -2590,6 +2590,94 @@ window.LANGS.nl = {
       ['Wat draag je buiten als de zon fel is?', ['Een pet of zonnebril', 'Een blinddoek', 'Een telescoop'], 'En ook dan kijk je nooit recht in de zon.']
     ],
     adult: { tip: 'Geef een alternatief: laat je kind de zon tekenen, schaduwen bekijken of met een gaatje in karton een zonnetje op papier maken. Gebruik bij een zonsverduistering alleen een onbeschadigde eclipsbril die daarvoor bedoeld is, en blijf er steeds bij.', help: 'Bel dezelfde dag de huisarts als je kind na het kijken in de zon een vlek ziet, wazig of golvend ziet of pijnlijke ogen heeft. Pas ook op met laserpennen: die kunnen het oog binnen een paar seconden beschadigen.', src: ['Cleveland Clinic: oogschade door de zon (Engels)', 'https://my.clevelandclinic.org/health/diseases/solar-retinopathy'] }
+  },
+  {
+    id: 'mold', group: 'clean', spot: null, short: 'Waarom schimmel slecht is',
+    q: 'Waarom is schimmel slecht?',
+    steps: [
+      ['Wat zijn die zwarte vlekjes?', 'Op de muur in de badkamer zitten zwarte of groene vlekjes. Dat is schimmel.', 'Schimmel leeft, net als een paddenstoel, maar dan veel kleiner. Het is geen plant en ook geen dier. Schimmel houdt van natte plekken, zoals de badkamer, een koude muur of een vochtig hoekje achter de kast.'],
+      ['Schimmel strooit piepkleine stofjes', 'De vlekjes laten piepkleine stofjes los. Die zweven door de lucht en je ziet ze niet.', 'Die stofjes heten sporen. Als een spore op een natte plek landt, groeit daar nieuwe schimmel. Zo wordt één klein vlekje een grote vlek.'],
+      ['Je neus en longen vinden het niet fijn', 'Als je er veel van inademt, kun je gaan niezen en hoesten. Je ogen kunnen rood worden en jeuken.', 'Kinderen met astma, eczeem of een allergie merken het vaak het meest. Zij kunnen er benauwd van worden. Niet iedereen wordt ziek van schimmel, maar niemand heeft het nodig in de slaapkamer.'],
+      ['Geen water, geen schimmel', 'Tik op de druppels om ze droog te maken! Waar het droog is, kan schimmel niet groeien.', 'Na het douchen veeg je de muur droog en laat je de vochtige lucht naar buiten. Zie je een vlek? Niet aanraken, maar aan een groot mens laten zien. Die kan hem weghalen.']
+    ],
+    why: [
+      ['Is alle schimmel slecht?', 'Nee! Sommige kaas wordt gemaakt met een speciale schimmel, en een bekend medicijn is ooit in schimmel ontdekt. Aan de schimmel op je muur heb je niets.'],
+      ['Mag ik brood met een schimmelplekje eten?', 'Nee. Gooi het brood weg. Je ziet het plekje, maar dunne schimmeldraadjes kunnen door de rest heen lopen.'],
+      ['Waarom komt schimmel in de badkamer?', 'Omdat het daar warm en nat is. Na het douchen zit er water op de muren en in de lucht.'],
+      ['Mag ik de schimmel zelf wegpoetsen?', 'Nee, dat is een klusje voor een groot mens. Bij het poetsen adem je de stofjes in, en het schoonmaakmiddel is niet voor kinderen.']
+    ],
+    quiz: [
+      ['Wat heeft schimmel nodig om te groeien?', ['Water', 'Speelgoed', 'Muziek'], 'Daarom groeit het op natte plekken.'],
+      ['Wat doe je als je schimmel ziet?', ['Het tegen een groot mens zeggen', 'Eraan aaien', 'Erop tekenen'], 'Die kan het weghalen en uitzoeken waar het water vandaan komt.'],
+      ['Wat kun je krijgen van veel schimmel in je kamer?', ['Hoest en een loopneus', 'Langer haar', 'Blauwe voeten'], 'De stofjes prikkelen je neus en je longen.']
+    ],
+    adult: { tip: 'Haal kleine vlekken meteen weg, ook al zijn het maar een paar stipjes: op harde oppervlakken met soda in warm water of een toegelaten schimmelmiddel, met het raam open. Laat iemand met zwakke longen dit niet doen. Zoek daarna de oorzaak: douche hooguit 5 minuten, veeg de muur droog, lucht de kamer en verwarm een beetje. Meng nooit schoonmaakmiddelen.', help: 'Ga naar de huisarts als je kind blijft hoesten, piept of benauwd wordt, of als het beter gaat zodra jullie niet thuis zijn. Komt de schimmel steeds terug? Meld het bij de verhuurder of laat zoeken naar een lek. Je kunt ook advies vragen aan de GGD.', src: ['GGD Leefomgeving: stappenplan vocht en schimmel', 'https://ggdleefomgeving.nl/wp-content/uploads/2025/10/GGDleefomgeving_stappenplan_drukklaar_CMYK.pdf'] }
+  },
+  {
+    id: 'ventilation', group: 'habits', spot: null, short: 'Waarom ventileren nodig is',
+    q: 'Waarom moet het raam open?',
+    steps: [
+      ['Brr, waarom staat het raam open?', 'Buiten is het koud, en toch staat het raam op een kiertje. Waarom?', 'Lucht in huis raakt een beetje op, net als badwater dat vies wordt. Je ziet het niet, maar in een dichte kamer wordt de lucht steeds muffer. Verse lucht binnenlaten heet ventileren.'],
+      ['Alles gaat de lucht in', 'Ademen, douchen, koken en spelen: van alles wordt de lucht vochtig en vies.', 'Van koken komen stoom en kleine rookdeeltjes. Van douchen komt vocht. En als iemand hoest, zweven er ziektekiemen door de kamer. Als alles dicht blijft, wordt het steeds meer.'],
+      ['Oude lucht eruit, frisse lucht erin', 'Door de kier gaat de oude lucht naar buiten en komt de frisse lucht naar binnen. Het huis ademt!', 'Net als jij: adem in, adem uit. Met frisse lucht is er minder vocht, en dus minder schimmel. Vieze luchtjes gaan weg en er zweven minder ziektekiemen rond.'],
+      ['Laat het huis ademen', 'Tik op de ramen om ze open te zetten! Een kiertje is al genoeg.', 'Een kiertje of een rooster mag de hele dag en de hele nacht open blijven. Na het douchen, na het koken of na een feestje zet je de ramen 10 tot 15 minuten wijd open.']
+    ],
+    why: [
+      ['Wordt het dan niet koud?', 'Van een kiertje wordt het maar een klein beetje kouder. Zet je het raam wijd open, doe dat dan kort. De muren en de meubels blijven warm, dus de kamer is zo weer lekker.'],
+      ['Doet een ventilator hetzelfde?', 'Nee. Een ventilator draait alleen dezelfde lucht rond. Je hebt lucht van buiten nodig.'],
+      ['Moet het ook in de winter?', 'Ja, juist dan! In de winter zitten we veel binnen, met alles dicht.'],
+      ['Mag ik zelf het raam opendoen?', 'Vraag het aan een groot mens. Klim nooit op een vensterbank of op een stoel bij het raam, want je kunt naar buiten vallen.']
+    ],
+    quiz: [
+      ['Wat is ventileren?', ['Frisse lucht binnenlaten', 'Het licht aandoen', 'De gordijnen dichtdoen'], 'Oude lucht gaat eruit, frisse lucht komt erin.'],
+      ['Wanneer zet je de ramen wijd open?', ['Na het douchen of koken', 'Nooit', 'Alleen op je verjaardag'], 'Dan zit er veel vocht in de lucht.'],
+      ['Wat krijg je als alles altijd dicht blijft?', ['Vochtige, muffe lucht', 'Sneeuw in de kamer', 'Meer speelgoed'], 'En schimmel houdt van vocht.']
+    ],
+    adult: { tip: 'Laat roosters of een klein raam dag en nacht open en zet mechanische ventilatie nooit uit. Lucht 10 tot 15 minuten na het douchen, koken of bezoek. Maak de roosters af en toe schoon. Zet een slot of begrenzer op ramen waar je kind bij kan, en hou stoelen en bedden er weg.', help: 'Ga naar de huisarts als je kind thuis vaak benauwd is of hoest. Is het huis altijd vochtig, ook al ventileer je goed? Dan is er misschien een lek of een kapotte afzuiging: laat het nakijken of meld het bij de verhuurder.', src: ['RIVM: ventilatie', 'https://www.rivm.nl/hygiene/ventilatie'] }
+  },
+  {
+    id: 'co2', group: 'body', spot: null, short: 'Te veel CO2 binnen',
+    q: 'Waarom is te veel CO2 binnen niet goed?',
+    steps: [
+      ['Jij ademt CO2 uit', 'Er gaat frisse lucht in. Er komt lucht met CO2 uit. Dat doe je de hele dag!', 'CO2 is een gas. Je ziet het niet en je ruikt het niet. Je lijf maakt het als het eten gebruikt om te bewegen, te groeien en te denken. Het uitademen is heel gewoon. De bubbels in prik zijn ook CO2!'],
+      ['Een volle kamer raakt vol', 'Veel kinderen in een dichte klas? Dan komt er steeds meer CO2 in de lucht.', 'Buiten zit er maar een heel klein beetje CO2 in de lucht. In een dichte kamer kan het een paar keer zo veel worden. Je ademt dan ook lucht in die anderen net hebben uitgeademd.'],
+      ['Gaap… muffe lucht', 'In een muffe kamer kun je slaperig worden of hoofdpijn krijgen. Nadenken gaat dan ook moeilijker.', 'Dat komt niet alleen door de CO2. Er komen ook vocht, luchtjes en ziektekiemen bij. CO2 is een soort boodschapper: veel CO2 betekent dat het tijd is voor frisse lucht.'],
+      ['Laat het eruit!', 'Tik op de CO2-bubbels om ze door het raam naar buiten te sturen! Dan is er plek voor frisse lucht.', 'In sommige klassen hangt een CO2-meter met een lampje. Groen is goed. Oranje betekent: zet het raam verder open. Rood betekent: nu frisse lucht! Een plant is gezellig, maar kan dit werk niet doen.']
+    ],
+    why: [
+      ['Is CO2 giftig?', 'Niet in de hoeveelheid die je gewoon thuis of op school hebt. Alleen heel, heel veel CO2 is gevaarlijk. De lucht is meestal gewoon muf.'],
+      ['Waarom houden planten van CO2?', 'Planten maken van CO2, water en zonlicht hun eigen eten. Ze geven er zuurstof voor terug. Maar een paar planten zijn veel te klein om een hele kamer op te frissen.'],
+      ['Moet ik dan mijn adem inhouden?', 'Nee, nooit! Uitademen is gezond. We zetten gewoon een raam open.'],
+      ['Wat heeft CO2 met het weer te maken?', 'Buiten komt er ook CO2 uit auto’s en fabrieken. Dat werkt als een deken om de aarde en maakt het warmer. Dat is een ander verhaal dan de lucht in jouw kamer.']
+    ],
+    quiz: [
+      ['Waar komt de CO2 in een klas vandaan?', ['Van kinderen die uitademen', 'Van de potloden', 'Van het bord'], 'Iedereen ademt CO2 uit, de hele dag.'],
+      ['Wat doe je als de CO2-meter rood is?', ['Frisse lucht binnenlaten', 'De tv aanzetten', 'De deur dichtdoen'], 'Dan kan de gebruikte lucht naar buiten.'],
+      ['Hoe merk je dat de lucht muf is?', ['Je wordt slaperig of krijgt hoofdpijn', 'Je wordt langer', 'Je veters gaan los'], 'Dan is het tijd voor een open raam of even naar buiten.']
+    ],
+    adult: { tip: 'Onder ongeveer 1200 ppm op een CO2-meter wordt er genoeg geventileerd; buiten is het ongeveer 400 tot 450. Hang de meter aan de muur, niet bij een raam of vlak bij iemands adem. Laat ’s nachts een rooster open in de slaapkamer. Zie de meter als een geheugensteun om te ventileren, niet als een alarm voor gevaar.', help: 'Verwar CO2 niet met CO (koolmonoxide). CO komt van een kapotte ketel, een kachel of een barbecue binnen en is dodelijk, en een CO2-meter waarschuwt daar niet voor. Hang een CO-melder op. Krijgen meer mensen in huis hoofdpijn, of worden ze misselijk of suf? Ga meteen naar buiten en bel 112.', src: ['RIVM: GGD-richtlijn ventilatie scholen', 'https://www.rivm.nl/ggd-richtlijn-mmk-ventilatie-scholen'] }
+  },
+  {
+    id: 'toilet-lid', group: 'clean', spot: null, short: 'Deksel dicht bij doorspoelen',
+    q: 'Waarom moet het deksel dicht als ik doorspoel?',
+    steps: [
+      ['Wacht, nog niet doorspoelen!', 'Je bent klaar op de wc. Eerst het deksel dicht, dan pas doorspoelen.', 'Het water schiet met veel kracht de wc in. Dat moet ook, want het neemt de poep mee. Maar dat water spettert ook, en hoger dan je denkt.'],
+      ['Een fontein die je niet ziet', 'Als je doorspoelt, vliegen er piepkleine druppeltjes omhoog. Daar kunnen poepbacteriën in zitten.', 'De meeste druppeltjes zijn zo klein dat je ze niet ziet. De grote vallen dichtbij neer, op de bril en de vloer. De kleintjes zweven nog een tijdje rond.'],
+      ['Het deksel is een dak', 'Met het deksel dicht blijven veel spetters en bacteriën binnen. Dat vindt je tandenborstel ook fijn!', 'Een deksel sluit niet helemaal af. Er zit een kier onder, en heel kleine virussen kunnen er toch uit glippen. Het deksel helpt dus, maar is niet genoeg. Daarom blijft handen wassen het allerbelangrijkst.'],
+      ['Deksel dicht, spoelen, wassen', 'Tik op de wc’s om de deksels dicht te doen! Daarna doorspoelen en je handen wassen met zeep.', 'Altijd in dezelfde volgorde: vegen, deksel dicht, doorspoelen, handen wassen. Zo vergeet je nooit een stap. Ligt er nog iets in de wc? Wacht even en spoel nog een keer.']
+    ],
+    why: [
+      ['Wat als er geen deksel is, zoals op school?', 'Dan spoel je gewoon door en doe je een stap naar achteren. Was je handen goed met zeep. Dat helpt het meest.'],
+      ['Moet het ook als ik alleen heb geplast?', 'Ja, maak er een gewoonte van. In de pot zitten nog bacteriën van de vorige keer.'],
+      ['Kan ik ziek worden van die druppeltjes?', 'Die kans is klein. Het is wel belangrijker als iemand thuis buikgriep heeft, want dan zitten er heel veel virussen in de wc.'],
+      ['Waarom is een dicht deksel nog meer handig?', 'Er kan niets in vallen: geen speelgoed, geen telefoon en geen tandenborstel. En het staat netter!']
+    ],
+    quiz: [
+      ['Wat doe je eerst?', ['Het deksel dicht', 'Doorspoelen', 'Wegrennen'], 'Dan blijven veel spetters binnen.'],
+      ['Wat vliegt er omhoog als je doorspoelt?', ['Piepkleine druppeltjes', 'Vlinders', 'Zeepbellen'], 'De meeste kun je niet zien.'],
+      ['Wat blijft het belangrijkst na de wc?', ['Handen wassen met zeep', 'Zingen', 'Je ogen dichtdoen'], 'Het deksel helpt, maar houdt niet alles tegen.']
+    ],
+    adult: { tip: 'Hang een tekening met de vier stappen naast de wc: vegen, deksel, spoelen, wassen. Doe het deksel zachtjes dicht en let op kleine vingers. Uit onderzoek blijkt dat een dicht deksel vooral grotere druppels en bacteriën tegenhoudt en virussen nauwelijks, dus regelmatig schoonmaken met een borstel telt meer. Zet tandenborstels niet vlak bij de wc.', help: 'Heeft iemand buikgriep? Maak de bril, het deksel, de spoelknop en de deurklink elke dag schoon en geef die persoon een eigen handdoek. Bel de huisarts als je kind suf is, bijna niet drinkt of plast, of als er bloed bij de poep zit.', src: ['University of Arizona: waarom het deksel niet genoeg is (Engels)', 'https://cales.arizona.edu/news/preventing-viral-spread-restroom-and-why-closing-lid-not-enough'] }
   }
   ],
   labels: {
